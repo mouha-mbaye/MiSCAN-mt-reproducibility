@@ -1,0 +1,93 @@
+{
+  "status": "REFERENCE_FROZEN_READY_FOR_G3",
+  "scope": "B-référence opérationnelle post-base-calling, version 01",
+  "sealed_at_utc": "2026-11-27T12:09:35+00:00",
+  "reference_inputs": [
+    "assets/reference/NC_012920.1.fasta",
+    "assets/reference/grch38/GRCh38.p14.primary_assembly.nuclear_only.fasta"
+  ],
+  "coverage": {
+    "reads": 51,
+    "status_counts": {
+      "ADJUDICATED": 46,
+      "PARTIALLY_ADJUDICABLE": 5
+    },
+    "test_reads": 20,
+    "test_blocks": 12,
+    "test_class_counts": {
+      "nuclear_only_detected": 11,
+      "nuclear_preferred": 9
+    }
+  },
+  "targeted_exact_controls": {
+    "groupe80": {
+      "P": 100,
+      "objective": 0,
+      "truncated_has_no_path": true
+    },
+    "periodique80": {
+      "P": 100,
+      "objective": 1,
+      "truncated_has_no_path": true
+    },
+    "indel_bas": {
+      "P": 100,
+      "objective": 1,
+      "truncated_has_no_path": true
+    },
+    "ambiguite": {
+      "P": 112,
+      "objective": 73,
+      "truncated_has_no_path": true
+    }
+  },
+  "versions": {
+    "blast": "blastn: 2.12.0+\n Package: blast 2.12.0, build Mar  8 2022 16:19:08",
+    "last": "lastal 1260",
+    "Bio": "1.88",
+    "Python": "3.11.16",
+    "openpyxl": "3.1.5",
+    "C++": "g++ (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0"
+  },
+  "official_predictions_opened": false,
+  "official_run_performed": false,
+  "inputs": {
+    "assets/reference/NC_012920.1.fasta": "fc392cde8e63b4d2e3a870bb97cc0626dea33d46dfb8abdebffada040f42ec92",
+    "assets/reference/grch38/GRCh38.p14.primary_assembly.nuclear_only.fasta": "86d2b35043a66c33f9d02d13d19a322ceb9e7b759b006605fe3b71df7fb95f4d",
+    "benchmark/reports/identity_numt_v2_construction_01/IDENTITY_NUMT_V2_CONSTRUCTION_01_REPORT.md": "559657012f513b102502182cbd6e08e1bdd1b14faaba282c280b69a0dde33fd4",
+    "benchmark/reports/identity_numt_v2_construction_01/IDENTITY_NUMT_V2_CONSTRUCTION_QA.xlsx": "1d403b3159f1649ff980e34a1f4a25c9594a43d23a4f755a2459bedcb199d986",
+    "benchmark/reports/identity_numt_v2_construction_01/IDENTITY_NUMT_V2_READ_MANIFEST.xlsx": "6653677d40946d2afa622734e31c52b10e0af1ced3e1fc7a5ef1b589f9dc45d1",
+    "benchmark/reports/identity_numt_v2_construction_01/fixtures.jsonl": "35555b0f9f782668e5a25165dd2eee9b657181d43959a1da00bbd41590cd472f",
+    "benchmark/reports/identity_numt_v2_construction_01/manifest.jsonl": "253d399aff41645317e93a9a3dc2631e98a3e77b9f192980525e78311affc300",
+    "benchmark/reports/identity_numt_v2_construction_01/provenance.json": "0cc646ec82989e6cb65046c302ff39deee44ade942aa2a9557fb5649be7aa09c",
+    "benchmark/reports/identity_numt_v2_construction_01/raw.fastq": "9870fa16588b13889d7e7a6989cc9e7bf7f3c96a5367b5507d73728b3ef11707",
+    "benchmark/reports/identity_numt_v2_construction_01/recipes.jsonl": "070fef0815394f92a570546c56924c4cf54c6398337cbd89ccb0970764fdc133",
+    "benchmark/reports/identity_numt_v2_construction_01/retained_expected.fasta": "1e8a24ed0cd004b27e9fb200b2e73aaf7d53833ac6663fee7e2bca96e4e8e9c8",
+    "benchmark/reports/identity_numt_v2_g1_lean_final_01/IDENTITY_NUMT_V2_G1_LEAN_DECISIONS.xlsx": "64448afed1f7c7dbbe5371d6604085a15714d4f81e3fa3c270972694808df357",
+    "benchmark/reports/identity_numt_v2_g1_lean_final_01/IDENTITY_NUMT_V2_G1_LEAN_FINAL_REPORT.md": "b2b5538fbcaa3f49b1c8595141472a4a1c9e11b9752c77e2a416bafbd1e45a41",
+    "benchmark/reports/identity_numt_v2_g1_lean_final_01/IDENTITY_NUMT_V2_G1_LEAN_PROTOCOL.md": "1162a917982412e937db072dd4b9e7b0b8902b988cbb64ecf969ff1e4ceb6e5c",
+    "benchmark/reports/identity_numt_v2_source_feasibility_01/public_hg38_NUMTs_nu2mtgeno.maf.gz": "dc8f18dce60c5ad1cc3d86408f539d7d1d3bdc3beac45d0ac7110c1711017752",
+    "benchmark/reports/identity_numt_v2_targeted_source_selection_01/IDENTITY_NUMT_V2_EXPERIMENTAL_DESIGN.xlsx": "e36713644775525d067cb4892c58d4f67c8dca623b2a82e3d27c933eac87023d",
+    "benchmark/reports/identity_numt_v2_targeted_source_selection_01/IDENTITY_NUMT_V2_SELECTED_SOURCES.xlsx": "8ee23a8049248df0f6c3b71d5f22a24559ac5600f17a551a86414739f989bbe7",
+    "benchmark/reports/identity_numt_v2_targeted_source_selection_01/IDENTITY_NUMT_V2_TARGETED_SOURCE_SELECTION_01_REPORT.md": "a4f026929f1050b112fb0e60de3187c4e94e7f14b9f7a927d2b4237bec62bf4f"
+  },
+  "outputs": {
+    "reference.jsonl": "e16aac9aadba12ac180d4e5d4061ad433f983599a06853922a28e44676d693d5",
+    "verified_paths.jsonl.gz": "b56e47526fe6bc67597722dc63a982b61d93b71733e0ea5bea5b44051a84fa3c",
+    "search_evidence.json": "3b75bf9b404c17e7b15d7a6053536163c76dde3878d3a25149aa46363aebef2d",
+    "ANALYSIS_PLAN.md": "e939aee5d18ea46a73fafde26b4106cbc714deb411efbeb182dd8715e17377e0",
+    "IDENTITY_NUMT_V2_REFERENCE_01_REPORT.md": "d269573afec979ac59689e1035b110dc7ba0dfb815af7e8ad42ae80a84524429",
+    "IDENTITY_NUMT_V2_REFERENCE_LABELS.xlsx": "ee90dd8274fc4cb2182b05906351c827777f78057acd478a9399d85a3901a192",
+    "IDENTITY_NUMT_V2_REFERENCE_EVIDENCE.xlsx": "0f94f1d38cde4a0609f99d97fea118d856c01d79bd67b06498c8c25b041a8b22"
+  },
+  "scripts": {
+    "export_reference.py": "8df7f7ff8e944fc074216ea3cc9ee434ca23ff0d3371cb8f4863d59bab833935",
+    "freeze.py": "a564e379d8f1fdd5b7fadef3b2dffcb20d2a45f3e1b03863090d7b25ac96e8fd",
+    "inputs.py": "e374c3dbf119cd800bcf3f1dfe4197888b40b33132c6bfcc6fef1f2ad64c8c54",
+    "mt_bound.cpp": "27abcf2b7f83435b4dc24bbc6ffa9034abc7f6eaa8b9b434a0f56aa2ac53d478",
+    "mt_exact.cpp": "46d61c19d8952721be2d9189e66ba2f962e2ad9491cadcc9ec4344162641a354",
+    "paths.py": "969a74e86b89c0087a68cece2dd506fa2474f54fdbddba4fa3f8f379e524514f",
+    "reference.py": "000d2f98ad101121f4b67f4c70e64eed9213874bcb48170a8c5c44458aeede04",
+    "search.sh": "5b4b373e02b039ebe4d28b7d11fe9d36db8e9194c3cb83e0a40884ee6018ddce"
+  }
+}

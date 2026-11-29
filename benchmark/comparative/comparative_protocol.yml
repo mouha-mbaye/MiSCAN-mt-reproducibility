@@ -1,0 +1,424 @@
+{
+  "protocol_version": "1.0.1",
+  "status": "LOCKED_PRESPECIFICATION_WITH_TWO_HELD_ARMS",
+  "source_commit": "a50fe76a85250943bef5f7aafe60a3ddc410c06d",
+  "change_control": {
+    "immutable": true,
+    "supersedes": "1.0.0 (archived under protocol_history/v1.0.0; never executed as a full benchmark)",
+    "revision_reason": "Preflight found Tracy 0.9.1 removes the comma from the two locked FASTA headers. Accept two exact source-defined native labels, not a generic normalization rule. Close metadata file handles without changing values. No comparator rerun, threshold, event or denominator change.",
+    "revision_review": "Explicitly documented in comparative_protocol_lock_review.md; owner review required before a future full execution.",
+    "later_change": "New versioned protocol, explicit reason and review before any rerun; never silently replace this lock.",
+    "full_execution_in_this_task": false
+  },
+  "scope": {
+    "study": "Article 2 external technical comparison",
+    "patient_cohort_excluded": true,
+    "tuning_forbidden": true,
+    "rankings_not_prespecified": true,
+    "historical_module_results_previously_known": true,
+    "pilot_outcomes_previously_known": true,
+    "full_comparator_outcomes_not_inspected": true,
+    "selection_warning": "Not a prospectively blinded discovery benchmark; historical calibration overlap must be disclosed."
+  },
+  "identities": {
+    "benchmark/config/heteroplasmy_screen_frozen_v3.yml": "84050f7d8e1405d4043986b95ee0abc0ee5f2bf1469140c1e896b6c8603efee5",
+    "assets/reference/NC_012920.1.fasta": "fc392cde8e63b4d2e3a870bb97cc0626dea33d46dfb8abdebffada040f42ec92",
+    "benchmark/external/phfinder/reference/NC_006927.1.fasta": "f64d31fa5f6ef0cb7ec559e0dd54a21fff6ccd26a30d8ccd20502d371aeff88b",
+    "benchmark/external/phfinder/raw/supplementary/Mn_mt_CR.fa": "7b9765ac7d34cf00fff71b9eb885134a7f4ab2edb59074b147aafd22f9fe6b46",
+    "benchmark/external/phfinder/raw/supplementary/List_HP.csv": "74d89d66900664a425bd0fb53989780c6e15c235e7a732fc0067c439377c8570",
+    "benchmark/external/phfinder/raw/supplementary/Supplementary_material.pdf": "ce65825157dae6be2d87b6893c29725f63cbced065628a1766043aab6b702ca9",
+    "benchmark/external/phfinder/metadata/sample_read_map.tsv": "16da989a2709e4feef8c2f9aadcecb34e6c3432072e7c3d466e6d8b40d1412e0",
+    "benchmark/external/castillo/castillo_experimental_design.tsv": "cb830dff962439ee694a97fd99440b05fb1ddd571db76bf0c558d6d53f29709b",
+    "benchmark/external/castillo/castillo_condition_key.tsv": "707db8adb4bb736e848cae21ae3dba3025f79db0e1b951f9bb251fd6b813851b",
+    "benchmark/external/castillo/castillo_target_sites.tsv": "ee4594d3f5435d65938230bac7b24e2b790fabf6504e9fb95b2ec3109f56be01",
+    "benchmark/external/castillo/castillo_ab1_inventory.tsv": "004747c5cc749c08c729b3d294f86013345795b3d38b1932535abc7a95549fc2",
+    "benchmark/external/phfinder/splits/locked_test_samples.tsv": "55849f613c98a99ccfb8193f00cd2171d6472706b6e0209506789ddc176fb21b",
+    "benchmark/comparative/runtime/tracy": "df2dd5016f11aeb16d2df090e06d9fac713d4e74729b44e758165169161bc4d5",
+    "benchmark/comparative/runtime/sanger_upstream.sif": "0fc5ff293d0b228be519e7b2e9dd7024268783414f3c4549c24fdaaaf1b41285",
+    "benchmark/comparative/runtime/preparation/python368.sif": "4cc514b1dc560b6649e4fb6976e688d0ded8cb0be4510373ea72bcf2730049a9",
+    "benchmark/comparative/runtime/phfinder_original/MSuarezMenendez-PHFinder-6006489/PHFinder_Install/PHFinder/PHFinder.py": "181ea70dff1b74649fb03e8a26359601431146b623edd03af834e792627f2a53",
+    "benchmark/comparative/runtime/phfinder_original/MSuarezMenendez-PHFinder-6006489/PHFinder_Install/PHFinder/Bash_h.sh": "61c58e217e45aa1354f99afc869e4bb85ac2a6b95e3f71a1f4813e12264b8e48",
+    "benchmark/comparative/coordinate_adapters.py": "31477dbca1bdf9e28c9239661e76e6bdd49041bfd59d0fb9752f0e517b51385e",
+    "R/abif_trace.R": "7d72503d7b15b8171ca0791c7149048d77af09996e1f622b32c16f8411b3fe35",
+    "R/heteroplasmy_screen.R": "56cd401616cad98e7a16cc2b4107d9aa608c0ef3ed357d30872ebc60014fef51",
+    "R/phfinder_calibration.R": "583855793ff5c9dcc64a327cb535e86ae43ab1920c889736a73fca281ca9a977",
+    "R/phfinder_calibration_v2.R": "860d120626255e3aa29447472cb297908e482df901c431d0216a65833c55c39c",
+    "R/heteroplasmy_final_freeze.R": "0f93e5a96246b51b8887bd3f7a8d212ed541e3f46e5ca8998bb8798e46d1dfb8",
+    "R/phfinder_locked_evaluation.R": "94c5ab370def3e0d7f652aab769bbb42a30bcc677bd04fbe1ff6c91035a9cb01",
+    "R/frozen_v3_portable_detection.R": "ffb1d75db0fb397b764a13340b6b741950ccd11e304940e3993a9c58fca47d7d",
+    "R/castillo_frozen_v3_execution.R": "01bba4b327e9932901c761721c14cd8aa9190c434ebd4c3c2a266c32748ca1d2",
+    "benchmark/comparative/runtime/preparation/wheels36/numpy-1.16.6-cp36-cp36m-manylinux1_x86_64.whl": "60c56922c9d759d664078fbef94132377ef1498ab27dd3d0cc7a21b346e68c06",
+    "benchmark/comparative/runtime/preparation/wheels36/biopython-1.73-cp36-cp36m-manylinux1_x86_64.whl": "92c0940c5c2a76b559538a4eb1fc0277d3e960209c537d5b74632fa87a51a810",
+    "benchmark/comparative/dataset_identity.tsv": "b776cd39dbf7fabb3fdcdb5826a9949a35d963b0436eaeed6606714923f22791",
+    "benchmark/comparative/observable_mapping.tsv": "39e9b71c05ee857371cd30d691ad508e6bf10552f62c4f0f85594e8172f7148b",
+    "benchmark/comparative/metric_guard.tsv": "bed970c4a15b2704d52f231dab3a89ffa6b23b62889c62f7c6cc1baa995af7a3",
+    "benchmark/comparative/full_benchmark_admission.tsv": "3846f6aa9d2cec8fe789320de27e7dc65bece3320b276123843b6988069e272c",
+    "benchmark/comparative/phfinder_parameter_reconstruction.tsv": "a775595bdbfe0801562a3c27f211994e937706fd31dff5e9759baa933eb47dd0",
+    "R/alignment.R": "dc030b264844d0dd1d34a63cb2e7f513aa9997464b811a6a3986cf1d794a6a10",
+    "R/variant_validation.R": "3d7977f8b7cead7543793138b27249ab2b807d77de828df1f83866ba5bd66270",
+    "R/post_alignment_qc.R": "0a1a616db686f84fc0a7ee5807bf50481a51f1be7a5470db58bc26aad62c061e"
+  },
+  "datasets": {
+    "Castillo": {
+      "inventory": "benchmark/comparative/dataset_identity.tsv",
+      "inventory_filter": "dataset == Castillo",
+      "trace_count": 102,
+      "condition_count": 34,
+      "treated_conditions": 32,
+      "control_conditions": 2,
+      "replicates_per_condition": 3,
+      "condition_join": "Exact ab1_filename -> condition_id, replicate, control_status from locked castillo_experimental_design.tsv; unique keys required; unknown trace fails.",
+      "reference": "NC_012920.1",
+      "coordinate_system": "1-based inclusive plus strand",
+      "target_sites": [
+        {
+          "position": 8592,
+          "ref": "G",
+          "alt": "A"
+        },
+        {
+          "position": 8595,
+          "ref": "C",
+          "alt": "T"
+        },
+        {
+          "position": 8599,
+          "ref": "C",
+          "alt": "T"
+        }
+      ],
+      "target_region": {
+        "start": 8592,
+        "end": 8599,
+        "role": "Fixed minimal interval spanning the three targets; not a changed detector scope."
+      },
+      "analysis_scope": "Keep module native full projected read and Tracy native alignment/trimming. Only endpoint summarization selects target region.",
+      "controls": "UC and SC are separate descriptive controls, never exhaustive molecular negatives.",
+      "truth": "Condition-level published editing evidence; prespecified sites are not proven positive in every condition/replicate."
+    },
+    "PHFinder": {
+      "inventory": "benchmark/comparative/dataset_identity.tsv",
+      "inventory_filter": "dataset == PHFinder",
+      "trace_count": 189,
+      "sample_count": 100,
+      "reference": "NC_006927.1",
+      "short_reference": "benchmark/external/phfinder/raw/supplementary/Mn_mt_CR.fa",
+      "short_reference_length": 500,
+      "short_start_full": 15490,
+      "short_end_full": 15989,
+      "coordinate_transform": "full = local + 15489; local = full - 15489; 1-based inclusive; validated unique exact forward substring, no gaps.",
+      "published_events": "Exact (sample folder, AB1 filename, local position) from List_HP.csv; no basename fallback or unlisted negatives.",
+      "sample_join": "Exact sample_id + ab1_filename from sample_read_map.tsv; ignore its truth/quality flags for comparator input exclusion.",
+      "native_orientation": "Alignment evidence only, not sample/group. Published event coordinates already refer to the reference; never reverse them again.",
+      "comparison_region": {
+        "start": 15540,
+        "end": 15815,
+        "convention": "1-based inclusive (276 sites); descriptive reporting interval, not claim of exact historical PHFinder CLI."
+      },
+      "strata": [
+        "All 189 traces: descriptive only; includes historical calibration overlap",
+        "Locked test sample IDs from fixed locked_test_samples.tsv: report separately; no new split",
+        "Listed positive trace-events: no complete negative truth"
+      ],
+      "parameter_uncertainty": "Paper says 275 bp for inclusive bounds spanning 276; original loop emits start+1..end. Exact published command not established; original full arm held."
+    }
+  },
+  "tools": {
+    "heteroplasmy_screening_module": {
+      "rule_identity": "locked frozen-v3 rule set",
+      "config": "benchmark/config/heteroplasmy_screen_frozen_v3.yml",
+      "config_sha256": "84050f7d8e1405d4043986b95ee0abc0ee5f2bf1469140c1e896b6c8603efee5",
+      "classifier": "frozen_v3_detection_scoped / frozen_v3_detection_spec; exact locked helpers",
+      "castillo_adapter": "R/castillo_frozen_v3_execution.R: original projection and full projected-read scope",
+      "phfinder_adapter": "Existing locked external SAM projection and 15540..15815 scope; unchanged metrics and quality/edge calculations; no retuning.",
+      "outputs": "Fresh isolated event/projection logs only; do not invoke historical scripts that write canonical benchmark paths.",
+      "execution_guard": "A future task must wire the locked helper functions to a new empty run directory; no analytical logic edits. Historical production builders remain forbidden.",
+      "thresholds": "All values exclusively from hashed configuration/helpers; no override."
+    },
+    "Tracy": {
+      "version": "0.9.1",
+      "executable": "benchmark/comparative/runtime/tracy",
+      "sha256": "df2dd5016f11aeb16d2df090e06d9fac713d4e74729b44e758165169161bc4d5",
+      "commands": [
+        [
+          "tracy",
+          "align",
+          "-r",
+          "{locked_reference}",
+          "-o",
+          "{empty_run_prefix}",
+          "{single_trace}"
+        ],
+        [
+          "tracy",
+          "decompose",
+          "-r",
+          "{locked_reference}",
+          "-v",
+          "-o",
+          "{empty_run_prefix}",
+          "{single_trace}"
+        ]
+      ],
+      "defaults": {
+        "pratio": "0.330000013",
+        "kmer": 15,
+        "support": 3,
+        "maxindel": 1000,
+        "gapopen": -10,
+        "gapext": -4,
+        "match": 3,
+        "mismatch": -5,
+        "trim": 0,
+        "trimLeft": 50,
+        "trimRight": 50,
+        "linelimit": 60
+      },
+      "default_policy": "Native defaults of the exact binary, including native PASS/LowQual classification; no new QUAL or mixture-fraction threshold.",
+      "network_annotation": false,
+      "admissible_outputs": [
+        "BCF PASS single-nucleotide REF/ALT; exact reference validation",
+        "JSON alignment coverage, orientation, native decomposition metadata",
+        "Native process exit and stderr; output completeness",
+        "All non-PASS/indel records counted separately for audit, not silently converted to negative SNVs"
+      ],
+      "genotype_policy": "Primary native substitution recovery includes all PASS SNVs; GT 0/1 and non-heterozygous calls reported separately. GT is not mtDNA truth."
+    },
+    "SangeR": {
+      "version": "0.0.0.9",
+      "source_commit": "2b64aef597be1055fe46bb0e316f341618576fed",
+      "admission": "SANGER_LIMITED_COMPATIBILITY_ARM",
+      "performance_run": false,
+      "reason": "No established native MT hotspot/genetic-code contract; prior report failure; do not patch scientific source or report a zero performance score."
+    },
+    "PHFinder_original": {
+      "version": "1.0.0 archive; setup version 1.0",
+      "source_paths": [
+        "benchmark/comparative/runtime/phfinder_original/MSuarezMenendez-PHFinder-6006489/PHFinder_Install/PHFinder/PHFinder.py",
+        "benchmark/comparative/runtime/phfinder_original/MSuarezMenendez-PHFinder-6006489/PHFinder_Install/PHFinder/Bash_h.sh"
+      ],
+      "runtime": {
+        "python": "3.6.8",
+        "biopython": "1.73",
+        "numpy": "1.16.6",
+        "bowtie2": "2.4.4",
+        "published_sam_bowtie2": "2.3.4.1",
+        "shell": "Original Bash_h.sh on host; Python stages in isolated image; no source edits"
+      },
+      "admission": "PHFINDER_LIMITED_ARM_ONLY",
+      "full_run": false,
+      "limited_example_arguments": [
+        "-r",
+        "15",
+        "-q",
+        "40",
+        "-s",
+        "25",
+        "-e",
+        "350"
+      ],
+      "secondary_ratio_default": 0.4,
+      "native_emitted_local_range": [
+        26,
+        350
+      ],
+      "published_preferred_indices": {
+        "MR": 20,
+        "SR": 0.4,
+        "AQ": 40
+      },
+      "published_exact_command": "UNRESOLVED; no silent switch from README example or off-by-one correction.",
+      "parameter_search": false
+    }
+  },
+  "adapters": {
+    "code": "benchmark/comparative/coordinate_adapters.py",
+    "accession": "Accept only exact locked accession, exact complete header from the hashed FASTA, or the two literal native Tracy labels listed below. No generic punctuation stripping, chrM/MT aliases, or substring guesses.",
+    "tracy_exact_header_aliases": {
+      "NC_012920.1 Homo sapiens mitochondrion complete genome": "NC_012920.1",
+      "NC_006927.1 Megaptera novaeangliae mitochondrion complete genome": "NC_006927.1"
+    },
+    "tracy_header_source": "https://github.com/gear-genomics/tracy/blob/v0.9.1/src/fasta.h : _fixReferenceName removes commas; only the two locked-reference results are authorized.",
+    "reference_alleles": "Reference must match full plus-strand FASTA at every interpreted position; ambiguous/mismatching reference fails adapter.",
+    "Castillo_alleles": "Tracy BCF REF/ALT already plus oriented; no second complement. Module major/minor bases complemented once only for negative read orientation; compare unordered pair with predefined REF/ALT for secondary allele-compatible signal endpoint.",
+    "PHFinder_alleles": "Published truth has positions, not ordered alleles. Primary event match exact reference position only, with no tolerance/nearest-site matching.",
+    "tracy_coverage": "Both JSON native allele alignments must map uniquely at the site, with A/C/G/T read/reference, no gap, and native 50/50 end exclusions. Reverse aligned strings reverse-complemented once; refNpos one-based. Verify every aligned reference base against locked FASTA.",
+    "tracy_variant": "Read BCF as VCF conventions: POS one-based, multiallelic ALT split explicitly with GT provenance; only PASS single A/C/G/T REF and ALT distinct used for SNV recovery. Dedupe exact (trace, accession, POS, REF, ALT), retain native records. Conflicting records fail audit; LowQual/indel separate.",
+    "module_output": "Use native callable/candidate/high_confidence booleans without inference; projection failures remain explicit. Deduplicate only exact trace-position identities; duplicate conflicting events fail.",
+    "original_output": "Detection.txt position is reference-local even for Reverse rows. Log analysed count plus per-trace Detection/NoDetection and SAM evidence required. Missing output is failure; empty detection is valid only with a successfully analysed trace and explicit no-detection status.",
+    "condition": "Same fixed 3x3 complete-evaluable primary denominator for admitted Castillo tools; recovered if at least one predefined site has >=2/3 replicates positive. Missing any of nine observations makes primary condition NOT_EVALUABLE.",
+    "sample": "Published sample-position recovered if any evaluable LISTED positive trace for that sample-position has a matching native event; do not use unlisted replicate absence as truth. Sample-any-event endpoint separate from sample-position endpoint."
+  },
+  "evaluability": {
+    "TRACE_INPUT_ACCEPTED": {
+      "Tracy": "AB1 parse/basecall metadata present with structurally valid output; input parse failure explicitly recorded.",
+      "PHFinder_original": "Original extraction log and nonempty native FASTQ; source extraction errors distinguish input rejection.",
+      "module": "Native ABIF extraction succeeds; no new QC classification."
+    },
+    "TRACE_ANALYSED": {
+      "Tracy": "Both prescribed commands exit zero, JSON reference alignment validates, and BCF is readable with required headers (zero records allowed).",
+      "PHFinder_original": "Original log actually analysed >0 AND trace-specific analysed evidence; no extraction, reference, quality or exception rejection.",
+      "module": "Locked extraction/projection/detector returns structurally valid event results; zero candidates is not failure."
+    },
+    "TARGET_REGION_EVALUABLE": "Castillo per trace: all three predefined sites pass tool-native site evaluability; contiguous interval coverage reported separately and never changes this denominator.",
+    "TARGET_SITE_EVALUABLE": {
+      "Tracy": "TRACE_ANALYSED and site in intersection of the two validated trimmed native alignment coverages; no extra Phred cutoff.",
+      "module": "TRACE_ANALYSED and uniquely projected native callable == TRUE.",
+      "PHFinder_original": "Held arm: analysed trace, native requested detection window, interpretable SAM coordinate coverage without deletion; cannot infer site-callability equivalent to module."
+    },
+    "CONDITION_EVALUABLE": "Castillo treated condition only: all 3 replicates x all 3 sites evaluable; controls use the same rule but separate descriptive table.",
+    "PUBLISHED_EVENT_EVALUABLE": "Listed PHFinder trace-position lies in fixed comparison interval and passes that tool's native site evaluability. Report denominator loss by input failure, analysis failure, noncoverage, native gate and outside-interval.",
+    "valid_negative": "Only a successfully analysed, evaluable site with no admissible native event is a valid no-event observation. It is not molecular negative truth.",
+    "missing": "No absent/corrupt input, missing output or software exception can become a zero call."
+  },
+  "endpoints": {
+    "Castillo": [
+      {
+        "endpoint": "traces_accepted",
+        "numerator": "TRACE_INPUT_ACCEPTED",
+        "denominator": "102 attempted traces; controls/treated stratified",
+        "metric": "count and fraction"
+      },
+      {
+        "endpoint": "traces_analysed",
+        "numerator": "TRACE_ANALYSED",
+        "denominator": "102 attempted; input-accepted denominator additionally labelled",
+        "metric": "count and fraction"
+      },
+      {
+        "endpoint": "target_region_evaluability",
+        "numerator": "traces with all three targets evaluable",
+        "denominator": "102 attempted traces",
+        "metric": "count and fraction"
+      },
+      {
+        "endpoint": "target_site_evaluability",
+        "numerator": "evaluable trace-target pairs",
+        "denominator": "102 x 3 predefined pairs; treated/control stratified",
+        "metric": "count and fraction"
+      },
+      {
+        "endpoint": "condition_target_region_recovery",
+        "numerator": "complete-evaluable treated conditions with >=1 site recovered in >=2/3 replicates",
+        "denominator": "complete-evaluable treated conditions among prespecified 32",
+        "metric": "count/denominator; primary"
+      },
+      {
+        "endpoint": "exact_target_site_recovery",
+        "numerator": "native event at exact target position; allele-compatible target substitution separately",
+        "denominator": "tool-evaluable treated trace-target pairs; each target separately",
+        "metric": "descriptive recovery, not sensitivity"
+      },
+      {
+        "endpoint": "condition_target_site_recovery",
+        "numerator": "complete-evaluable condition-sites with >=2/3 positive replicates",
+        "denominator": "three sites per complete-evaluable treated condition",
+        "metric": "secondary counts/fractions"
+      },
+      {
+        "endpoint": "additional_call_count",
+        "numerator": "unique admissible native SNVs/signals outside three target positions within tool-native coverage",
+        "denominator": "analysed traces, plus tool-covered/callable positions for labelled per-1000 rate",
+        "metric": "descriptive; native denominators not equivalent; never FPR"
+      }
+    ],
+    "PHFinder": [
+      {
+        "endpoint": "traces_accepted_and_analysed",
+        "numerator": "accepted and analysed counts separately",
+        "denominator": "189 attempted; locked-test stratum separately",
+        "metric": "counts and labelled fractions"
+      },
+      {
+        "endpoint": "published_event_evaluability",
+        "numerator": "tool-evaluable listed trace-events",
+        "denominator": "all unique listed positive trace-events; no exclusion by observed calls",
+        "metric": "count/denominator"
+      },
+      {
+        "endpoint": "published_positive_event_recovery",
+        "numerator": "evaluable listed trace-events with exact coordinate native event",
+        "denominator": "tool-evaluable listed positive trace-events",
+        "metric": "technical event recovery fraction, not diagnostic sensitivity"
+      },
+      {
+        "endpoint": "sample_position_recovery",
+        "numerator": "evaluable listed sample-position pairs with >=1 matching listed trace",
+        "denominator": "listed sample-position pairs with >=1 evaluable listed trace",
+        "metric": "count/fraction; replicate multiplicity reported"
+      },
+      {
+        "endpoint": "sample_any_event_recovery",
+        "numerator": "published-positive samples with >=1 recovered listed event",
+        "denominator": "published-positive samples with >=1 evaluable listed event",
+        "metric": "secondary; not complete sample truth"
+      },
+      {
+        "endpoint": "positional_concordance",
+        "numerator": "exact normalized coordinate matches",
+        "denominator": "evaluable listed events; no nearest-site tolerance",
+        "metric": "native observables separated"
+      },
+      {
+        "endpoint": "additional_signal_count",
+        "numerator": "native signals at unlisted trace-positions in fixed reporting interval",
+        "denominator": "analysed traces; tool-covered/callable bases additionally labelled",
+        "metric": "descriptive; unlisted is not false positive"
+      }
+    ],
+    "both": [
+      {
+        "endpoint": "orientation",
+        "definition": "Native alignment strand recorded; successes/failures by observed orientation. No matched-strand accuracy claim from unpaired traces."
+      },
+      {
+        "endpoint": "execution_failure",
+        "definition": "Count parse/align/detection/adapter/output failures among all attempted traces, including nonzero or semantic-zero-analysis errors."
+      },
+      {
+        "endpoint": "manual_intervention",
+        "definition": "Count setup and trace-specific interventions separately; no corrective rerun without logged cause/version review."
+      },
+      {
+        "endpoint": "portability",
+        "definition": "Per-command wall seconds and max RSS; CPU visible, GPU use, environment size and network need; no minimum-hardware inference."
+      }
+    ],
+    "comparison_denominators": "Always show attempted and tool-evaluable denominators, plus prespecified pairwise/common-evaluable intersection as secondary. Do not force a single pooled native callability model. No ranking.",
+    "zero_denominator": "NA, never zero recovery; include explicit reason."
+  },
+  "metric_guards": {
+    "file": "benchmark/comparative/metric_guard.tsv",
+    "prohibited": [
+      "specificity",
+      "FPR",
+      "PPV",
+      "F1",
+      "diagnostic sensitivity"
+    ],
+    "independent_negative_truth_required_for_change": true,
+    "NUMT": "Not a shared endpoint; do not infer absence of NUMT from mitochondrial alignment.",
+    "clinical_claims": false
+  },
+  "portability": {
+    "wall_and_memory": "/usr/bin/time -f '%e\\t%M' per command; MiB derived only by explicit KiB/1024; setup excluded and reported separately.",
+    "cpu": "os.cpu_count and CPU model at run start; native default threading unchanged",
+    "gpu": "Record yes/no; no GPU required by prescribed commands",
+    "environment": "Version list, executable/container SHA and size; host Bowtie2/shell identities; dependency restoration steps",
+    "network": "No network during analysis; missing software/reference fails preflight. Installation is separate logged preparation.",
+    "runs": "One run per trace per tool; no best-of-repeat timing; reruns only for documented technical failure, never tuning."
+  },
+  "missing_resource_behavior": {
+    "admitted_arm": "STOP preflight if any locked resource absent or hash mismatch; do not silently skip traces or use another reference.",
+    "held_arm": "Explicit NOT_ADMITTED; never zero-valued performance.",
+    "controls": "Original-reference and software sources remain local, do not download silently.",
+    "failure_is_not_no_event": true
+  },
+  "execution_safety": {
+    "full_run_now": false,
+    "max_original_pilot_traces": 3,
+    "output_root": "New empty directory under ignored benchmark/comparative/runtime only; no results/ or historical benchmark output destination.",
+    "read_scope": "External Castillo/PHFinder inputs and locked references only; no patient-cohort directories.",
+    "historical_outputs_readonly": true
+  }
+}

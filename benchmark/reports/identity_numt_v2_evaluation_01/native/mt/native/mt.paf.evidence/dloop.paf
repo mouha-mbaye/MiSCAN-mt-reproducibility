@@ -1,0 +1,14 @@
+BASE:MAF_812_Dloop_1	233	5	233	-	NC_012920.1	16569	8609	8840	206	235	19	NM:i:29	ms:i:212	AS:i:198	nn:i:0	tp:A:P	cm:i:3	s1:i:42	s2:i:0	de:f:0.0965	rl:i:0	cg:Z:112M5D6M3I31M1I18M2D57M	cs:Z::27*ag:8*ct:23*tc:18*ct:16*ct:12*tc:2-tttcc:6+tca:4*ca:3*at:7*tc:1*tc:7*ag:4+t:3*ct:5*tc:1*ct:3*ct:2-gc:3*ct:1*ct:12*ag:38
+FLANC:MAF_812_Dloop_1	293	5	233	-	NC_012920.1	16569	8609	8840	206	235	19	NM:i:29	ms:i:212	AS:i:198	nn:i:0	tp:A:P	cm:i:3	s1:i:42	s2:i:0	de:f:0.0965	rl:i:0	cg:Z:112M5D6M3I31M1I18M2D57M	cs:Z::27*ag:8*ct:23*tc:18*ct:16*ct:12*tc:2-tttcc:6+tca:4*ca:3*at:7*tc:1*tc:7*ag:4+t:3*ct:5*tc:1*ct:3*ct:2-gc:3*ct:1*ct:12*ag:38
+MT:MT_16449_16699	250	0	250	+	NC_012920.1	16569	8149	8399	250	250	60	NM:i:0	ms:i:500	AS:i:500	nn:i:0	tp:A:P	cm:i:39	s1:i:247	s2:i:0	de:f:0	rl:i:0	cg:Z:250M	cs:Z::250
+MT:LINEAIRE250	250	0	250	+	NC_012920.1	16569	7723	7973	250	250	60	NM:i:0	ms:i:500	AS:i:500	nn:i:0	tp:A:P	cm:i:40	s1:i:232	s2:i:0	de:f:0	rl:i:0	cg:Z:250M	cs:Z::250
+D:Q_FLANC	233	5	233	-	NC_012920.1	16569	8609	8840	206	235	19	NM:i:29	ms:i:212	AS:i:198	nn:i:0	tp:A:P	cm:i:3	s1:i:42	s2:i:0	de:f:0.0965	rl:i:0	cg:Z:112M5D6M3I31M1I18M2D57M	cs:Z::27*ag:8*ct:23*tc:18*ct:16*ct:12*tc:2-tttcc:6+tca:4*ca:3*at:7*tc:1*tc:7*ag:4+t:3*ct:5*tc:1*ct:3*ct:2-gc:3*ct:1*ct:12*ag:38
+D:COMP	207	0	207	-	NC_012920.1	16569	8085	8292	195	209	60	NM:i:14	ms:i:268	AS:i:266	nn:i:0	tp:A:P	cm:i:13	s1:i:98	s2:i:0	de:f:0.0625	rl:i:0	cg:Z:137M1I3M2D4M1I61M	cs:Z::111*ag:14*tc:3*gc:2*tc:3+g:3-gc:4+g:2*at:6*ag:1*ga:24*tc:1*gc:5*ag:16
+D:RC_CERCLE	250	0	250	-	NC_012920.1	16569	8149	8399	250	250	60	NM:i:0	ms:i:500	AS:i:500	nn:i:0	tp:A:P	cm:i:39	s1:i:247	s2:i:0	de:f:0	rl:i:0	cg:Z:250M	cs:Z::250
+M2:POLYC	200	0	200	+	NC_012920.1	16569	8498	8698	200	200	60	NM:i:0	ms:i:400	AS:i:400	nn:i:0	tp:A:P	cm:i:30	s1:i:188	s2:i:0	de:f:0	rl:i:0	cg:Z:200M	cs:Z::200
+M2:INS_CERCLE	252	0	252	+	NC_012920.1	16569	8149	8399	250	252	60	NM:i:2	ms:i:486	AS:i:484	nn:i:0	tp:A:P	cm:i:34	s1:i:239	s2:i:0	de:f:0.0040	rl:i:0	cg:Z:119M2I131M	cs:Z::119+gc:131
+D:COMP_GAP	233	5	233	-	NC_012920.1	16569	8609	8840	220	232	60	NM:i:12	ms:i:342	AS:i:338	nn:i:0	tp:A:P	cm:i:18	s1:i:155	s2:i:0	de:f:0.0435	rl:i:0	cg:Z:118M2D34M1I18M2D57M	cs:Z::118-ct:34+t:3*ct:5*tc:1*ct:3*ct:2-gc:3*ct:1*ct:12*ag:38
+D:COMP_FLANC	293	5	233	-	NC_012920.1	16569	8609	8840	220	232	60	NM:i:12	ms:i:342	AS:i:338	nn:i:0	tp:A:P	cm:i:18	s1:i:155	s2:i:0	de:f:0.0435	rl:i:0	cg:Z:118M2D34M1I18M2D57M	cs:Z::118-ct:34+t:3*ct:5*tc:1*ct:3*ct:2-gc:3*ct:1*ct:12*ag:38
+D:CHIM_NUC_MT	240	120	240	+	NC_012920.1	16569	7723	7843	120	120	60	NM:i:0	ms:i:240	AS:i:240	nn:i:0	tp:A:P	cm:i:17	s1:i:113	s2:i:0	de:f:0	rl:i:0	cg:Z:120M	cs:Z::120
+D:CHIM_CERCLE_RC	220	0	71	-	NC_012920.1	16569	8238	8309	71	71	60	NM:i:0	ms:i:142	AS:i:142	nn:i:0	tp:A:P	cm:i:13	s1:i:70	s2:i:0	de:f:0	rl:i:0	cg:Z:71M	cs:Z::71
+D:Q_ANCRAGE	195	0	46	-	NC_012920.1	16569	8238	8284	46	46	16	NM:i:0	ms:i:92	AS:i:92	nn:i:0	tp:A:P	cm:i:4	s1:i:36	s2:i:0	de:f:0	rl:i:0	cg:Z:46M	cs:Z::46

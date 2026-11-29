@@ -1,0 +1,127 @@
+dataset: "CASTILLO_2024"
+stage: "B4b"
+analysis_role: "CONFIRMATORY_EXTERNAL_TECHNICAL_EVALUATION"
+lock_date: "2026-09-01"
+
+dataset_lock:
+  b4a_commit_sha: "3a7e87a90d1c42c8477d6f0986e1ee1c0e09682a"
+  branch: "benchmark"
+  repository_commit_sha: "382b2d34ab9f078575cb6c560546207e0b45e26b"
+  repository_tree_sha: "1745a1961d6643f8116c42f30d521fab72ea8d6a"
+  expected_trace_count: 102
+  expected_conditions: 34
+  expected_replicates_per_condition: 3
+  prespecified_rCRS_positions: [8592, 8595, 8599]
+
+analytical_units:
+  trace: "one_AB1_file"
+  trace_site: "one_AB1_x_one_prespecified_site"
+  condition_site: "one_experimental_condition_x_one_prespecified_site"
+
+primary_unit: "CONDITION"
+primary_endpoint: "CONDITION_LEVEL_TARGET_REGION_RECOVERY"
+primary_population:
+  condition_families: ["DDCBE", "ALPHA_DDCBE"]
+  expected_primary_editor_conditions: 32
+  require_three_evaluable_replicates: true
+  require_all_three_prespecified_sites: true
+primary_interval: "WILSON_95_PERCENT"
+
+condition_recovery_rule: "at_least_1_prespecified_site_reproduced"
+condition_not_recovered_rule: "0_prespecified_sites_reproduced"
+site_reproduction_rule: ">=2_of_3_candidate_replicates"
+site_partial_rule: "1_of_3_candidate_replicates"
+site_not_reproduced_rule: "0_of_3_candidate_replicates"
+require_three_evaluable_replicates_primary: true
+require_all_three_prespecified_sites_primary: true
+retain_exact_candidate_replication_distribution: true
+expected_primary_editor_conditions: 32
+site_level_analysis_role: "SECONDARY"
+site_level_positive_truth_available: false
+
+evaluability:
+  statuses: ["EVALUABLE", "NOT_EVALUABLE"]
+  require_parseable_ABIF: true
+  require_unambiguous_rCRS_projection: true
+  require_locked_callable_region: true
+  require_frozen_v3_position_classification: true
+  callability_rule_changes_allowed: false
+
+secondary_endpoints:
+  - "CONDITION_SITE_REPLICATE_CANDIDATE_DISTRIBUTION_0_1_2_3_OF_3"
+  - "NUMBER_OF_REPRODUCED_TARGET_SITES_0_1_2_3"
+  - "SITE_SPECIFIC_REPRODUCTION_C7_C10_C14"
+  - "HIGH_CONFIDENCE_CHROMATOGRAPHIC_SUPPORT"
+  - "EXPERIMENTAL_CONTROL_CANDIDATE_RATE"
+  - "BACKGROUND_CANDIDATE_BURDEN_PER_1000_CALLABLE_POSITIONS"
+  - "PUBLISHED_CHROMATOGRAPHIC_ESTIMATE_CONCORDANCE_IF_USABLE"
+  - "CONDITION_LEVEL_NGS_CONTEXT_IF_UNAMBIGUOUS"
+
+bootstrap_seed: 20260901
+bootstrap_replicates: 5000
+bootstrap_cluster: "condition_id"
+bootstrap_role: "SECONDARY"
+
+non_evaluable_primary_handling: "EXCLUDE_UNLESS_3_OF_3_EVALUABLE"
+non_evaluable_lower_bound_handling: "TREAT_AS_NO_RECOVERY_ONLY_IN_LABELED_LOWER_BOUND_ANALYSIS"
+control_interpretation: "EXPERIMENTAL_CONTROL_ONLY"
+negative_truth_available: false
+exact_ab1_ngs_match_available: false
+ngs_role: "SUPPORTIVE_CONDITION_LEVEL_CONTEXT_ONLY"
+
+main_ratio_relationship_note: "minor_peak_fraction_equals_main_ratio_divided_by_one_plus_main_ratio"
+minor_peak_fraction_is_VAF: false
+published_editing_evidence:
+  resolution: "CONDITION_MEAN"
+  domain: "SANGER_EDITR_CHROMATOGRAPHIC"
+  usable_for_condition_level_analysis: true
+  usable_for_site_level_analysis: false
+  condition_level_methods:
+    - "SPEARMAN_PUBLISHED_MEAN_VS_NUMBER_OF_REPRODUCED_SITES"
+    - "SPEARMAN_PUBLISHED_MEAN_VS_CONDITION_TARGET_REGION_MEDIAN_MAIN_RATIO"
+    - "DESCRIPTIVE_PUBLISHED_MEAN_BY_CONDITION_RECOVERY_STATUS"
+  condition_target_region_median_main_ratio_definition: "median_across_all_evaluable_prespecified_trace_sites_within_condition"
+
+retuning_allowed: false
+threshold_changes_allowed: false
+frozen_v3_changes_allowed: false
+endpoint_changes_after_results_allowed: false
+
+frozen_v3_sha256: "84050f7d8e1405d4043986b95ee0abc0ee5f2bf1469140c1e896b6c8603efee5"
+pipeline_screen_executed: false
+frozen_v3_castillo_results_seen: false
+thresholds_modified: false
+retuning_performed: false
+endpoints_modified_after_results: false
+
+allowed_terminology:
+  - "candidate chromatographic signal"
+  - "candidate recovery"
+  - "prespecified target-site recovery"
+  - "replicate consistency"
+  - "high-confidence chromatographic support"
+  - "external technical replication"
+  - "human mitochondrial external dataset"
+  - "experimental control"
+  - "background candidate burden"
+  - "published chromatographic editing estimate"
+  - "condition-level target-region recovery"
+  - "reproduced target site"
+  - "number of reproduced target sites"
+  - "prespecified target site"
+
+prohibited_terminology:
+  - "confirmed heteroplasmy"
+  - "true heteroplasmy"
+  - "clinical validation"
+  - "diagnostic sensitivity"
+  - "diagnostic specificity"
+  - "false-positive rate"
+  - "true negative"
+  - "PPV"
+  - "NPV"
+  - "orthogonal biological confirmation"
+  - "VAF estimated from minor_peak_fraction"
+  - "site-level sensitivity"
+  - "96 published-positive sites"
+  - "96 known-positive condition-sites"

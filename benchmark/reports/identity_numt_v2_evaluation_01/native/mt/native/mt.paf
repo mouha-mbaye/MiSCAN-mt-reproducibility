@@ -1,0 +1,24 @@
+MT:MT_14746_15046	300	0	300	+	NC_012920.1	16569	14746	15046	300	300	60	NM:i:0	ms:i:600	AS:i:600	nn:i:0	tp:A:P	cm:i:48	s1:i:292	s2:i:0	de:f:0	rl:i:0	cg:Z:300M	cs:Z::300
+D:CHIMERE	240	0	120	+	NC_012920.1	16569	14746	14866	120	120	60	NM:i:0	ms:i:240	AS:i:240	nn:i:0	tp:A:P	cm:i:16	s1:i:107	s2:i:0	de:f:0	rl:i:0	cg:Z:120M	cs:Z::120
+M2:CYB100	100	0	100	+	NC_012920.1	16569	14746	14846	100	100	60	NM:i:0	ms:i:200	AS:i:200	nn:i:0	tp:A:P	cm:i:12	s1:i:86	s2:i:0	de:f:0	rl:i:0	cg:Z:100M	cs:Z::100
+D:Q_INTERNE	100	0	100	+	NC_012920.1	16569	14746	14846	100	100	60	NM:i:0	ms:i:200	AS:i:200	nn:i:0	tp:A:P	cm:i:12	s1:i:86	s2:i:0	de:f:0	rl:i:0	cg:Z:100M	cs:Z::100
+BASE:MAF_812_Dloop_1	233	5	233	-	NC_012920.1	16569	340	571	206	235	19	tp:A:P	cg:Z:112M5D6M3I31M1I18M2D57M	cs:Z::27*ag:8*ct:23*tc:18*ct:16*ct:12*tc:2-tttcc:6+tca:4*ca:3*at:7*tc:1*tc:7*ag:4+t:3*ct:5*tc:1*ct:3*ct:2-gc:3*ct:1*ct:12*ag:38	NM:i:29	AS:i:198	os:i:198	oc:Z:1	op:i:1	on:i:1	ro:i:8300
+FLANC:MAF_812_Dloop_1	293	5	233	-	NC_012920.1	16569	340	571	206	235	19	tp:A:P	cg:Z:112M5D6M3I31M1I18M2D57M	cs:Z::27*ag:8*ct:23*tc:18*ct:16*ct:12*tc:2-tttcc:6+tca:4*ca:3*at:7*tc:1*tc:7*ag:4+t:3*ct:5*tc:1*ct:3*ct:2-gc:3*ct:1*ct:12*ag:38	NM:i:29	AS:i:198	os:i:198	oc:Z:2	op:i:1	on:i:1	ro:i:8300
+MT:MT_16449_16699	250	0	120	+	NC_012920.1	16569	16449	16569	120	120	60	tp:A:P	cg:Z:120M	cs:Z::120	NM:i:0	AS:i:500	os:i:500	oc:Z:3	op:i:1	on:i:2	ro:i:8300
+MT:MT_16449_16699	250	120	250	+	NC_012920.1	16569	0	130	130	130	60	tp:A:P	cg:Z:130M	cs:Z::130	NM:i:0	AS:i:0	os:i:500	oc:Z:3	op:i:2	on:i:2	ro:i:8300
+MT:LINEAIRE250	250	0	250	+	NC_012920.1	16569	16023	16273	250	250	60	tp:A:P	cg:Z:250M	cs:Z::250	NM:i:0	AS:i:500	os:i:500	oc:Z:4	op:i:1	on:i:1	ro:i:8300
+D:Q_FLANC	233	5	233	-	NC_012920.1	16569	340	571	206	235	19	tp:A:P	cg:Z:112M5D6M3I31M1I18M2D57M	cs:Z::27*ag:8*ct:23*tc:18*ct:16*ct:12*tc:2-tttcc:6+tca:4*ca:3*at:7*tc:1*tc:7*ag:4+t:3*ct:5*tc:1*ct:3*ct:2-gc:3*ct:1*ct:12*ag:38	NM:i:29	AS:i:198	os:i:198	oc:Z:5	op:i:1	on:i:1	ro:i:8300
+D:COMP	207	23	207	-	NC_012920.1	16569	16385	16569	174	186	60	tp:A:P	cg:Z:137M1I3M2D4M1I38M	cs:Z::111*ag:14*tc:3*gc:2*tc:3+g:3-gc:4+g:2*at:6*ag:1*ga:24*tc:1	NM:i:12	AS:i:266	os:i:266	oc:Z:6	op:i:1	on:i:2	ro:i:8300
+D:COMP	207	0	23	-	NC_012920.1	16569	0	23	21	23	60	tp:A:P	cg:Z:23M	cs:Z:*gc:5*ag:16	NM:i:2	AS:i:0	os:i:266	oc:Z:6	op:i:2	on:i:2	ro:i:8300
+D:RC_CERCLE	250	130	250	-	NC_012920.1	16569	16449	16569	120	120	60	tp:A:P	cg:Z:120M	cs:Z::120	NM:i:0	AS:i:500	os:i:500	oc:Z:7	op:i:1	on:i:2	ro:i:8300
+D:RC_CERCLE	250	0	130	-	NC_012920.1	16569	0	130	130	130	60	tp:A:P	cg:Z:130M	cs:Z::130	NM:i:0	AS:i:0	os:i:500	oc:Z:7	op:i:2	on:i:2	ro:i:8300
+M2:POLYC	200	0	200	+	NC_012920.1	16569	229	429	200	200	60	tp:A:P	cg:Z:200M	cs:Z::200	NM:i:0	AS:i:400	os:i:400	oc:Z:8	op:i:1	on:i:1	ro:i:8300
+M2:INS_CERCLE	252	0	122	+	NC_012920.1	16569	16449	16569	120	122	60	tp:A:P	cg:Z:119M2I1M	cs:Z::119+gc:1	NM:i:2	AS:i:484	os:i:484	oc:Z:9	op:i:1	on:i:2	ro:i:8300
+M2:INS_CERCLE	252	122	252	+	NC_012920.1	16569	0	130	130	130	60	tp:A:P	cg:Z:130M	cs:Z::130	NM:i:0	AS:i:0	os:i:484	oc:Z:9	op:i:2	on:i:2	ro:i:8300
+D:COMP_GAP	233	5	233	-	NC_012920.1	16569	340	571	220	232	60	tp:A:P	cg:Z:118M2D34M1I18M2D57M	cs:Z::118-ct:34+t:3*ct:5*tc:1*ct:3*ct:2-gc:3*ct:1*ct:12*ag:38	NM:i:12	AS:i:338	os:i:338	oc:Z:10	op:i:1	on:i:1	ro:i:8300
+D:COMP_FLANC	293	5	233	-	NC_012920.1	16569	340	571	220	232	60	tp:A:P	cg:Z:118M2D34M1I18M2D57M	cs:Z::118-ct:34+t:3*ct:5*tc:1*ct:3*ct:2-gc:3*ct:1*ct:12*ag:38	NM:i:12	AS:i:338	os:i:338	oc:Z:11	op:i:1	on:i:1	ro:i:8300
+D:CHIM_NUC_MT	240	120	240	+	NC_012920.1	16569	16023	16143	120	120	60	tp:A:P	cg:Z:120M	cs:Z::120	NM:i:0	AS:i:240	os:i:240	oc:Z:12	op:i:1	on:i:1	ro:i:8300
+D:CHIM_CERCLE_RC	220	40	71	-	NC_012920.1	16569	16538	16569	31	31	60	tp:A:P	cg:Z:31M	cs:Z::31	NM:i:0	AS:i:142	os:i:142	oc:Z:13	op:i:1	on:i:2	ro:i:8300
+D:CHIM_CERCLE_RC	220	0	40	-	NC_012920.1	16569	0	40	40	40	60	tp:A:P	cg:Z:40M	cs:Z::40	NM:i:0	AS:i:0	os:i:142	oc:Z:13	op:i:2	on:i:2	ro:i:8300
+D:Q_ANCRAGE	195	15	46	-	NC_012920.1	16569	16538	16569	31	31	16	tp:A:P	cg:Z:31M	cs:Z::31	NM:i:0	AS:i:92	os:i:92	oc:Z:14	op:i:1	on:i:2	ro:i:8300
+D:Q_ANCRAGE	195	0	15	-	NC_012920.1	16569	0	15	15	15	16	tp:A:P	cg:Z:15M	cs:Z::15	NM:i:0	AS:i:0	os:i:92	oc:Z:14	op:i:2	on:i:2	ro:i:8300

@@ -1,0 +1,6 @@
+scope	callable_positions	candidate_signals	high_confidence_signals	candidate_burden_per_1000_callable_positions	high_confidence_burden_per_1000_callable_positions
+GLOBAL	32227	2	0	0.0620597635523009	0
+DDCBE	15143	1	0	0.0660371128574259	0
+ALPHA_DDCBE	14847	1	0	0.0673536741429245	0
+UNTREATED_CONTROL	1109	0	0	0	0
+TALE_FREE_SDDDATOX_CONTROL	1128	0	0	0	0

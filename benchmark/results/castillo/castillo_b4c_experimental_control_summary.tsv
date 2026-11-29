@@ -1,0 +1,3 @@
+condition_family	interpretation	n_trace_sites	n_evaluable	n_candidate	n_high_confidence	experimental_control_candidate_rate	n_0_of_3	n_1_of_3	n_2_of_3	n_3_of_3
+TALE_FREE_SDDDATOX_CONTROL	EXPERIMENTAL_CONTROL_ONLY	9	9	0	0	0	3	0	0	0
+UNTREATED_CONTROL	EXPERIMENTAL_CONTROL_ONLY	9	9	0	0	0	3	0	0	0

@@ -1,0 +1,8 @@
+source_id	source_type	source_location	locked_version	sha256_or_tree_sha	role
+GITHUB_REPOSITORY	Git repository	https://github.com/srcastillo/DdCBEs	382b2d34ab9f078575cb6c560546207e0b45e26b	1745a1961d6643f8116c42f30d521fab72ea8d6a	Raw AB1 source
+PUBLICATION	Peer-reviewed article	https://doi.org/10.1089/hum.2024.073	DOI_VERSION_OF_RECORD	NA	Experimental and analytical methods
+FULL_TEXT	Full text	https://pmc.ncbi.nlm.nih.gov/articles/PMC11511777/	PMC11511777	NA	Methods and data-availability audit
+SUPPLEMENTARY_TABLE_S2	Supplementary table	https://journals.sagepub.com/doi/suppl/10.1089/hum.2024.073/suppl_file/sj-pdf-8-hgt-10.1089_hum.2024.073.pdf	DOI_SUPPLEMENT_S2	NA	TALE target sequences
+SUPPLEMENTARY_TABLE_S4	Supplementary table	https://journals.sagepub.com/doi/suppl/10.1089/hum.2024.073/suppl_file/sj-pdf-10-hgt-10.1089_hum.2024.073.pdf	DOI_SUPPLEMENT_S4	NA	Sanger and NGS primer provenance
+NCBI_SRA	Sequence Read Archive	PRJNA1111950	PRJNA1111950_METADATA_2026-09-01	10b86adeec3710a1df960ce2276bb46da747562e2bbc30cbde25b9d0a5e9118c	Orthogonal-data inventory
+PROJECT_RCRS	Reference FASTA	assets/reference/NC_012920.1.fasta	NC_012920.1	fc392cde8e63b4d2e3a870bb97cc0626dea33d46dfb8abdebffada040f42ec92	Coordinate mapping reference

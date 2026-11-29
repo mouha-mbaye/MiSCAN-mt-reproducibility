@@ -1,0 +1,46 @@
+dataset	tool	trace_key	category	cause	reason
+PHFinder	heteroplasmy screening module	MN023/5983_94.ab1	NOT_EVALUABLE	input-related historical projection unavailable	Native projection unavailable
+PHFinder	heteroplasmy screening module	MN086/4954_79.ab1	NOT_EVALUABLE	input-related historical projection unavailable	Native projection unavailable
+PHFinder	heteroplasmy screening module	MN003/4210_17.ab1	NOT_EVALUABLE	input-related historical projection unavailable	Native projection unavailable
+PHFinder	heteroplasmy screening module	MN001/4254_24.ab1	NOT_EVALUABLE	input-related historical projection unavailable	Native projection unavailable
+PHFinder	heteroplasmy screening module	MN082/4627_6.ab1	NOT_EVALUABLE	input-related historical projection unavailable	Native projection unavailable
+PHFinder	heteroplasmy screening module	MN085/4954_82.ab1	NOT_EVALUABLE	input-related historical projection unavailable	Native projection unavailable
+PHFinder	heteroplasmy screening module	MN094/4948_49.ab1	NOT_EVALUABLE	input-related historical projection unavailable	Native projection unavailable
+PHFinder	heteroplasmy screening module	MN083/4948_22.ab1	NOT_EVALUABLE	input-related historical projection unavailable	Native projection unavailable
+PHFinder	heteroplasmy screening module	MN084/4601_62.ab1	NOT_EVALUABLE	input-related historical projection unavailable	Native projection unavailable
+PHFinder	heteroplasmy screening module	MN089/4954_59.ab1	NOT_EVALUABLE	input-related historical projection unavailable	Native projection unavailable
+PHFinder	heteroplasmy screening module	MN075/5096_27.ab1	NOT_EVALUABLE	input-related historical projection unavailable	Native projection unavailable
+PHFinder	heteroplasmy screening module	MN001/4210_18.ab1	NOT_EVALUABLE	input-related historical projection unavailable	Native projection unavailable
+PHFinder	heteroplasmy screening module	MN001/5094_6.ab1	NOT_EVALUABLE	input-related historical projection unavailable	Native projection unavailable
+PHFinder	heteroplasmy screening module	MN088/5311_43.ab1	NOT_EVALUABLE	input-related historical projection unavailable	Native projection unavailable
+PHFinder	heteroplasmy screening module	MN073/4603_81.ab1	NOT_EVALUABLE	input-related historical projection unavailable	Native projection unavailable
+PHFinder	heteroplasmy screening module	MN021/5981_9.ab1	NOT_EVALUABLE	input-related historical projection unavailable	Native projection unavailable
+PHFinder	heteroplasmy screening module	MN092/4948_51.ab1	NOT_EVALUABLE	input-related historical projection unavailable	Native projection unavailable
+PHFinder	heteroplasmy screening module	MN056/4730_56.ab1	NOT_EVALUABLE	input-related historical projection unavailable	Native projection unavailable
+PHFinder	heteroplasmy screening module	MN085/5311_46.ab1	NOT_EVALUABLE	input-related historical projection unavailable	Native projection unavailable
+PHFinder	heteroplasmy screening module	MN094/4954_49.ab1	NOT_EVALUABLE	input-related historical projection unavailable	Native projection unavailable
+PHFinder	heteroplasmy screening module	MN033/5501_48.ab1	NOT_EVALUABLE	input-related historical projection unavailable	Native projection unavailable
+PHFinder	Tracy	MN023/5983_94.ab1	EXECUTION_FAILED	input-related native trace-length restriction; defaults unchanged	Native process nonzero: align
+PHFinder	Tracy	MN086/4954_79.ab1	EXECUTION_FAILED	input-related native trace-length restriction; defaults unchanged	Native process nonzero: align
+PHFinder	Tracy	MN082/4627_6.ab1	EXECUTION_FAILED	input-related native trace-length restriction; defaults unchanged	Native process nonzero: align
+PHFinder	Tracy	MN085/4954_82.ab1	EXECUTION_FAILED	input-related native trace-length restriction; defaults unchanged	Native process nonzero: align
+PHFinder	Tracy	MN094/4948_49.ab1	EXECUTION_FAILED	input-related native trace-length restriction; defaults unchanged	Native process nonzero: align
+PHFinder	Tracy	MN083/4948_22.ab1	EXECUTION_FAILED	input-related native trace-length restriction; defaults unchanged	Native process nonzero: align
+PHFinder	Tracy	MN089/4954_59.ab1	EXECUTION_FAILED	input-related native trace-length restriction; defaults unchanged	Native process nonzero: align
+PHFinder	Tracy	MN075/5096_27.ab1	EXECUTION_FAILED	input-related native trace-length restriction; defaults unchanged	Native process nonzero: align
+PHFinder	Tracy	MN001/5094_6.ab1	EXECUTION_FAILED	input-related native trace-length restriction; defaults unchanged	Native process nonzero: align
+PHFinder	Tracy	MN088/5311_43.ab1	EXECUTION_FAILED	input-related native trace-length restriction; defaults unchanged	Native process nonzero: align
+PHFinder	Tracy	MN073/4603_81.ab1	EXECUTION_FAILED	input-related native trace-length restriction; defaults unchanged	Native process nonzero: align
+PHFinder	Tracy	MN021/5981_9.ab1	EXECUTION_FAILED	input-related native trace-length restriction; defaults unchanged	Native process nonzero: align
+PHFinder	Tracy	MN092/4948_51.ab1	EXECUTION_FAILED	input-related native trace-length restriction; defaults unchanged	Native process nonzero: align
+PHFinder	Tracy	MN056/4730_56.ab1	EXECUTION_FAILED	input-related native trace-length restriction; defaults unchanged	Native process nonzero: align
+PHFinder	Tracy	MN085/5311_46.ab1	EXECUTION_FAILED	input-related native trace-length restriction; defaults unchanged	Native process nonzero: align
+PHFinder	Tracy	MN094/4954_49.ab1	EXECUTION_FAILED	input-related native trace-length restriction; defaults unchanged	Native process nonzero: align
+PHFinder	Tracy	MN033/5501_48.ab1	EXECUTION_FAILED	input-related native trace-length restriction; defaults unchanged	Native process nonzero: align
+PHFinder	heteroplasmy screening module	MN096/4310_39.ab1	INPUT_REJECTED	input-related	'data' must be of a vector type, was 'NULL'
+PHFinder	heteroplasmy screening module	MN098/5096_9.ab1	NOT_EVALUABLE	input-related historical projection unavailable	Native projection unavailable
+PHFinder	heteroplasmy screening module	MN099/4303_3.ab1	NOT_EVALUABLE	input-related historical projection unavailable	Native projection unavailable
+PHFinder	heteroplasmy screening module	MN098/5099_10.ab1	NOT_EVALUABLE	input-related historical projection unavailable	Native projection unavailable
+PHFinder	Tracy	MN096/4310_39.ab1	EXECUTION_FAILED	input-related missing native basecalls	Native process nonzero: align
+PHFinder	Tracy	MN098/5096_9.ab1	EXECUTION_FAILED	input-related native trace-length restriction; defaults unchanged	Native process nonzero: align
+PHFinder	Tracy	MN098/5099_10.ab1	EXECUTION_FAILED	input-related native trace-length restriction; defaults unchanged	Native process nonzero: align

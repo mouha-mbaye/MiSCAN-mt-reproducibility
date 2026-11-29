@@ -1,0 +1,7 @@
+condition_family	target_id	rCRS_position	n_condition_sites	n_evaluable_condition_sites	n_0_of_3	n_1_of_3	n_2_of_3	n_3_of_3	n_reproduced_site	n_partial_site	n_not_reproduced_site	n_not_primary_evaluable
+ALPHA_DDCBE	ATP6_C7	8592	16	14	0	0	3	11	14	0	0	2
+DDCBE	ATP6_C7	8592	16	15	0	0	3	12	15	0	0	1
+ALPHA_DDCBE	ATP6_C10	8595	16	14	4	0	0	10	10	0	4	2
+DDCBE	ATP6_C10	8595	16	15	4	1	0	10	10	1	4	1
+ALPHA_DDCBE	ATP6_C14	8599	16	16	15	0	0	1	1	0	15	0
+DDCBE	ATP6_C14	8599	16	16	15	0	1	0	1	0	15	0

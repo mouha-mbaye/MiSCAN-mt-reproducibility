@@ -1,0 +1,712 @@
+univers	read_id	sujet	locus	panneau	lot	bloc	scenario	provenance	L	preuve_off	preuve_on	changement_preuve	contribue_off	contribue_on	changement_contribution	veto_off	veto_on	mt_mapped	mt_I	mt_C	mt_B	complexe_sujet_off	complexe_sujet_on	complexe_read_off	complexe_read_on	nuc_mapped_on	nuc_I_on	nuc_C_on	nuc_B_on
+AB	READ_D01_001_01	SYN_D01_001	DLOOP	AB			D01	mtDNA	400	mt	mt	False	True	True	False			True	1.0	1.0	400	False	False	False	False	False			
+AB	READ_D01_002_01	SYN_D01_002	DLOOP	AB			D01	mtDNA	400	mt	mt	False	True	True	False			True	1.0	1.0	400	False	False	False	False	False			
+AB	READ_D01_003_01	SYN_D01_003	DLOOP	AB			D01	mtDNA	400	mt	mt	False	True	True	False			True	1.0	1.0	400	False	False	False	False	False			
+AB	READ_D01_004_01	SYN_D01_004	DLOOP	AB			D01	mtDNA	400	mt	mt	False	True	True	False			True	1.0	1.0	400	False	False	False	False	False			
+AB	READ_D01_005_01	SYN_D01_005	DLOOP	AB			D01	mtDNA	400	mt	mt	False	True	True	False			True	1.0	1.0	400	False	False	False	False	False			
+AB	READ_D01_006_01	SYN_D01_006	DLOOP	AB			D01	mtDNA	400	mt	mt	False	True	True	False			True	1.0	1.0	400	False	False	False	False	False			
+AB	READ_D01_007_01	SYN_D01_007	DLOOP	AB			D01	mtDNA	400	mt	mt	False	True	True	False			True	1.0	1.0	400	False	False	False	False	False			
+AB	READ_D01_008_01	SYN_D01_008	DLOOP	AB			D01	mtDNA	400	mt	mt	False	True	True	False			True	1.0	1.0	400	False	False	False	False	False			
+AB	READ_D01_009_01	SYN_D01_009	DLOOP	AB			D01	mtDNA	400	mt	mt	False	True	True	False			True	1.0	1.0	400	False	False	False	False	False			
+AB	READ_D01_010_01	SYN_D01_010	DLOOP	AB			D01	mtDNA	400	mt	mt	False	True	True	False			True	1.0	1.0	400	False	False	False	False	False			
+AB	READ_D01_011_01	SYN_D01_011	DLOOP	AB			D01	mtDNA	400	mt	mt	False	True	True	False			True	1.0	1.0	400	False	False	False	False	False			
+AB	READ_D01_012_01	SYN_D01_012	DLOOP	AB			D01	mtDNA	400	mt	mt	False	True	True	False			True	1.0	1.0	400	False	False	False	False	False			
+AB	READ_D01_013_01	SYN_D01_013	DLOOP	AB			D01	mtDNA	400	mt	mt	False	True	True	False			True	1.0	1.0	400	False	False	False	False	False			
+AB	READ_D01_014_01	SYN_D01_014	DLOOP	AB			D01	mtDNA	400	mt	mt	False	True	True	False			True	1.0	1.0	400	False	False	False	False	False			
+AB	READ_D01_015_01	SYN_D01_015	DLOOP	AB			D01	mtDNA	400	mt	mt	False	True	True	False			True	1.0	1.0	400	False	False	False	False	False			
+AB	READ_D01_016_01	SYN_D01_016	DLOOP	AB			D01	mtDNA	400	mt	mt	False	True	True	False			True	1.0	1.0	400	False	False	False	False	False			
+AB	READ_D01_017_01	SYN_D01_017	DLOOP	AB			D01	mtDNA	400	mt	mt	False	True	True	False			True	1.0	1.0	400	False	False	False	False	False			
+AB	READ_D01_018_01	SYN_D01_018	DLOOP	AB			D01	mtDNA	400	mt	mt	False	True	True	False			True	1.0	1.0	400	False	False	False	False	False			
+AB	READ_D01_019_01	SYN_D01_019	DLOOP	AB			D01	mtDNA	400	mt	mt	False	True	True	False			True	1.0	1.0	400	False	False	False	False	False			
+AB	READ_D01_020_01	SYN_D01_020	DLOOP	AB			D01	mtDNA	400	mt	mt	False	True	True	False			True	1.0	1.0	400	False	False	False	False	False			
+AB	READ_D02_001_01	SYN_D02_001	DLOOP	AB			D02	mtDNA	400	mt	mt	False	True	True	False			True	1.0	1.0	400	False	False	False	False	False			
+AB	READ_D02_002_01	SYN_D02_002	DLOOP	AB			D02	mtDNA	400	mt	mt	False	True	True	False			True	1.0	1.0	400	False	False	False	False	False			
+AB	READ_D02_003_01	SYN_D02_003	DLOOP	AB			D02	mtDNA	400	mt	mt	False	True	True	False			True	1.0	1.0	400	False	False	False	False	False			
+AB	READ_D02_004_01	SYN_D02_004	DLOOP	AB			D02	mtDNA	400	mt	mt	False	True	True	False			True	1.0	1.0	400	False	False	False	False	False			
+AB	READ_D02_005_01	SYN_D02_005	DLOOP	AB			D02	mtDNA	400	mt	mt	False	True	True	False			True	1.0	1.0	400	False	False	False	False	False			
+AB	READ_D02_006_01	SYN_D02_006	DLOOP	AB			D02	mtDNA	400	mt	mt	False	True	True	False			True	1.0	1.0	400	False	False	False	False	False			
+AB	READ_D02_007_01	SYN_D02_007	DLOOP	AB			D02	mtDNA	400	mt	mt	False	True	True	False			True	1.0	1.0	400	False	False	False	False	False			
+AB	READ_D02_008_01	SYN_D02_008	DLOOP	AB			D02	mtDNA	400	mt	mt	False	True	True	False			True	1.0	1.0	400	False	False	False	False	False			
+AB	READ_D02_009_01	SYN_D02_009	DLOOP	AB			D02	mtDNA	400	mt	mt	False	True	True	False			True	1.0	1.0	400	False	False	False	False	False			
+AB	READ_D02_010_01	SYN_D02_010	DLOOP	AB			D02	mtDNA	400	mt	mt	False	True	True	False			True	1.0	1.0	400	False	False	False	False	False			
+AB	READ_D02_011_01	SYN_D02_011	DLOOP	AB			D02	mtDNA	400	mt	mt	False	True	True	False			True	1.0	1.0	400	False	False	False	False	False			
+AB	READ_D02_012_01	SYN_D02_012	DLOOP	AB			D02	mtDNA	400	mt	mt	False	True	True	False			True	1.0	1.0	400	False	False	False	False	False			
+AB	READ_D02_013_01	SYN_D02_013	DLOOP	AB			D02	mtDNA	400	mt	mt	False	True	True	False			True	1.0	1.0	400	False	False	False	False	False			
+AB	READ_D02_014_01	SYN_D02_014	DLOOP	AB			D02	mtDNA	400	mt	mt	False	True	True	False			True	1.0	1.0	400	False	False	False	False	False			
+AB	READ_D02_015_01	SYN_D02_015	DLOOP	AB			D02	mtDNA	400	mt	mt	False	True	True	False			True	1.0	1.0	400	False	False	False	False	False			
+AB	READ_D02_016_01	SYN_D02_016	DLOOP	AB			D02	mtDNA	400	mt	mt	False	True	True	False			True	1.0	1.0	400	False	False	False	False	False			
+AB	READ_D02_017_01	SYN_D02_017	DLOOP	AB			D02	mtDNA	400	mt	mt	False	True	True	False			True	1.0	1.0	400	False	False	False	False	False			
+AB	READ_D02_018_01	SYN_D02_018	DLOOP	AB			D02	mtDNA	400	mt	mt	False	True	True	False			True	1.0	1.0	400	False	False	False	False	False			
+AB	READ_D02_019_01	SYN_D02_019	DLOOP	AB			D02	mtDNA	400	mt	mt	False	True	True	False			True	1.0	1.0	400	False	False	False	False	False			
+AB	READ_D02_020_01	SYN_D02_020	DLOOP	AB			D02	mtDNA	400	mt	mt	False	True	True	False			True	1.0	1.0	400	False	False	False	False	False			
+AB	READ_D03_001_01	SYN_D03_001	DLOOP	AB			D03	mtDNA	400	mt	mt	False	True	True	False			True	0.9975	1.0	400	False	False	False	False	False			
+AB	READ_D03_002_01	SYN_D03_002	DLOOP	AB			D03	mtDNA	400	mt	mt	False	True	True	False			True	0.9975	1.0	400	False	False	False	False	False			
+AB	READ_D03_003_01	SYN_D03_003	DLOOP	AB			D03	mtDNA	400	mt	mt	False	True	True	False			True	0.9975	1.0	400	False	False	False	False	False			
+AB	READ_D03_004_01	SYN_D03_004	DLOOP	AB			D03	mtDNA	400	mt	mt	False	True	True	False			True	0.9975	1.0	400	False	False	False	False	False			
+AB	READ_D03_005_01	SYN_D03_005	DLOOP	AB			D03	mtDNA	400	mt	mt	False	True	True	False			True	0.9975	1.0	400	False	False	False	False	False			
+AB	READ_D03_006_01	SYN_D03_006	DLOOP	AB			D03	mtDNA	400	mt	mt	False	True	True	False			True	0.9975	1.0	400	False	False	False	False	False			
+AB	READ_D03_007_01	SYN_D03_007	DLOOP	AB			D03	mtDNA	400	mt	mt	False	True	True	False			True	0.9975	1.0	400	False	False	False	False	False			
+AB	READ_D03_008_01	SYN_D03_008	DLOOP	AB			D03	mtDNA	400	mt	mt	False	True	True	False			True	0.9975	1.0	400	False	False	False	False	False			
+AB	READ_D03_009_01	SYN_D03_009	DLOOP	AB			D03	mtDNA	400	mt	mt	False	True	True	False			True	0.9975	1.0	400	False	False	False	False	False			
+AB	READ_D03_010_01	SYN_D03_010	DLOOP	AB			D03	mtDNA	400	mt	mt	False	True	True	False			True	0.9975	1.0	400	False	False	False	False	False			
+AB	READ_D03_011_01	SYN_D03_011	DLOOP	AB			D03	mtDNA	400	mt	mt	False	True	True	False			True	0.9975	1.0	400	False	False	False	False	False			
+AB	READ_D03_012_01	SYN_D03_012	DLOOP	AB			D03	mtDNA	400	mt	mt	False	True	True	False			True	0.9975	1.0	400	False	False	False	False	False			
+AB	READ_D03_013_01	SYN_D03_013	DLOOP	AB			D03	mtDNA	400	mt	mt	False	True	True	False			True	0.9975	1.0	400	False	False	False	False	False			
+AB	READ_D03_014_01	SYN_D03_014	DLOOP	AB			D03	mtDNA	400	mt	mt	False	True	True	False			True	0.9975	1.0	400	False	False	False	False	False			
+AB	READ_D03_015_01	SYN_D03_015	DLOOP	AB			D03	mtDNA	400	mt	mt	False	True	True	False			True	0.9975	1.0	400	False	False	False	False	False			
+AB	READ_D03_016_01	SYN_D03_016	DLOOP	AB			D03	mtDNA	400	mt	mt	False	True	True	False			True	0.9975	1.0	400	False	False	False	False	False			
+AB	READ_D03_017_01	SYN_D03_017	DLOOP	AB			D03	mtDNA	400	mt	mt	False	True	True	False			True	0.9975	1.0	400	False	False	False	False	False			
+AB	READ_D03_018_01	SYN_D03_018	DLOOP	AB			D03	mtDNA	400	mt	mt	False	True	True	False			True	0.9975	1.0	400	False	False	False	False	False			
+AB	READ_D03_019_01	SYN_D03_019	DLOOP	AB			D03	mtDNA	400	mt	mt	False	True	True	False			True	0.9975	1.0	400	False	False	False	False	False			
+AB	READ_D03_020_01	SYN_D03_020	DLOOP	AB			D03	mtDNA	400	mt	mt	False	True	True	False			True	0.9975	1.0	400	False	False	False	False	False			
+AB	READ_D04_001_01	SYN_D04_001	DLOOP	AB			D04	mtDNA	400	mt	mt	False	True	True	False			True	0.9925	1.0	400	False	False	False	False	False			
+AB	READ_D04_002_01	SYN_D04_002	DLOOP	AB			D04	mtDNA	400	mt	mt	False	True	True	False			True	0.9925	1.0	400	False	False	False	False	False			
+AB	READ_D04_003_01	SYN_D04_003	DLOOP	AB			D04	mtDNA	400	mt	mt	False	True	True	False			True	0.9925	1.0	400	False	False	False	False	False			
+AB	READ_D04_004_01	SYN_D04_004	DLOOP	AB			D04	mtDNA	400	mt	mt	False	True	True	False			True	0.9925	1.0	400	False	False	False	False	False			
+AB	READ_D04_005_01	SYN_D04_005	DLOOP	AB			D04	mtDNA	400	mt	mt	False	True	True	False			True	0.9925	1.0	400	False	False	False	False	False			
+AB	READ_D04_006_01	SYN_D04_006	DLOOP	AB			D04	mtDNA	400	mt	mt	False	True	True	False			True	0.9925	1.0	400	False	False	False	False	False			
+AB	READ_D04_007_01	SYN_D04_007	DLOOP	AB			D04	mtDNA	400	mt	mt	False	True	True	False			True	0.9925	1.0	400	False	False	False	False	False			
+AB	READ_D04_008_01	SYN_D04_008	DLOOP	AB			D04	mtDNA	400	mt	mt	False	True	True	False			True	0.9925	1.0	400	False	False	False	False	False			
+AB	READ_D04_009_01	SYN_D04_009	DLOOP	AB			D04	mtDNA	400	mt	mt	False	True	True	False			True	0.9925	1.0	400	False	False	False	False	False			
+AB	READ_D04_010_01	SYN_D04_010	DLOOP	AB			D04	mtDNA	400	mt	mt	False	True	True	False			True	0.9925	1.0	400	False	False	False	False	False			
+AB	READ_D04_011_01	SYN_D04_011	DLOOP	AB			D04	mtDNA	400	mt	mt	False	True	True	False			True	0.9925	1.0	400	False	False	False	False	False			
+AB	READ_D04_012_01	SYN_D04_012	DLOOP	AB			D04	mtDNA	400	mt	mt	False	True	True	False			True	0.9925	1.0	400	False	False	False	False	False			
+AB	READ_D04_013_01	SYN_D04_013	DLOOP	AB			D04	mtDNA	400	mt	mt	False	True	True	False			True	0.9925	1.0	400	False	False	False	False	False			
+AB	READ_D04_014_01	SYN_D04_014	DLOOP	AB			D04	mtDNA	400	mt	mt	False	True	True	False			True	0.9925	1.0	400	False	False	False	False	False			
+AB	READ_D04_015_01	SYN_D04_015	DLOOP	AB			D04	mtDNA	400	mt	mt	False	True	True	False			True	0.9925	1.0	400	False	False	False	False	False			
+AB	READ_D04_016_01	SYN_D04_016	DLOOP	AB			D04	mtDNA	400	mt	mt	False	True	True	False			True	0.9925	1.0	400	False	False	False	False	False			
+AB	READ_D04_017_01	SYN_D04_017	DLOOP	AB			D04	mtDNA	400	mt	mt	False	True	True	False			True	0.9925	1.0	400	False	False	False	False	False			
+AB	READ_D04_018_01	SYN_D04_018	DLOOP	AB			D04	mtDNA	400	mt	mt	False	True	True	False			True	0.9925	1.0	400	False	False	False	False	False			
+AB	READ_D04_019_01	SYN_D04_019	DLOOP	AB			D04	mtDNA	400	mt	mt	False	True	True	False			True	0.9925	1.0	400	False	False	False	False	False			
+AB	READ_D04_020_01	SYN_D04_020	DLOOP	AB			D04	mtDNA	400	mt	mt	False	True	True	False			True	0.9925	1.0	400	False	False	False	False	False			
+AB	READ_D05_001_01	SYN_D05_001	DLOOP	AB			D05	mtDNA	380	mt	mt	False	True	True	False			True	1.0	1.0	380	False	False	False	False	False			
+AB	READ_D05_002_01	SYN_D05_002	DLOOP	AB			D05	mtDNA	384	mt	mt	False	True	True	False			True	1.0	1.0	384	False	False	False	False	False			
+AB	READ_D05_003_01	SYN_D05_003	DLOOP	AB			D05	mtDNA	383	mt	mt	False	True	True	False			True	1.0	1.0	383	False	False	False	False	False			
+AB	READ_D05_004_01	SYN_D05_004	DLOOP	AB			D05	mtDNA	383	mt	mt	False	True	True	False			True	1.0	1.0	383	False	False	False	False	False			
+AB	READ_D05_005_01	SYN_D05_005	DLOOP	AB			D05	mtDNA	379	mt	mt	False	True	True	False			True	1.0	1.0	379	False	False	False	False	False			
+AB	READ_D05_006_01	SYN_D05_006	DLOOP	AB			D05	mtDNA	382	mt	mt	False	True	True	False			True	1.0	1.0	382	False	False	False	False	False			
+AB	READ_D05_007_01	SYN_D05_007	DLOOP	AB			D05	mtDNA	379	mt	mt	False	True	True	False			True	1.0	1.0	379	False	False	False	False	False			
+AB	READ_D05_008_01	SYN_D05_008	DLOOP	AB			D05	mtDNA	381	mt	mt	False	True	True	False			True	1.0	1.0	381	False	False	False	False	False			
+AB	READ_D05_009_01	SYN_D05_009	DLOOP	AB			D05	mtDNA	383	mt	mt	False	True	True	False			True	1.0	1.0	383	False	False	False	False	False			
+AB	READ_D05_010_01	SYN_D05_010	DLOOP	AB			D05	mtDNA	386	mt	mt	False	True	True	False			True	1.0	1.0	386	False	False	False	False	False			
+AB	READ_D05_011_01	SYN_D05_011	DLOOP	AB			D05	mtDNA	380	mt	mt	False	True	True	False			True	1.0	1.0	380	False	False	False	False	False			
+AB	READ_D05_012_01	SYN_D05_012	DLOOP	AB			D05	mtDNA	383	mt	mt	False	True	True	False			True	1.0	1.0	383	False	False	False	False	False			
+AB	READ_D05_013_01	SYN_D05_013	DLOOP	AB			D05	mtDNA	382	mt	mt	False	True	True	False			True	1.0	1.0	382	False	False	False	False	False			
+AB	READ_D05_014_01	SYN_D05_014	DLOOP	AB			D05	mtDNA	383	mt	mt	False	True	True	False			True	1.0	1.0	383	False	False	False	False	False			
+AB	READ_D05_015_01	SYN_D05_015	DLOOP	AB			D05	mtDNA	382	mt	mt	False	True	True	False			True	1.0	1.0	382	False	False	False	False	False			
+AB	READ_D05_016_01	SYN_D05_016	DLOOP	AB			D05	mtDNA	382	mt	mt	False	True	True	False			True	1.0	1.0	382	False	False	False	False	False			
+AB	READ_D05_017_01	SYN_D05_017	DLOOP	AB			D05	mtDNA	382	mt	mt	False	True	True	False			True	1.0	1.0	382	False	False	False	False	False			
+AB	READ_D05_018_01	SYN_D05_018	DLOOP	AB			D05	mtDNA	381	mt	mt	False	True	True	False			True	1.0	1.0	381	False	False	False	False	False			
+AB	READ_D05_019_01	SYN_D05_019	DLOOP	AB			D05	mtDNA	382	mt	mt	False	True	True	False			True	1.0	1.0	382	False	False	False	False	False			
+AB	READ_D05_020_01	SYN_D05_020	DLOOP	AB			D05	mtDNA	380	mt	mt	False	True	True	False			True	1.0	1.0	380	False	False	False	False	False			
+AB	READ_D06_001_01	SYN_D06_001	DLOOP	AB			D06	mtDNA	383	mt	mt	False	True	True	False			True	1.0	1.0	383	False	False	False	False	False			
+AB	READ_D06_002_01	SYN_D06_002	DLOOP	AB			D06	mtDNA	382	mt	mt	False	True	True	False			True	1.0	1.0	382	False	False	False	False	False			
+AB	READ_D06_003_01	SYN_D06_003	DLOOP	AB			D06	mtDNA	382	mt	mt	False	True	True	False			True	1.0	1.0	382	False	False	False	False	False			
+AB	READ_D06_004_01	SYN_D06_004	DLOOP	AB			D06	mtDNA	385	mt	mt	False	True	True	False			True	1.0	1.0	385	False	False	False	False	False			
+AB	READ_D06_005_01	SYN_D06_005	DLOOP	AB			D06	mtDNA	383	mt	mt	False	True	True	False			True	1.0	1.0	383	False	False	False	False	False			
+AB	READ_D06_006_01	SYN_D06_006	DLOOP	AB			D06	mtDNA	382	mt	mt	False	True	True	False			True	1.0	1.0	382	False	False	False	False	False			
+AB	READ_D06_007_01	SYN_D06_007	DLOOP	AB			D06	mtDNA	382	mt	mt	False	True	True	False			True	1.0	1.0	382	False	False	False	False	False			
+AB	READ_D06_008_01	SYN_D06_008	DLOOP	AB			D06	mtDNA	383	mt	mt	False	True	True	False			True	1.0	1.0	383	False	False	False	False	False			
+AB	READ_D06_009_01	SYN_D06_009	DLOOP	AB			D06	mtDNA	382	mt	mt	False	True	True	False			True	1.0	1.0	382	False	False	False	False	False			
+AB	READ_D06_010_01	SYN_D06_010	DLOOP	AB			D06	mtDNA	384	mt	mt	False	True	True	False			True	1.0	1.0	384	False	False	False	False	False			
+AB	READ_D06_011_01	SYN_D06_011	DLOOP	AB			D06	mtDNA	382	mt	mt	False	True	True	False			True	1.0	1.0	382	False	False	False	False	False			
+AB	READ_D06_012_01	SYN_D06_012	DLOOP	AB			D06	mtDNA	379	mt	mt	False	True	True	False			True	1.0	1.0	379	False	False	False	False	False			
+AB	READ_D06_013_01	SYN_D06_013	DLOOP	AB			D06	mtDNA	382	mt	mt	False	True	True	False			True	1.0	1.0	382	False	False	False	False	False			
+AB	READ_D06_014_01	SYN_D06_014	DLOOP	AB			D06	mtDNA	380	mt	mt	False	True	True	False			True	1.0	1.0	380	False	False	False	False	False			
+AB	READ_D06_015_01	SYN_D06_015	DLOOP	AB			D06	mtDNA	385	mt	mt	False	True	True	False			True	1.0	1.0	385	False	False	False	False	False			
+AB	READ_D06_016_01	SYN_D06_016	DLOOP	AB			D06	mtDNA	383	mt	mt	False	True	True	False			True	1.0	1.0	383	False	False	False	False	False			
+AB	READ_D06_017_01	SYN_D06_017	DLOOP	AB			D06	mtDNA	382	mt	mt	False	True	True	False			True	1.0	1.0	382	False	False	False	False	False			
+AB	READ_D06_018_01	SYN_D06_018	DLOOP	AB			D06	mtDNA	383	mt	mt	False	True	True	False			True	1.0	1.0	383	False	False	False	False	False			
+AB	READ_D06_019_01	SYN_D06_019	DLOOP	AB			D06	mtDNA	382	mt	mt	False	True	True	False			True	1.0	1.0	382	False	False	False	False	False			
+AB	READ_D06_020_01	SYN_D06_020	DLOOP	AB			D06	mtDNA	382	mt	mt	False	True	True	False			True	1.0	1.0	382	False	False	False	False	False			
+AB	READ_D07_001_01	SYN_D07_001	DLOOP	AB			D07	mtDNA	400	mt	mt	False	True	True	False			True	0.9975	1.0	400	False	False	False	False	False			
+AB	READ_D07_002_01	SYN_D07_002	DLOOP	AB			D07	mtDNA	400	mt	mt	False	True	True	False			True	0.9975	1.0	400	False	False	False	False	False			
+AB	READ_D07_003_01	SYN_D07_003	DLOOP	AB			D07	mtDNA	400	mt	mt	False	True	True	False			True	0.9975	1.0	400	False	False	False	False	False			
+AB	READ_D07_004_01	SYN_D07_004	DLOOP	AB			D07	mtDNA	400	mt	mt	False	True	True	False			True	0.9975	1.0	400	False	False	False	False	False			
+AB	READ_D07_005_01	SYN_D07_005	DLOOP	AB			D07	mtDNA	400	mt	mt	False	True	True	False			True	0.9975	1.0	400	False	False	False	False	False			
+AB	READ_D07_006_01	SYN_D07_006	DLOOP	AB			D07	mtDNA	400	mt	mt	False	True	True	False			True	0.9975	1.0	400	False	False	False	False	False			
+AB	READ_D07_007_01	SYN_D07_007	DLOOP	AB			D07	mtDNA	400	mt	mt	False	True	True	False			True	0.9975	1.0	400	False	False	False	False	False			
+AB	READ_D07_008_01	SYN_D07_008	DLOOP	AB			D07	mtDNA	400	mt	mt	False	True	True	False			True	0.9975	1.0	400	False	False	False	False	False			
+AB	READ_D07_009_01	SYN_D07_009	DLOOP	AB			D07	mtDNA	400	mt	mt	False	True	True	False			True	0.9975	1.0	400	False	False	False	False	False			
+AB	READ_D07_010_01	SYN_D07_010	DLOOP	AB			D07	mtDNA	400	mt	mt	False	True	True	False			True	0.9975	1.0	400	False	False	False	False	False			
+AB	READ_D07_011_01	SYN_D07_011	DLOOP	AB			D07	mtDNA	400	mt	mt	False	True	True	False			True	0.9975	1.0	400	False	False	False	False	False			
+AB	READ_D07_012_01	SYN_D07_012	DLOOP	AB			D07	mtDNA	400	mt	mt	False	True	True	False			True	0.9975	1.0	400	False	False	False	False	False			
+AB	READ_D07_013_01	SYN_D07_013	DLOOP	AB			D07	mtDNA	400	mt	mt	False	True	True	False			True	0.9975	1.0	400	False	False	False	False	False			
+AB	READ_D07_014_01	SYN_D07_014	DLOOP	AB			D07	mtDNA	400	mt	mt	False	True	True	False			True	0.9975	1.0	400	False	False	False	False	False			
+AB	READ_D07_015_01	SYN_D07_015	DLOOP	AB			D07	mtDNA	400	mt	mt	False	True	True	False			True	0.9975	1.0	400	False	False	False	False	False			
+AB	READ_D07_016_01	SYN_D07_016	DLOOP	AB			D07	mtDNA	400	mt	mt	False	True	True	False			True	0.9975	1.0	400	False	False	False	False	False			
+AB	READ_D07_017_01	SYN_D07_017	DLOOP	AB			D07	mtDNA	400	mt	mt	False	True	True	False			True	0.9975	1.0	400	False	False	False	False	False			
+AB	READ_D07_018_01	SYN_D07_018	DLOOP	AB			D07	mtDNA	400	mt	mt	False	True	True	False			True	0.9975	1.0	400	False	False	False	False	False			
+AB	READ_D07_019_01	SYN_D07_019	DLOOP	AB			D07	mtDNA	400	mt	mt	False	True	True	False			True	0.9975	1.0	400	False	False	False	False	False			
+AB	READ_D07_020_01	SYN_D07_020	DLOOP	AB			D07	mtDNA	400	mt	mt	False	True	True	False			True	0.9975	1.0	400	False	False	False	False	False			
+AB	READ_D08_001_01	SYN_D08_001	DLOOP	AB			D08	mtDNA	400	mt	mt	False	True	True	False			True	0.9975	1.0	400	False	False	False	False	False			
+AB	READ_D08_002_01	SYN_D08_002	DLOOP	AB			D08	mtDNA	400	mt	mt	False	True	True	False			True	0.9975	1.0	400	False	False	False	False	False			
+AB	READ_D08_003_01	SYN_D08_003	DLOOP	AB			D08	mtDNA	400	mt	mt	False	True	True	False			True	0.9975	1.0	400	False	False	False	False	False			
+AB	READ_D08_004_01	SYN_D08_004	DLOOP	AB			D08	mtDNA	400	mt	mt	False	True	True	False			True	0.9975	1.0	400	False	False	False	False	False			
+AB	READ_D08_005_01	SYN_D08_005	DLOOP	AB			D08	mtDNA	400	mt	mt	False	True	True	False			True	0.9975	1.0	400	False	False	False	False	False			
+AB	READ_D08_006_01	SYN_D08_006	DLOOP	AB			D08	mtDNA	400	mt	mt	False	True	True	False			True	0.9975	1.0	400	False	False	False	False	False			
+AB	READ_D08_007_01	SYN_D08_007	DLOOP	AB			D08	mtDNA	400	mt	mt	False	True	True	False			True	0.9975	1.0	400	False	False	False	False	False			
+AB	READ_D08_008_01	SYN_D08_008	DLOOP	AB			D08	mtDNA	400	mt	mt	False	True	True	False			True	0.9975	1.0	400	False	False	False	False	False			
+AB	READ_D08_009_01	SYN_D08_009	DLOOP	AB			D08	mtDNA	400	mt	mt	False	True	True	False			True	0.9975	1.0	400	False	False	False	False	False			
+AB	READ_D08_010_01	SYN_D08_010	DLOOP	AB			D08	mtDNA	400	mt	mt	False	True	True	False			True	0.9975	1.0	400	False	False	False	False	False			
+AB	READ_D08_011_01	SYN_D08_011	DLOOP	AB			D08	mtDNA	400	mt	mt	False	True	True	False			True	0.9975	1.0	400	False	False	False	False	False			
+AB	READ_D08_012_01	SYN_D08_012	DLOOP	AB			D08	mtDNA	400	mt	mt	False	True	True	False			True	0.9975	1.0	400	False	False	False	False	False			
+AB	READ_D08_013_01	SYN_D08_013	DLOOP	AB			D08	mtDNA	400	mt	mt	False	True	True	False			True	0.9975	1.0	400	False	False	False	False	False			
+AB	READ_D08_014_01	SYN_D08_014	DLOOP	AB			D08	mtDNA	400	mt	mt	False	True	True	False			True	0.9975	1.0	400	False	False	False	False	False			
+AB	READ_D08_015_01	SYN_D08_015	DLOOP	AB			D08	mtDNA	400	mt	mt	False	True	True	False			True	0.9975	1.0	400	False	False	False	False	False			
+AB	READ_D08_016_01	SYN_D08_016	DLOOP	AB			D08	mtDNA	400	mt	mt	False	True	True	False			True	0.9975	1.0	400	False	False	False	False	False			
+AB	READ_D08_017_01	SYN_D08_017	DLOOP	AB			D08	mtDNA	400	mt	mt	False	True	True	False			True	0.9975	1.0	400	False	False	False	False	False			
+AB	READ_D08_018_01	SYN_D08_018	DLOOP	AB			D08	mtDNA	400	mt	mt	False	True	True	False			True	0.9975	1.0	400	False	False	False	False	False			
+AB	READ_D08_019_01	SYN_D08_019	DLOOP	AB			D08	mtDNA	400	mt	mt	False	True	True	False			True	0.9975	1.0	400	False	False	False	False	False			
+AB	READ_D08_020_01	SYN_D08_020	DLOOP	AB			D08	mtDNA	400	mt	mt	False	True	True	False			True	0.9975	1.0	400	False	False	False	False	False			
+AB	READ_D09_001_01	SYN_D09_001	DLOOP	AB			D09	mtDNA	400	mt	mt	False	True	True	False			True	0.9975	1.0	400	False	False	False	False	False			
+AB	READ_D09_002_01	SYN_D09_002	DLOOP	AB			D09	mtDNA	400	mt	mt	False	True	True	False			True	0.9975	1.0	400	False	False	False	False	False			
+AB	READ_D09_003_01	SYN_D09_003	DLOOP	AB			D09	mtDNA	400	mt	mt	False	True	True	False			True	0.9975	1.0	400	False	False	False	False	False			
+AB	READ_D09_004_01	SYN_D09_004	DLOOP	AB			D09	mtDNA	400	mt	mt	False	True	True	False			True	0.9975	1.0	400	False	False	False	False	False			
+AB	READ_D09_005_01	SYN_D09_005	DLOOP	AB			D09	mtDNA	400	mt	mt	False	True	True	False			True	0.9975	1.0	400	False	False	False	False	False			
+AB	READ_D09_006_01	SYN_D09_006	DLOOP	AB			D09	mtDNA	400	mt	mt	False	True	True	False			True	0.9975	1.0	400	False	False	False	False	False			
+AB	READ_D09_007_01	SYN_D09_007	DLOOP	AB			D09	mtDNA	400	mt	mt	False	True	True	False			True	0.9975	1.0	400	False	False	False	False	False			
+AB	READ_D09_008_01	SYN_D09_008	DLOOP	AB			D09	mtDNA	400	mt	mt	False	True	True	False			True	0.9975	1.0	400	False	False	False	False	False			
+AB	READ_D09_009_01	SYN_D09_009	DLOOP	AB			D09	mtDNA	400	mt	mt	False	True	True	False			True	0.9975	1.0	400	False	False	False	False	False			
+AB	READ_D09_010_01	SYN_D09_010	DLOOP	AB			D09	mtDNA	400	mt	mt	False	True	True	False			True	0.9975	1.0	400	False	False	False	False	False			
+AB	READ_D09_011_01	SYN_D09_011	DLOOP	AB			D09	mtDNA	400	mt	mt	False	True	True	False			True	0.9975	1.0	400	False	False	False	False	False			
+AB	READ_D09_012_01	SYN_D09_012	DLOOP	AB			D09	mtDNA	400	mt	mt	False	True	True	False			True	0.9975	1.0	400	False	False	False	False	False			
+AB	READ_D09_013_01	SYN_D09_013	DLOOP	AB			D09	mtDNA	400	mt	mt	False	True	True	False			True	0.9975	1.0	400	False	False	False	False	False			
+AB	READ_D09_014_01	SYN_D09_014	DLOOP	AB			D09	mtDNA	400	mt	mt	False	True	True	False			True	0.9975	1.0	400	False	False	False	False	False			
+AB	READ_D09_015_01	SYN_D09_015	DLOOP	AB			D09	mtDNA	400	mt	mt	False	True	True	False			True	0.9975	1.0	400	False	False	False	False	False			
+AB	READ_D09_016_01	SYN_D09_016	DLOOP	AB			D09	mtDNA	400	mt	mt	False	True	True	False			True	0.9975	1.0	400	False	False	False	False	False			
+AB	READ_D09_017_01	SYN_D09_017	DLOOP	AB			D09	mtDNA	400	mt	mt	False	True	True	False			True	0.9975	1.0	400	False	False	False	False	False			
+AB	READ_D09_018_01	SYN_D09_018	DLOOP	AB			D09	mtDNA	400	mt	mt	False	True	True	False			True	0.9975	1.0	400	False	False	False	False	False			
+AB	READ_D09_019_01	SYN_D09_019	DLOOP	AB			D09	mtDNA	400	mt	mt	False	True	True	False			True	0.9975	1.0	400	False	False	False	False	False			
+AB	READ_D09_020_01	SYN_D09_020	DLOOP	AB			D09	mtDNA	400	mt	mt	False	True	True	False			True	0.9975	1.0	400	False	False	False	False	False			
+AB	READ_D10_001_01	SYN_D10_001	DLOOP	AB			D10	mtDNA	250	mt	mt	False	True	True	False			True	1.0	1.0	250	False	False	False	False	True	0.920245398773006	0.652	163
+AB	READ_D10_002_01	SYN_D10_002	DLOOP	AB			D10	mtDNA	250	mt	mt	False	True	True	False			True	1.0	1.0	250	False	False	False	False	True	0.920245398773006	0.652	163
+AB	READ_D10_003_01	SYN_D10_003	DLOOP	AB			D10	mtDNA	250	mt	mt	False	True	True	False			True	1.0	1.0	250	False	False	False	False	True	0.920245398773006	0.652	163
+AB	READ_D10_004_01	SYN_D10_004	DLOOP	AB			D10	mtDNA	250	mt	mt	False	True	True	False			True	1.0	1.0	250	False	False	False	False	True	0.920245398773006	0.652	163
+AB	READ_D10_005_01	SYN_D10_005	DLOOP	AB			D10	mtDNA	250	mt	mt	False	True	True	False			True	1.0	1.0	250	False	False	False	False	True	0.920245398773006	0.652	163
+AB	READ_D10_006_01	SYN_D10_006	DLOOP	AB			D10	mtDNA	250	mt	mt	False	True	True	False			True	1.0	1.0	250	False	False	False	False	True	0.920245398773006	0.652	163
+AB	READ_D10_007_01	SYN_D10_007	DLOOP	AB			D10	mtDNA	250	mt	mt	False	True	True	False			True	1.0	1.0	250	False	False	False	False	True	0.920245398773006	0.652	163
+AB	READ_D10_008_01	SYN_D10_008	DLOOP	AB			D10	mtDNA	250	mt	mt	False	True	True	False			True	1.0	1.0	250	False	False	False	False	True	0.920245398773006	0.652	163
+AB	READ_D10_009_01	SYN_D10_009	DLOOP	AB			D10	mtDNA	250	mt	mt	False	True	True	False			True	1.0	1.0	250	False	False	False	False	True	0.920245398773006	0.652	163
+AB	READ_D10_010_01	SYN_D10_010	DLOOP	AB			D10	mtDNA	250	mt	mt	False	True	True	False			True	1.0	1.0	250	False	False	False	False	True	0.920245398773006	0.652	163
+AB	READ_D10_011_01	SYN_D10_011	DLOOP	AB			D10	mtDNA	250	mt	mt	False	True	True	False			True	1.0	1.0	250	False	False	False	False	True	0.920245398773006	0.652	163
+AB	READ_D10_012_01	SYN_D10_012	DLOOP	AB			D10	mtDNA	250	mt	mt	False	True	True	False			True	1.0	1.0	250	False	False	False	False	True	0.920245398773006	0.652	163
+AB	READ_D10_013_01	SYN_D10_013	DLOOP	AB			D10	mtDNA	250	mt	mt	False	True	True	False			True	1.0	1.0	250	False	False	False	False	True	0.920245398773006	0.652	163
+AB	READ_D10_014_01	SYN_D10_014	DLOOP	AB			D10	mtDNA	250	mt	mt	False	True	True	False			True	1.0	1.0	250	False	False	False	False	True	0.920245398773006	0.652	163
+AB	READ_D10_015_01	SYN_D10_015	DLOOP	AB			D10	mtDNA	250	mt	mt	False	True	True	False			True	1.0	1.0	250	False	False	False	False	True	0.920245398773006	0.652	163
+AB	READ_D10_016_01	SYN_D10_016	DLOOP	AB			D10	mtDNA	250	mt	mt	False	True	True	False			True	1.0	1.0	250	False	False	False	False	True	0.920245398773006	0.652	163
+AB	READ_D10_017_01	SYN_D10_017	DLOOP	AB			D10	mtDNA	250	mt	mt	False	True	True	False			True	1.0	1.0	250	False	False	False	False	True	0.920245398773006	0.652	163
+AB	READ_D10_018_01	SYN_D10_018	DLOOP	AB			D10	mtDNA	250	mt	mt	False	True	True	False			True	1.0	1.0	250	False	False	False	False	True	0.920245398773006	0.652	163
+AB	READ_D10_019_01	SYN_D10_019	DLOOP	AB			D10	mtDNA	250	mt	mt	False	True	True	False			True	1.0	1.0	250	False	False	False	False	True	0.920245398773006	0.652	163
+AB	READ_D10_020_01	SYN_D10_020	DLOOP	AB			D10	mtDNA	250	mt	mt	False	True	True	False			True	1.0	1.0	250	False	False	False	False	True	0.920245398773006	0.652	163
+AB	READ_D11_001_01	SYN_D11_001	DLOOP	AB			D11	mtDNA	250	mt	mt	False	True	True	False			True	0.996	1.0	250	False	False	False	False	True	0.914110429447853	0.652	163
+AB	READ_D11_002_01	SYN_D11_002	DLOOP	AB			D11	mtDNA	250	mt	mt	False	True	True	False			True	0.996	1.0	250	False	False	False	False	True	0.914110429447853	0.652	163
+AB	READ_D11_003_01	SYN_D11_003	DLOOP	AB			D11	mtDNA	250	mt	mt	False	True	True	False			True	0.996	1.0	250	False	False	False	False	True	0.914110429447853	0.652	163
+AB	READ_D11_004_01	SYN_D11_004	DLOOP	AB			D11	mtDNA	250	mt	mt	False	True	True	False			True	0.996	1.0	250	False	False	False	False	True	0.914110429447853	0.652	163
+AB	READ_D11_005_01	SYN_D11_005	DLOOP	AB			D11	mtDNA	250	mt	mt	False	True	True	False			True	0.996	1.0	250	False	False	False	False	True	0.914110429447853	0.652	163
+AB	READ_D11_006_01	SYN_D11_006	DLOOP	AB			D11	mtDNA	250	mt	mt	False	True	True	False			True	0.996	1.0	250	False	False	False	False	True	0.914110429447853	0.652	163
+AB	READ_D11_007_01	SYN_D11_007	DLOOP	AB			D11	mtDNA	250	mt	mt	False	True	True	False			True	0.996	1.0	250	False	False	False	False	True	0.914110429447853	0.652	163
+AB	READ_D11_008_01	SYN_D11_008	DLOOP	AB			D11	mtDNA	250	mt	mt	False	True	True	False			True	0.996	1.0	250	False	False	False	False	True	0.914110429447853	0.652	163
+AB	READ_D11_009_01	SYN_D11_009	DLOOP	AB			D11	mtDNA	250	mt	mt	False	True	True	False			True	0.996	1.0	250	False	False	False	False	True	0.914110429447853	0.652	163
+AB	READ_D11_010_01	SYN_D11_010	DLOOP	AB			D11	mtDNA	250	mt	mt	False	True	True	False			True	0.996	1.0	250	False	False	False	False	True	0.914110429447853	0.652	163
+AB	READ_D11_011_01	SYN_D11_011	DLOOP	AB			D11	mtDNA	250	mt	mt	False	True	True	False			True	0.996	1.0	250	False	False	False	False	True	0.914110429447853	0.652	163
+AB	READ_D11_012_01	SYN_D11_012	DLOOP	AB			D11	mtDNA	250	mt	mt	False	True	True	False			True	0.996	1.0	250	False	False	False	False	True	0.914110429447853	0.652	163
+AB	READ_D11_013_01	SYN_D11_013	DLOOP	AB			D11	mtDNA	250	mt	mt	False	True	True	False			True	0.996	1.0	250	False	False	False	False	True	0.914110429447853	0.652	163
+AB	READ_D11_014_01	SYN_D11_014	DLOOP	AB			D11	mtDNA	250	mt	mt	False	True	True	False			True	0.996	1.0	250	False	False	False	False	True	0.914110429447853	0.652	163
+AB	READ_D11_015_01	SYN_D11_015	DLOOP	AB			D11	mtDNA	250	mt	mt	False	True	True	False			True	0.996	1.0	250	False	False	False	False	True	0.914110429447853	0.652	163
+AB	READ_D11_016_01	SYN_D11_016	DLOOP	AB			D11	mtDNA	250	mt	mt	False	True	True	False			True	0.996	1.0	250	False	False	False	False	True	0.914110429447853	0.652	163
+AB	READ_D11_017_01	SYN_D11_017	DLOOP	AB			D11	mtDNA	250	mt	mt	False	True	True	False			True	0.996	1.0	250	False	False	False	False	True	0.914110429447853	0.652	163
+AB	READ_D11_018_01	SYN_D11_018	DLOOP	AB			D11	mtDNA	250	mt	mt	False	True	True	False			True	0.996	1.0	250	False	False	False	False	True	0.914110429447853	0.652	163
+AB	READ_D11_019_01	SYN_D11_019	DLOOP	AB			D11	mtDNA	250	mt	mt	False	True	True	False			True	0.996	1.0	250	False	False	False	False	True	0.914110429447853	0.652	163
+AB	READ_D11_020_01	SYN_D11_020	DLOOP	AB			D11	mtDNA	250	mt	mt	False	True	True	False			True	0.996	1.0	250	False	False	False	False	True	0.914110429447853	0.652	163
+AB	READ_D12_001_01	SYN_D12_001	DLOOP	AB			D12	mtDNA	250	mt	mt	False	True	True	False			True	0.996	1.0	250	False	False	False	False	True	0.914110429447853	0.652	163
+AB	READ_D12_002_01	SYN_D12_002	DLOOP	AB			D12	mtDNA	250	mt	mt	False	True	True	False			True	0.996	1.0	250	False	False	False	False	True	0.914110429447853	0.652	163
+AB	READ_D12_003_01	SYN_D12_003	DLOOP	AB			D12	mtDNA	250	mt	mt	False	True	True	False			True	0.996	1.0	250	False	False	False	False	True	0.914110429447853	0.652	163
+AB	READ_D12_004_01	SYN_D12_004	DLOOP	AB			D12	mtDNA	250	mt	mt	False	True	True	False			True	0.996	1.0	250	False	False	False	False	True	0.914110429447853	0.652	163
+AB	READ_D12_005_01	SYN_D12_005	DLOOP	AB			D12	mtDNA	250	mt	mt	False	True	True	False			True	0.996	1.0	250	False	False	False	False	True	0.914110429447853	0.652	163
+AB	READ_D12_006_01	SYN_D12_006	DLOOP	AB			D12	mtDNA	250	mt	mt	False	True	True	False			True	0.996	1.0	250	False	False	False	False	True	0.914110429447853	0.652	163
+AB	READ_D12_007_01	SYN_D12_007	DLOOP	AB			D12	mtDNA	250	mt	mt	False	True	True	False			True	0.996	1.0	250	False	False	False	False	True	0.914110429447853	0.652	163
+AB	READ_D12_008_01	SYN_D12_008	DLOOP	AB			D12	mtDNA	250	mt	mt	False	True	True	False			True	0.996	1.0	250	False	False	False	False	True	0.914110429447853	0.652	163
+AB	READ_D12_009_01	SYN_D12_009	DLOOP	AB			D12	mtDNA	250	mt	mt	False	True	True	False			True	0.996	1.0	250	False	False	False	False	True	0.914110429447853	0.652	163
+AB	READ_D12_010_01	SYN_D12_010	DLOOP	AB			D12	mtDNA	250	mt	mt	False	True	True	False			True	0.996	1.0	250	False	False	False	False	True	0.914110429447853	0.652	163
+AB	READ_D12_011_01	SYN_D12_011	DLOOP	AB			D12	mtDNA	250	mt	mt	False	True	True	False			True	0.996	1.0	250	False	False	False	False	True	0.914110429447853	0.652	163
+AB	READ_D12_012_01	SYN_D12_012	DLOOP	AB			D12	mtDNA	250	mt	mt	False	True	True	False			True	0.996	1.0	250	False	False	False	False	True	0.914110429447853	0.652	163
+AB	READ_D12_013_01	SYN_D12_013	DLOOP	AB			D12	mtDNA	250	mt	mt	False	True	True	False			True	0.996	1.0	250	False	False	False	False	True	0.914110429447853	0.652	163
+AB	READ_D12_014_01	SYN_D12_014	DLOOP	AB			D12	mtDNA	250	mt	mt	False	True	True	False			True	0.996	1.0	250	False	False	False	False	True	0.914110429447853	0.652	163
+AB	READ_D12_015_01	SYN_D12_015	DLOOP	AB			D12	mtDNA	250	mt	mt	False	True	True	False			True	0.996	1.0	250	False	False	False	False	True	0.914110429447853	0.652	163
+AB	READ_D12_016_01	SYN_D12_016	DLOOP	AB			D12	mtDNA	250	mt	mt	False	True	True	False			True	0.996	1.0	250	False	False	False	False	True	0.914110429447853	0.652	163
+AB	READ_D12_017_01	SYN_D12_017	DLOOP	AB			D12	mtDNA	250	mt	mt	False	True	True	False			True	0.996	1.0	250	False	False	False	False	True	0.914110429447853	0.652	163
+AB	READ_D12_018_01	SYN_D12_018	DLOOP	AB			D12	mtDNA	250	mt	mt	False	True	True	False			True	0.996	1.0	250	False	False	False	False	True	0.914110429447853	0.652	163
+AB	READ_D12_019_01	SYN_D12_019	DLOOP	AB			D12	mtDNA	250	mt	mt	False	True	True	False			True	0.996	1.0	250	False	False	False	False	True	0.914110429447853	0.652	163
+AB	READ_D12_020_01	SYN_D12_020	DLOOP	AB			D12	mtDNA	250	mt	mt	False	True	True	False			True	0.996	1.0	250	False	False	False	False	True	0.914110429447853	0.652	163
+AB	READ_D13_001_01	SYN_D13_001	DLOOP	AB			D13	mtDNA	200	mt	mt	False	True	True	False			True	1.0	1.0	200	False	False	False	False	False			
+AB	READ_D13_002_01	SYN_D13_002	DLOOP	AB			D13	mtDNA	200	mt	mt	False	True	True	False			True	1.0	1.0	200	False	False	False	False	False			
+AB	READ_D13_003_01	SYN_D13_003	DLOOP	AB			D13	mtDNA	200	mt	mt	False	True	True	False			True	1.0	1.0	200	False	False	False	False	False			
+AB	READ_D13_004_01	SYN_D13_004	DLOOP	AB			D13	mtDNA	200	mt	mt	False	True	True	False			True	1.0	1.0	200	False	False	False	False	False			
+AB	READ_D13_005_01	SYN_D13_005	DLOOP	AB			D13	mtDNA	200	mt	mt	False	True	True	False			True	1.0	1.0	200	False	False	False	False	False			
+AB	READ_D13_006_01	SYN_D13_006	DLOOP	AB			D13	mtDNA	200	mt	mt	False	True	True	False			True	1.0	1.0	200	False	False	False	False	False			
+AB	READ_D13_007_01	SYN_D13_007	DLOOP	AB			D13	mtDNA	200	mt	mt	False	True	True	False			True	1.0	1.0	200	False	False	False	False	False			
+AB	READ_D13_008_01	SYN_D13_008	DLOOP	AB			D13	mtDNA	200	mt	mt	False	True	True	False			True	1.0	1.0	200	False	False	False	False	False			
+AB	READ_D13_009_01	SYN_D13_009	DLOOP	AB			D13	mtDNA	200	mt	mt	False	True	True	False			True	1.0	1.0	200	False	False	False	False	False			
+AB	READ_D13_010_01	SYN_D13_010	DLOOP	AB			D13	mtDNA	200	mt	mt	False	True	True	False			True	1.0	1.0	200	False	False	False	False	False			
+AB	READ_D13_011_01	SYN_D13_011	DLOOP	AB			D13	mtDNA	200	mt	mt	False	True	True	False			True	1.0	1.0	200	False	False	False	False	False			
+AB	READ_D13_012_01	SYN_D13_012	DLOOP	AB			D13	mtDNA	200	mt	mt	False	True	True	False			True	1.0	1.0	200	False	False	False	False	False			
+AB	READ_D13_013_01	SYN_D13_013	DLOOP	AB			D13	mtDNA	200	mt	mt	False	True	True	False			True	1.0	1.0	200	False	False	False	False	False			
+AB	READ_D13_014_01	SYN_D13_014	DLOOP	AB			D13	mtDNA	200	mt	mt	False	True	True	False			True	1.0	1.0	200	False	False	False	False	False			
+AB	READ_D13_015_01	SYN_D13_015	DLOOP	AB			D13	mtDNA	200	mt	mt	False	True	True	False			True	1.0	1.0	200	False	False	False	False	False			
+AB	READ_D13_016_01	SYN_D13_016	DLOOP	AB			D13	mtDNA	200	mt	mt	False	True	True	False			True	1.0	1.0	200	False	False	False	False	False			
+AB	READ_D13_017_01	SYN_D13_017	DLOOP	AB			D13	mtDNA	200	mt	mt	False	True	True	False			True	1.0	1.0	200	False	False	False	False	False			
+AB	READ_D13_018_01	SYN_D13_018	DLOOP	AB			D13	mtDNA	200	mt	mt	False	True	True	False			True	1.0	1.0	200	False	False	False	False	False			
+AB	READ_D13_019_01	SYN_D13_019	DLOOP	AB			D13	mtDNA	200	mt	mt	False	True	True	False			True	1.0	1.0	200	False	False	False	False	False			
+AB	READ_D13_020_01	SYN_D13_020	DLOOP	AB			D13	mtDNA	200	mt	mt	False	True	True	False			True	1.0	1.0	200	False	False	False	False	False			
+AB	READ_D14_001_01	SYN_D14_001	DLOOP	AB			D14	mtDNA	200	mt	mt	False	True	True	False			True	1.0	1.0	200	False	False	False	False	False			
+AB	READ_D14_002_01	SYN_D14_002	DLOOP	AB			D14	mtDNA	200	mt	mt	False	True	True	False			True	1.0	1.0	200	False	False	False	False	False			
+AB	READ_D14_003_01	SYN_D14_003	DLOOP	AB			D14	mtDNA	200	mt	mt	False	True	True	False			True	1.0	1.0	200	False	False	False	False	False			
+AB	READ_D14_004_01	SYN_D14_004	DLOOP	AB			D14	mtDNA	200	mt	mt	False	True	True	False			True	1.0	1.0	200	False	False	False	False	False			
+AB	READ_D14_005_01	SYN_D14_005	DLOOP	AB			D14	mtDNA	200	mt	mt	False	True	True	False			True	1.0	1.0	200	False	False	False	False	False			
+AB	READ_D14_006_01	SYN_D14_006	DLOOP	AB			D14	mtDNA	200	mt	mt	False	True	True	False			True	1.0	1.0	200	False	False	False	False	False			
+AB	READ_D14_007_01	SYN_D14_007	DLOOP	AB			D14	mtDNA	200	mt	mt	False	True	True	False			True	1.0	1.0	200	False	False	False	False	False			
+AB	READ_D14_008_01	SYN_D14_008	DLOOP	AB			D14	mtDNA	200	mt	mt	False	True	True	False			True	1.0	1.0	200	False	False	False	False	False			
+AB	READ_D14_009_01	SYN_D14_009	DLOOP	AB			D14	mtDNA	200	mt	mt	False	True	True	False			True	1.0	1.0	200	False	False	False	False	False			
+AB	READ_D14_010_01	SYN_D14_010	DLOOP	AB			D14	mtDNA	200	mt	mt	False	True	True	False			True	1.0	1.0	200	False	False	False	False	False			
+AB	READ_D14_011_01	SYN_D14_011	DLOOP	AB			D14	mtDNA	200	mt	mt	False	True	True	False			True	1.0	1.0	200	False	False	False	False	False			
+AB	READ_D14_012_01	SYN_D14_012	DLOOP	AB			D14	mtDNA	200	mt	mt	False	True	True	False			True	1.0	1.0	200	False	False	False	False	False			
+AB	READ_D14_013_01	SYN_D14_013	DLOOP	AB			D14	mtDNA	200	mt	mt	False	True	True	False			True	1.0	1.0	200	False	False	False	False	False			
+AB	READ_D14_014_01	SYN_D14_014	DLOOP	AB			D14	mtDNA	200	mt	mt	False	True	True	False			True	1.0	1.0	200	False	False	False	False	False			
+AB	READ_D14_015_01	SYN_D14_015	DLOOP	AB			D14	mtDNA	200	mt	mt	False	True	True	False			True	1.0	1.0	200	False	False	False	False	False			
+AB	READ_D14_016_01	SYN_D14_016	DLOOP	AB			D14	mtDNA	200	mt	mt	False	True	True	False			True	1.0	1.0	200	False	False	False	False	False			
+AB	READ_D14_017_01	SYN_D14_017	DLOOP	AB			D14	mtDNA	200	mt	mt	False	True	True	False			True	1.0	1.0	200	False	False	False	False	False			
+AB	READ_D14_018_01	SYN_D14_018	DLOOP	AB			D14	mtDNA	200	mt	mt	False	True	True	False			True	1.0	1.0	200	False	False	False	False	False			
+AB	READ_D14_019_01	SYN_D14_019	DLOOP	AB			D14	mtDNA	200	mt	mt	False	True	True	False			True	1.0	1.0	200	False	False	False	False	False			
+AB	READ_D14_020_01	SYN_D14_020	DLOOP	AB			D14	mtDNA	200	mt	mt	False	True	True	False			True	1.0	1.0	200	False	False	False	False	False			
+AB	READ_D15_001_01	SYN_D15_001	DLOOP	AB			D15	mtDNA	200	mt	mt	False	True	True	False			True	1.0	1.0	200	False	False	False	False	False			
+AB	READ_D15_002_01	SYN_D15_002	DLOOP	AB			D15	mtDNA	200	mt	mt	False	True	True	False			True	1.0	1.0	200	False	False	False	False	False			
+AB	READ_D15_003_01	SYN_D15_003	DLOOP	AB			D15	mtDNA	200	mt	mt	False	True	True	False			True	1.0	1.0	200	False	False	False	False	False			
+AB	READ_D15_004_01	SYN_D15_004	DLOOP	AB			D15	mtDNA	200	mt	mt	False	True	True	False			True	1.0	1.0	200	False	False	False	False	False			
+AB	READ_D15_005_01	SYN_D15_005	DLOOP	AB			D15	mtDNA	200	mt	mt	False	True	True	False			True	1.0	1.0	200	False	False	False	False	False			
+AB	READ_D15_006_01	SYN_D15_006	DLOOP	AB			D15	mtDNA	200	mt	mt	False	True	True	False			True	1.0	1.0	200	False	False	False	False	False			
+AB	READ_D15_007_01	SYN_D15_007	DLOOP	AB			D15	mtDNA	200	mt	mt	False	True	True	False			True	1.0	1.0	200	False	False	False	False	False			
+AB	READ_D15_008_01	SYN_D15_008	DLOOP	AB			D15	mtDNA	200	mt	mt	False	True	True	False			True	1.0	1.0	200	False	False	False	False	False			
+AB	READ_D15_009_01	SYN_D15_009	DLOOP	AB			D15	mtDNA	200	mt	mt	False	True	True	False			True	1.0	1.0	200	False	False	False	False	False			
+AB	READ_D15_010_01	SYN_D15_010	DLOOP	AB			D15	mtDNA	200	mt	mt	False	True	True	False			True	1.0	1.0	200	False	False	False	False	False			
+AB	READ_D15_011_01	SYN_D15_011	DLOOP	AB			D15	mtDNA	200	mt	mt	False	True	True	False			True	1.0	1.0	200	False	False	False	False	False			
+AB	READ_D15_012_01	SYN_D15_012	DLOOP	AB			D15	mtDNA	200	mt	mt	False	True	True	False			True	1.0	1.0	200	False	False	False	False	False			
+AB	READ_D15_013_01	SYN_D15_013	DLOOP	AB			D15	mtDNA	200	mt	mt	False	True	True	False			True	1.0	1.0	200	False	False	False	False	False			
+AB	READ_D15_014_01	SYN_D15_014	DLOOP	AB			D15	mtDNA	200	mt	mt	False	True	True	False			True	1.0	1.0	200	False	False	False	False	False			
+AB	READ_D15_015_01	SYN_D15_015	DLOOP	AB			D15	mtDNA	200	mt	mt	False	True	True	False			True	1.0	1.0	200	False	False	False	False	False			
+AB	READ_D15_016_01	SYN_D15_016	DLOOP	AB			D15	mtDNA	200	mt	mt	False	True	True	False			True	1.0	1.0	200	False	False	False	False	False			
+AB	READ_D15_017_01	SYN_D15_017	DLOOP	AB			D15	mtDNA	200	mt	mt	False	True	True	False			True	1.0	1.0	200	False	False	False	False	False			
+AB	READ_D15_018_01	SYN_D15_018	DLOOP	AB			D15	mtDNA	200	mt	mt	False	True	True	False			True	1.0	1.0	200	False	False	False	False	False			
+AB	READ_D15_019_01	SYN_D15_019	DLOOP	AB			D15	mtDNA	200	mt	mt	False	True	True	False			True	1.0	1.0	200	False	False	False	False	False			
+AB	READ_D15_020_01	SYN_D15_020	DLOOP	AB			D15	mtDNA	200	mt	mt	False	True	True	False			True	1.0	1.0	200	False	False	False	False	False			
+AB	READ_C01_001_01	SYN_C01_001	MTCYB	AB			C01	mtDNA	600	mt	mt	False	True	True	False			True	1.0	1.0	600	False	False	False	False	True	0.926298157453936	0.995	597
+AB	READ_C01_002_01	SYN_C01_002	MTCYB	AB			C01	mtDNA	600	mt	mt	False	True	True	False			True	1.0	1.0	600	False	False	False	False	True	0.926298157453936	0.995	597
+AB	READ_C01_003_01	SYN_C01_003	MTCYB	AB			C01	mtDNA	600	mt	mt	False	True	True	False			True	1.0	1.0	600	False	False	False	False	True	0.926298157453936	0.995	597
+AB	READ_C01_004_01	SYN_C01_004	MTCYB	AB			C01	mtDNA	600	mt	mt	False	True	True	False			True	1.0	1.0	600	False	False	False	False	True	0.926298157453936	0.995	597
+AB	READ_C01_005_01	SYN_C01_005	MTCYB	AB			C01	mtDNA	600	mt	mt	False	True	True	False			True	1.0	1.0	600	False	False	False	False	True	0.926298157453936	0.995	597
+AB	READ_C01_006_01	SYN_C01_006	MTCYB	AB			C01	mtDNA	600	mt	mt	False	True	True	False			True	1.0	1.0	600	False	False	False	False	True	0.926298157453936	0.995	597
+AB	READ_C01_007_01	SYN_C01_007	MTCYB	AB			C01	mtDNA	600	mt	mt	False	True	True	False			True	1.0	1.0	600	False	False	False	False	True	0.926298157453936	0.995	597
+AB	READ_C01_008_01	SYN_C01_008	MTCYB	AB			C01	mtDNA	600	mt	mt	False	True	True	False			True	1.0	1.0	600	False	False	False	False	True	0.926298157453936	0.995	597
+AB	READ_C01_009_01	SYN_C01_009	MTCYB	AB			C01	mtDNA	600	mt	mt	False	True	True	False			True	1.0	1.0	600	False	False	False	False	True	0.926298157453936	0.995	597
+AB	READ_C01_010_01	SYN_C01_010	MTCYB	AB			C01	mtDNA	600	mt	mt	False	True	True	False			True	1.0	1.0	600	False	False	False	False	True	0.926298157453936	0.995	597
+AB	READ_C01_011_01	SYN_C01_011	MTCYB	AB			C01	mtDNA	600	mt	mt	False	True	True	False			True	1.0	1.0	600	False	False	False	False	True	0.926298157453936	0.995	597
+AB	READ_C01_012_01	SYN_C01_012	MTCYB	AB			C01	mtDNA	600	mt	mt	False	True	True	False			True	1.0	1.0	600	False	False	False	False	True	0.926298157453936	0.995	597
+AB	READ_C01_013_01	SYN_C01_013	MTCYB	AB			C01	mtDNA	600	mt	mt	False	True	True	False			True	1.0	1.0	600	False	False	False	False	True	0.926298157453936	0.995	597
+AB	READ_C01_014_01	SYN_C01_014	MTCYB	AB			C01	mtDNA	600	mt	mt	False	True	True	False			True	1.0	1.0	600	False	False	False	False	True	0.926298157453936	0.995	597
+AB	READ_C01_015_01	SYN_C01_015	MTCYB	AB			C01	mtDNA	600	mt	mt	False	True	True	False			True	1.0	1.0	600	False	False	False	False	True	0.926298157453936	0.995	597
+AB	READ_C01_016_01	SYN_C01_016	MTCYB	AB			C01	mtDNA	600	mt	mt	False	True	True	False			True	1.0	1.0	600	False	False	False	False	True	0.926298157453936	0.995	597
+AB	READ_C01_017_01	SYN_C01_017	MTCYB	AB			C01	mtDNA	600	mt	mt	False	True	True	False			True	1.0	1.0	600	False	False	False	False	True	0.926298157453936	0.995	597
+AB	READ_C01_018_01	SYN_C01_018	MTCYB	AB			C01	mtDNA	600	mt	mt	False	True	True	False			True	1.0	1.0	600	False	False	False	False	True	0.926298157453936	0.995	597
+AB	READ_C01_019_01	SYN_C01_019	MTCYB	AB			C01	mtDNA	600	mt	mt	False	True	True	False			True	1.0	1.0	600	False	False	False	False	True	0.926298157453936	0.995	597
+AB	READ_C01_020_01	SYN_C01_020	MTCYB	AB			C01	mtDNA	600	mt	mt	False	True	True	False			True	1.0	1.0	600	False	False	False	False	True	0.926298157453936	0.995	597
+AB	READ_C02_001_01	SYN_C02_001	MTCYB	AB			C02	mtDNA	600	mt	mt	False	True	True	False			True	1.0	1.0	600	False	False	False	False	True	0.926298157453936	0.995	597
+AB	READ_C02_002_01	SYN_C02_002	MTCYB	AB			C02	mtDNA	600	mt	mt	False	True	True	False			True	1.0	1.0	600	False	False	False	False	True	0.926298157453936	0.995	597
+AB	READ_C02_003_01	SYN_C02_003	MTCYB	AB			C02	mtDNA	600	mt	mt	False	True	True	False			True	1.0	1.0	600	False	False	False	False	True	0.926298157453936	0.995	597
+AB	READ_C02_004_01	SYN_C02_004	MTCYB	AB			C02	mtDNA	600	mt	mt	False	True	True	False			True	1.0	1.0	600	False	False	False	False	True	0.926298157453936	0.995	597
+AB	READ_C02_005_01	SYN_C02_005	MTCYB	AB			C02	mtDNA	600	mt	mt	False	True	True	False			True	1.0	1.0	600	False	False	False	False	True	0.926298157453936	0.995	597
+AB	READ_C02_006_01	SYN_C02_006	MTCYB	AB			C02	mtDNA	600	mt	mt	False	True	True	False			True	1.0	1.0	600	False	False	False	False	True	0.926298157453936	0.995	597
+AB	READ_C02_007_01	SYN_C02_007	MTCYB	AB			C02	mtDNA	600	mt	mt	False	True	True	False			True	1.0	1.0	600	False	False	False	False	True	0.926298157453936	0.995	597
+AB	READ_C02_008_01	SYN_C02_008	MTCYB	AB			C02	mtDNA	600	mt	mt	False	True	True	False			True	1.0	1.0	600	False	False	False	False	True	0.926298157453936	0.995	597
+AB	READ_C02_009_01	SYN_C02_009	MTCYB	AB			C02	mtDNA	600	mt	mt	False	True	True	False			True	1.0	1.0	600	False	False	False	False	True	0.926298157453936	0.995	597
+AB	READ_C02_010_01	SYN_C02_010	MTCYB	AB			C02	mtDNA	600	mt	mt	False	True	True	False			True	1.0	1.0	600	False	False	False	False	True	0.926298157453936	0.995	597
+AB	READ_C02_011_01	SYN_C02_011	MTCYB	AB			C02	mtDNA	600	mt	mt	False	True	True	False			True	1.0	1.0	600	False	False	False	False	True	0.926298157453936	0.995	597
+AB	READ_C02_012_01	SYN_C02_012	MTCYB	AB			C02	mtDNA	600	mt	mt	False	True	True	False			True	1.0	1.0	600	False	False	False	False	True	0.926298157453936	0.995	597
+AB	READ_C02_013_01	SYN_C02_013	MTCYB	AB			C02	mtDNA	600	mt	mt	False	True	True	False			True	1.0	1.0	600	False	False	False	False	True	0.926298157453936	0.995	597
+AB	READ_C02_014_01	SYN_C02_014	MTCYB	AB			C02	mtDNA	600	mt	mt	False	True	True	False			True	1.0	1.0	600	False	False	False	False	True	0.926298157453936	0.995	597
+AB	READ_C02_015_01	SYN_C02_015	MTCYB	AB			C02	mtDNA	600	mt	mt	False	True	True	False			True	1.0	1.0	600	False	False	False	False	True	0.926298157453936	0.995	597
+AB	READ_C02_016_01	SYN_C02_016	MTCYB	AB			C02	mtDNA	600	mt	mt	False	True	True	False			True	1.0	1.0	600	False	False	False	False	True	0.926298157453936	0.995	597
+AB	READ_C02_017_01	SYN_C02_017	MTCYB	AB			C02	mtDNA	600	mt	mt	False	True	True	False			True	1.0	1.0	600	False	False	False	False	True	0.926298157453936	0.995	597
+AB	READ_C02_018_01	SYN_C02_018	MTCYB	AB			C02	mtDNA	600	mt	mt	False	True	True	False			True	1.0	1.0	600	False	False	False	False	True	0.926298157453936	0.995	597
+AB	READ_C02_019_01	SYN_C02_019	MTCYB	AB			C02	mtDNA	600	mt	mt	False	True	True	False			True	1.0	1.0	600	False	False	False	False	True	0.926298157453936	0.995	597
+AB	READ_C02_020_01	SYN_C02_020	MTCYB	AB			C02	mtDNA	600	mt	mt	False	True	True	False			True	1.0	1.0	600	False	False	False	False	True	0.926298157453936	0.995	597
+AB	READ_C03_001_01	SYN_C03_001	MTCYB	AB			C03	mtDNA	600	mt	mt	False	True	True	False			True	0.998333333333333	1.0	600	False	False	False	False	True	0.846666666666667	1.0	600
+AB	READ_C03_002_01	SYN_C03_002	MTCYB	AB			C03	mtDNA	600	mt	mt	False	True	True	False			True	0.998333333333333	1.0	600	False	False	False	False	True	0.846666666666667	1.0	600
+AB	READ_C03_003_01	SYN_C03_003	MTCYB	AB			C03	mtDNA	600	mt	mt	False	True	True	False			True	0.998333333333333	1.0	600	False	False	False	False	True	0.846666666666667	1.0	600
+AB	READ_C03_004_01	SYN_C03_004	MTCYB	AB			C03	mtDNA	600	mt	mt	False	True	True	False			True	0.998333333333333	1.0	600	False	False	False	False	True	0.846666666666667	1.0	600
+AB	READ_C03_005_01	SYN_C03_005	MTCYB	AB			C03	mtDNA	600	mt	mt	False	True	True	False			True	0.998333333333333	1.0	600	False	False	False	False	True	0.846666666666667	1.0	600
+AB	READ_C03_006_01	SYN_C03_006	MTCYB	AB			C03	mtDNA	600	mt	mt	False	True	True	False			True	0.998333333333333	1.0	600	False	False	False	False	True	0.846666666666667	1.0	600
+AB	READ_C03_007_01	SYN_C03_007	MTCYB	AB			C03	mtDNA	600	mt	mt	False	True	True	False			True	0.998333333333333	1.0	600	False	False	False	False	True	0.846666666666667	1.0	600
+AB	READ_C03_008_01	SYN_C03_008	MTCYB	AB			C03	mtDNA	600	mt	mt	False	True	True	False			True	0.998333333333333	1.0	600	False	False	False	False	True	0.846666666666667	1.0	600
+AB	READ_C03_009_01	SYN_C03_009	MTCYB	AB			C03	mtDNA	600	mt	mt	False	True	True	False			True	0.998333333333333	1.0	600	False	False	False	False	True	0.846666666666667	1.0	600
+AB	READ_C03_010_01	SYN_C03_010	MTCYB	AB			C03	mtDNA	600	mt	mt	False	True	True	False			True	0.998333333333333	1.0	600	False	False	False	False	True	0.846666666666667	1.0	600
+AB	READ_C03_011_01	SYN_C03_011	MTCYB	AB			C03	mtDNA	600	mt	mt	False	True	True	False			True	0.998333333333333	1.0	600	False	False	False	False	True	0.846666666666667	1.0	600
+AB	READ_C03_012_01	SYN_C03_012	MTCYB	AB			C03	mtDNA	600	mt	mt	False	True	True	False			True	0.998333333333333	1.0	600	False	False	False	False	True	0.846666666666667	1.0	600
+AB	READ_C03_013_01	SYN_C03_013	MTCYB	AB			C03	mtDNA	600	mt	mt	False	True	True	False			True	0.998333333333333	1.0	600	False	False	False	False	True	0.846666666666667	1.0	600
+AB	READ_C03_014_01	SYN_C03_014	MTCYB	AB			C03	mtDNA	600	mt	mt	False	True	True	False			True	0.998333333333333	1.0	600	False	False	False	False	True	0.846666666666667	1.0	600
+AB	READ_C03_015_01	SYN_C03_015	MTCYB	AB			C03	mtDNA	600	mt	mt	False	True	True	False			True	0.998333333333333	1.0	600	False	False	False	False	True	0.846666666666667	1.0	600
+AB	READ_C03_016_01	SYN_C03_016	MTCYB	AB			C03	mtDNA	600	mt	mt	False	True	True	False			True	0.998333333333333	1.0	600	False	False	False	False	True	0.846666666666667	1.0	600
+AB	READ_C03_017_01	SYN_C03_017	MTCYB	AB			C03	mtDNA	600	mt	mt	False	True	True	False			True	0.998333333333333	1.0	600	False	False	False	False	True	0.846666666666667	1.0	600
+AB	READ_C03_018_01	SYN_C03_018	MTCYB	AB			C03	mtDNA	600	mt	mt	False	True	True	False			True	0.998333333333333	1.0	600	False	False	False	False	True	0.846666666666667	1.0	600
+AB	READ_C03_019_01	SYN_C03_019	MTCYB	AB			C03	mtDNA	600	mt	mt	False	True	True	False			True	0.998333333333333	1.0	600	False	False	False	False	True	0.846666666666667	1.0	600
+AB	READ_C03_020_01	SYN_C03_020	MTCYB	AB			C03	mtDNA	600	mt	mt	False	True	True	False			True	0.998333333333333	1.0	600	False	False	False	False	True	0.846666666666667	1.0	600
+AB	READ_C04_001_01	SYN_C04_001	MTCYB	AB			C04	mtDNA	600	mt	mt	False	True	True	False			True	0.998333333333333	1.0	600	False	False	False	False	True	0.848333333333333	1.0	600
+AB	READ_C04_002_01	SYN_C04_002	MTCYB	AB			C04	mtDNA	600	mt	mt	False	True	True	False			True	0.998333333333333	1.0	600	False	False	False	False	True	0.848333333333333	1.0	600
+AB	READ_C04_003_01	SYN_C04_003	MTCYB	AB			C04	mtDNA	600	mt	mt	False	True	True	False			True	0.998333333333333	1.0	600	False	False	False	False	True	0.848333333333333	1.0	600
+AB	READ_C04_004_01	SYN_C04_004	MTCYB	AB			C04	mtDNA	600	mt	mt	False	True	True	False			True	0.998333333333333	1.0	600	False	False	False	False	True	0.848333333333333	1.0	600
+AB	READ_C04_005_01	SYN_C04_005	MTCYB	AB			C04	mtDNA	600	mt	mt	False	True	True	False			True	0.998333333333333	1.0	600	False	False	False	False	True	0.848333333333333	1.0	600
+AB	READ_C04_006_01	SYN_C04_006	MTCYB	AB			C04	mtDNA	600	mt	mt	False	True	True	False			True	0.998333333333333	1.0	600	False	False	False	False	True	0.848333333333333	1.0	600
+AB	READ_C04_007_01	SYN_C04_007	MTCYB	AB			C04	mtDNA	600	mt	mt	False	True	True	False			True	0.998333333333333	1.0	600	False	False	False	False	True	0.848333333333333	1.0	600
+AB	READ_C04_008_01	SYN_C04_008	MTCYB	AB			C04	mtDNA	600	mt	mt	False	True	True	False			True	0.998333333333333	1.0	600	False	False	False	False	True	0.848333333333333	1.0	600
+AB	READ_C04_009_01	SYN_C04_009	MTCYB	AB			C04	mtDNA	600	mt	mt	False	True	True	False			True	0.998333333333333	1.0	600	False	False	False	False	True	0.848333333333333	1.0	600
+AB	READ_C04_010_01	SYN_C04_010	MTCYB	AB			C04	mtDNA	600	mt	mt	False	True	True	False			True	0.998333333333333	1.0	600	False	False	False	False	True	0.848333333333333	1.0	600
+AB	READ_C04_011_01	SYN_C04_011	MTCYB	AB			C04	mtDNA	600	mt	mt	False	True	True	False			True	0.998333333333333	1.0	600	False	False	False	False	True	0.848333333333333	1.0	600
+AB	READ_C04_012_01	SYN_C04_012	MTCYB	AB			C04	mtDNA	600	mt	mt	False	True	True	False			True	0.998333333333333	1.0	600	False	False	False	False	True	0.848333333333333	1.0	600
+AB	READ_C04_013_01	SYN_C04_013	MTCYB	AB			C04	mtDNA	600	mt	mt	False	True	True	False			True	0.998333333333333	1.0	600	False	False	False	False	True	0.848333333333333	1.0	600
+AB	READ_C04_014_01	SYN_C04_014	MTCYB	AB			C04	mtDNA	600	mt	mt	False	True	True	False			True	0.998333333333333	1.0	600	False	False	False	False	True	0.848333333333333	1.0	600
+AB	READ_C04_015_01	SYN_C04_015	MTCYB	AB			C04	mtDNA	600	mt	mt	False	True	True	False			True	0.998333333333333	1.0	600	False	False	False	False	True	0.848333333333333	1.0	600
+AB	READ_C04_016_01	SYN_C04_016	MTCYB	AB			C04	mtDNA	600	mt	mt	False	True	True	False			True	0.998333333333333	1.0	600	False	False	False	False	True	0.848333333333333	1.0	600
+AB	READ_C04_017_01	SYN_C04_017	MTCYB	AB			C04	mtDNA	600	mt	mt	False	True	True	False			True	0.998333333333333	1.0	600	False	False	False	False	True	0.848333333333333	1.0	600
+AB	READ_C04_018_01	SYN_C04_018	MTCYB	AB			C04	mtDNA	600	mt	mt	False	True	True	False			True	0.998333333333333	1.0	600	False	False	False	False	True	0.848333333333333	1.0	600
+AB	READ_C04_019_01	SYN_C04_019	MTCYB	AB			C04	mtDNA	600	mt	mt	False	True	True	False			True	0.998333333333333	1.0	600	False	False	False	False	True	0.848333333333333	1.0	600
+AB	READ_C04_020_01	SYN_C04_020	MTCYB	AB			C04	mtDNA	600	mt	mt	False	True	True	False			True	0.998333333333333	1.0	600	False	False	False	False	True	0.848333333333333	1.0	600
+AB	READ_C05_001_01	SYN_C05_001	MTCYB	AB			C05	mtDNA	600	mt	mt	False	True	True	False			True	0.995	1.0	600	False	False	False	False	True	0.921273031825796	0.995	597
+AB	READ_C05_002_01	SYN_C05_002	MTCYB	AB			C05	mtDNA	600	mt	mt	False	True	True	False			True	0.995	1.0	600	False	False	False	False	True	0.921273031825796	0.995	597
+AB	READ_C05_003_01	SYN_C05_003	MTCYB	AB			C05	mtDNA	600	mt	mt	False	True	True	False			True	0.995	1.0	600	False	False	False	False	True	0.921273031825796	0.995	597
+AB	READ_C05_004_01	SYN_C05_004	MTCYB	AB			C05	mtDNA	600	mt	mt	False	True	True	False			True	0.995	1.0	600	False	False	False	False	True	0.921273031825796	0.995	597
+AB	READ_C05_005_01	SYN_C05_005	MTCYB	AB			C05	mtDNA	600	mt	mt	False	True	True	False			True	0.995	1.0	600	False	False	False	False	True	0.921273031825796	0.995	597
+AB	READ_C05_006_01	SYN_C05_006	MTCYB	AB			C05	mtDNA	600	mt	mt	False	True	True	False			True	0.995	1.0	600	False	False	False	False	True	0.921273031825796	0.995	597
+AB	READ_C05_007_01	SYN_C05_007	MTCYB	AB			C05	mtDNA	600	mt	mt	False	True	True	False			True	0.995	1.0	600	False	False	False	False	True	0.921273031825796	0.995	597
+AB	READ_C05_008_01	SYN_C05_008	MTCYB	AB			C05	mtDNA	600	mt	mt	False	True	True	False			True	0.995	1.0	600	False	False	False	False	True	0.921273031825796	0.995	597
+AB	READ_C05_009_01	SYN_C05_009	MTCYB	AB			C05	mtDNA	600	mt	mt	False	True	True	False			True	0.995	1.0	600	False	False	False	False	True	0.921273031825796	0.995	597
+AB	READ_C05_010_01	SYN_C05_010	MTCYB	AB			C05	mtDNA	600	mt	mt	False	True	True	False			True	0.995	1.0	600	False	False	False	False	True	0.921273031825796	0.995	597
+AB	READ_C05_011_01	SYN_C05_011	MTCYB	AB			C05	mtDNA	600	mt	mt	False	True	True	False			True	0.995	1.0	600	False	False	False	False	True	0.921273031825796	0.995	597
+AB	READ_C05_012_01	SYN_C05_012	MTCYB	AB			C05	mtDNA	600	mt	mt	False	True	True	False			True	0.995	1.0	600	False	False	False	False	True	0.921273031825796	0.995	597
+AB	READ_C05_013_01	SYN_C05_013	MTCYB	AB			C05	mtDNA	600	mt	mt	False	True	True	False			True	0.995	1.0	600	False	False	False	False	True	0.921273031825796	0.995	597
+AB	READ_C05_014_01	SYN_C05_014	MTCYB	AB			C05	mtDNA	600	mt	mt	False	True	True	False			True	0.995	1.0	600	False	False	False	False	True	0.921273031825796	0.995	597
+AB	READ_C05_015_01	SYN_C05_015	MTCYB	AB			C05	mtDNA	600	mt	mt	False	True	True	False			True	0.995	1.0	600	False	False	False	False	True	0.921273031825796	0.995	597
+AB	READ_C05_016_01	SYN_C05_016	MTCYB	AB			C05	mtDNA	600	mt	mt	False	True	True	False			True	0.995	1.0	600	False	False	False	False	True	0.921273031825796	0.995	597
+AB	READ_C05_017_01	SYN_C05_017	MTCYB	AB			C05	mtDNA	600	mt	mt	False	True	True	False			True	0.995	1.0	600	False	False	False	False	True	0.921273031825796	0.995	597
+AB	READ_C05_018_01	SYN_C05_018	MTCYB	AB			C05	mtDNA	600	mt	mt	False	True	True	False			True	0.995	1.0	600	False	False	False	False	True	0.921273031825796	0.995	597
+AB	READ_C05_019_01	SYN_C05_019	MTCYB	AB			C05	mtDNA	600	mt	mt	False	True	True	False			True	0.995	1.0	600	False	False	False	False	True	0.921273031825796	0.995	597
+AB	READ_C05_020_01	SYN_C05_020	MTCYB	AB			C05	mtDNA	600	mt	mt	False	True	True	False			True	0.995	1.0	600	False	False	False	False	True	0.921273031825796	0.995	597
+AB	READ_C06_001_01	SYN_C06_001	MTCYB	AB			C06	mtDNA	150	mt	mt	False	True	True	False			True	1.0	1.0	150	False	False	False	False	False			
+AB	READ_C06_002_01	SYN_C06_002	MTCYB	AB			C06	mtDNA	150	mt	mt	False	True	True	False			True	1.0	1.0	150	False	False	False	False	False			
+AB	READ_C06_003_01	SYN_C06_003	MTCYB	AB			C06	mtDNA	150	mt	mt	False	True	True	False			True	1.0	1.0	150	False	False	False	False	False			
+AB	READ_C06_004_01	SYN_C06_004	MTCYB	AB			C06	mtDNA	150	mt	mt	False	True	True	False			True	1.0	1.0	150	False	False	False	False	False			
+AB	READ_C06_005_01	SYN_C06_005	MTCYB	AB			C06	mtDNA	150	mt	mt	False	True	True	False			True	1.0	1.0	150	False	False	False	False	False			
+AB	READ_C06_006_01	SYN_C06_006	MTCYB	AB			C06	mtDNA	150	mt	mt	False	True	True	False			True	1.0	1.0	150	False	False	False	False	False			
+AB	READ_C06_007_01	SYN_C06_007	MTCYB	AB			C06	mtDNA	150	mt	mt	False	True	True	False			True	1.0	1.0	150	False	False	False	False	False			
+AB	READ_C06_008_01	SYN_C06_008	MTCYB	AB			C06	mtDNA	150	mt	mt	False	True	True	False			True	1.0	1.0	150	False	False	False	False	False			
+AB	READ_C06_009_01	SYN_C06_009	MTCYB	AB			C06	mtDNA	150	mt	mt	False	True	True	False			True	1.0	1.0	150	False	False	False	False	False			
+AB	READ_C06_010_01	SYN_C06_010	MTCYB	AB			C06	mtDNA	150	mt	mt	False	True	True	False			True	1.0	1.0	150	False	False	False	False	False			
+AB	READ_C06_011_01	SYN_C06_011	MTCYB	AB			C06	mtDNA	150	mt	mt	False	True	True	False			True	1.0	1.0	150	False	False	False	False	False			
+AB	READ_C06_012_01	SYN_C06_012	MTCYB	AB			C06	mtDNA	150	mt	mt	False	True	True	False			True	1.0	1.0	150	False	False	False	False	False			
+AB	READ_C06_013_01	SYN_C06_013	MTCYB	AB			C06	mtDNA	150	mt	mt	False	True	True	False			True	1.0	1.0	150	False	False	False	False	False			
+AB	READ_C06_014_01	SYN_C06_014	MTCYB	AB			C06	mtDNA	150	mt	mt	False	True	True	False			True	1.0	1.0	150	False	False	False	False	False			
+AB	READ_C06_015_01	SYN_C06_015	MTCYB	AB			C06	mtDNA	150	mt	mt	False	True	True	False			True	1.0	1.0	150	False	False	False	False	False			
+AB	READ_C06_016_01	SYN_C06_016	MTCYB	AB			C06	mtDNA	150	mt	mt	False	True	True	False			True	1.0	1.0	150	False	False	False	False	False			
+AB	READ_C06_017_01	SYN_C06_017	MTCYB	AB			C06	mtDNA	150	mt	mt	False	True	True	False			True	1.0	1.0	150	False	False	False	False	False			
+AB	READ_C06_018_01	SYN_C06_018	MTCYB	AB			C06	mtDNA	150	mt	mt	False	True	True	False			True	1.0	1.0	150	False	False	False	False	False			
+AB	READ_C06_019_01	SYN_C06_019	MTCYB	AB			C06	mtDNA	150	mt	mt	False	True	True	False			True	1.0	1.0	150	False	False	False	False	False			
+AB	READ_C06_020_01	SYN_C06_020	MTCYB	AB			C06	mtDNA	150	mt	mt	False	True	True	False			True	1.0	1.0	150	False	False	False	False	False			
+AB	READ_C07_001_01	SYN_C07_001	MTCYB	AB			C07	mtDNA	300	mt	mt	False	True	True	False			True	1.0	1.0	300	False	False	False	False	True	0.943333333333333	1.0	300
+AB	READ_C07_002_01	SYN_C07_002	MTCYB	AB			C07	mtDNA	300	mt	mt	False	True	True	False			True	1.0	1.0	300	False	False	False	False	True	0.943333333333333	1.0	300
+AB	READ_C07_003_01	SYN_C07_003	MTCYB	AB			C07	mtDNA	300	mt	mt	False	True	True	False			True	1.0	1.0	300	False	False	False	False	True	0.943333333333333	1.0	300
+AB	READ_C07_004_01	SYN_C07_004	MTCYB	AB			C07	mtDNA	300	mt	mt	False	True	True	False			True	1.0	1.0	300	False	False	False	False	True	0.943333333333333	1.0	300
+AB	READ_C07_005_01	SYN_C07_005	MTCYB	AB			C07	mtDNA	300	mt	mt	False	True	True	False			True	1.0	1.0	300	False	False	False	False	True	0.943333333333333	1.0	300
+AB	READ_C07_006_01	SYN_C07_006	MTCYB	AB			C07	mtDNA	300	mt	mt	False	True	True	False			True	1.0	1.0	300	False	False	False	False	True	0.943333333333333	1.0	300
+AB	READ_C07_007_01	SYN_C07_007	MTCYB	AB			C07	mtDNA	300	mt	mt	False	True	True	False			True	1.0	1.0	300	False	False	False	False	True	0.943333333333333	1.0	300
+AB	READ_C07_008_01	SYN_C07_008	MTCYB	AB			C07	mtDNA	300	mt	mt	False	True	True	False			True	1.0	1.0	300	False	False	False	False	True	0.943333333333333	1.0	300
+AB	READ_C07_009_01	SYN_C07_009	MTCYB	AB			C07	mtDNA	300	mt	mt	False	True	True	False			True	1.0	1.0	300	False	False	False	False	True	0.943333333333333	1.0	300
+AB	READ_C07_010_01	SYN_C07_010	MTCYB	AB			C07	mtDNA	300	mt	mt	False	True	True	False			True	1.0	1.0	300	False	False	False	False	True	0.943333333333333	1.0	300
+AB	READ_C07_011_01	SYN_C07_011	MTCYB	AB			C07	mtDNA	300	mt	mt	False	True	True	False			True	1.0	1.0	300	False	False	False	False	True	0.943333333333333	1.0	300
+AB	READ_C07_012_01	SYN_C07_012	MTCYB	AB			C07	mtDNA	300	mt	mt	False	True	True	False			True	1.0	1.0	300	False	False	False	False	True	0.943333333333333	1.0	300
+AB	READ_C07_013_01	SYN_C07_013	MTCYB	AB			C07	mtDNA	300	mt	mt	False	True	True	False			True	1.0	1.0	300	False	False	False	False	True	0.943333333333333	1.0	300
+AB	READ_C07_014_01	SYN_C07_014	MTCYB	AB			C07	mtDNA	300	mt	mt	False	True	True	False			True	1.0	1.0	300	False	False	False	False	True	0.943333333333333	1.0	300
+AB	READ_C07_015_01	SYN_C07_015	MTCYB	AB			C07	mtDNA	300	mt	mt	False	True	True	False			True	1.0	1.0	300	False	False	False	False	True	0.943333333333333	1.0	300
+AB	READ_C07_016_01	SYN_C07_016	MTCYB	AB			C07	mtDNA	300	mt	mt	False	True	True	False			True	1.0	1.0	300	False	False	False	False	True	0.943333333333333	1.0	300
+AB	READ_C07_017_01	SYN_C07_017	MTCYB	AB			C07	mtDNA	300	mt	mt	False	True	True	False			True	1.0	1.0	300	False	False	False	False	True	0.943333333333333	1.0	300
+AB	READ_C07_018_01	SYN_C07_018	MTCYB	AB			C07	mtDNA	300	mt	mt	False	True	True	False			True	1.0	1.0	300	False	False	False	False	True	0.943333333333333	1.0	300
+AB	READ_C07_019_01	SYN_C07_019	MTCYB	AB			C07	mtDNA	300	mt	mt	False	True	True	False			True	1.0	1.0	300	False	False	False	False	True	0.943333333333333	1.0	300
+AB	READ_C07_020_01	SYN_C07_020	MTCYB	AB			C07	mtDNA	300	mt	mt	False	True	True	False			True	1.0	1.0	300	False	False	False	False	True	0.943333333333333	1.0	300
+AB	READ_C08_001_01	SYN_C08_001	MTCYB	AB			C08	mtDNA	1000	mt	mt	False	True	True	False			True	1.0	1.0	1000	False	False	False	False	True	0.92442645074224	0.741	741
+AB	READ_C08_002_01	SYN_C08_002	MTCYB	AB			C08	mtDNA	1000	mt	mt	False	True	True	False			True	1.0	1.0	1000	False	False	False	False	True	0.92442645074224	0.741	741
+AB	READ_C08_003_01	SYN_C08_003	MTCYB	AB			C08	mtDNA	1000	mt	mt	False	True	True	False			True	1.0	1.0	1000	False	False	False	False	True	0.92442645074224	0.741	741
+AB	READ_C08_004_01	SYN_C08_004	MTCYB	AB			C08	mtDNA	1000	mt	mt	False	True	True	False			True	1.0	1.0	1000	False	False	False	False	True	0.92442645074224	0.741	741
+AB	READ_C08_005_01	SYN_C08_005	MTCYB	AB			C08	mtDNA	1000	mt	mt	False	True	True	False			True	1.0	1.0	1000	False	False	False	False	True	0.92442645074224	0.741	741
+AB	READ_C08_006_01	SYN_C08_006	MTCYB	AB			C08	mtDNA	1000	mt	mt	False	True	True	False			True	1.0	1.0	1000	False	False	False	False	True	0.92442645074224	0.741	741
+AB	READ_C08_007_01	SYN_C08_007	MTCYB	AB			C08	mtDNA	1000	mt	mt	False	True	True	False			True	1.0	1.0	1000	False	False	False	False	True	0.92442645074224	0.741	741
+AB	READ_C08_008_01	SYN_C08_008	MTCYB	AB			C08	mtDNA	1000	mt	mt	False	True	True	False			True	1.0	1.0	1000	False	False	False	False	True	0.92442645074224	0.741	741
+AB	READ_C08_009_01	SYN_C08_009	MTCYB	AB			C08	mtDNA	1000	mt	mt	False	True	True	False			True	1.0	1.0	1000	False	False	False	False	True	0.92442645074224	0.741	741
+AB	READ_C08_010_01	SYN_C08_010	MTCYB	AB			C08	mtDNA	1000	mt	mt	False	True	True	False			True	1.0	1.0	1000	False	False	False	False	True	0.92442645074224	0.741	741
+AB	READ_C08_011_01	SYN_C08_011	MTCYB	AB			C08	mtDNA	1000	mt	mt	False	True	True	False			True	1.0	1.0	1000	False	False	False	False	True	0.92442645074224	0.741	741
+AB	READ_C08_012_01	SYN_C08_012	MTCYB	AB			C08	mtDNA	1000	mt	mt	False	True	True	False			True	1.0	1.0	1000	False	False	False	False	True	0.92442645074224	0.741	741
+AB	READ_C08_013_01	SYN_C08_013	MTCYB	AB			C08	mtDNA	1000	mt	mt	False	True	True	False			True	1.0	1.0	1000	False	False	False	False	True	0.92442645074224	0.741	741
+AB	READ_C08_014_01	SYN_C08_014	MTCYB	AB			C08	mtDNA	1000	mt	mt	False	True	True	False			True	1.0	1.0	1000	False	False	False	False	True	0.92442645074224	0.741	741
+AB	READ_C08_015_01	SYN_C08_015	MTCYB	AB			C08	mtDNA	1000	mt	mt	False	True	True	False			True	1.0	1.0	1000	False	False	False	False	True	0.92442645074224	0.741	741
+AB	READ_C08_016_01	SYN_C08_016	MTCYB	AB			C08	mtDNA	1000	mt	mt	False	True	True	False			True	1.0	1.0	1000	False	False	False	False	True	0.92442645074224	0.741	741
+AB	READ_C08_017_01	SYN_C08_017	MTCYB	AB			C08	mtDNA	1000	mt	mt	False	True	True	False			True	1.0	1.0	1000	False	False	False	False	True	0.92442645074224	0.741	741
+AB	READ_C08_018_01	SYN_C08_018	MTCYB	AB			C08	mtDNA	1000	mt	mt	False	True	True	False			True	1.0	1.0	1000	False	False	False	False	True	0.92442645074224	0.741	741
+AB	READ_C08_019_01	SYN_C08_019	MTCYB	AB			C08	mtDNA	1000	mt	mt	False	True	True	False			True	1.0	1.0	1000	False	False	False	False	True	0.92442645074224	0.741	741
+AB	READ_C08_020_01	SYN_C08_020	MTCYB	AB			C08	mtDNA	1000	mt	mt	False	True	True	False			True	1.0	1.0	1000	False	False	False	False	True	0.92442645074224	0.741	741
+AB	READ_C09_001_01	SYN_C09_001	MTCYB	AB			C09	mtDNA	600	mt	mt	False	True	True	False			True	0.998333333333333	1.0	600	False	False	False	False	True	0.924623115577889	0.995	597
+AB	READ_C09_001_02	SYN_C09_001	MTCYB	AB			C09	mtDNA	150	mt	mt	False	True	True	False			True	1.0	1.0	150	False	False	False	False	True	0.913333333333333	1.0	150
+AB	READ_C09_002_01	SYN_C09_002	MTCYB	AB			C09	mtDNA	600	mt	mt	False	True	True	False			True	0.998333333333333	1.0	600	False	False	False	False	True	0.924623115577889	0.995	597
+AB	READ_C09_002_02	SYN_C09_002	MTCYB	AB			C09	mtDNA	150	mt	mt	False	True	True	False			True	1.0	1.0	150	False	False	False	False	True	0.913333333333333	1.0	150
+AB	READ_C09_003_01	SYN_C09_003	MTCYB	AB			C09	mtDNA	600	mt	mt	False	True	True	False			True	0.998333333333333	1.0	600	False	False	False	False	True	0.924623115577889	0.995	597
+AB	READ_C09_003_02	SYN_C09_003	MTCYB	AB			C09	mtDNA	150	mt	mt	False	True	True	False			True	1.0	1.0	150	False	False	False	False	True	0.913333333333333	1.0	150
+AB	READ_C09_004_01	SYN_C09_004	MTCYB	AB			C09	mtDNA	600	mt	mt	False	True	True	False			True	0.998333333333333	1.0	600	False	False	False	False	True	0.924623115577889	0.995	597
+AB	READ_C09_004_02	SYN_C09_004	MTCYB	AB			C09	mtDNA	150	mt	mt	False	True	True	False			True	1.0	1.0	150	False	False	False	False	True	0.913333333333333	1.0	150
+AB	READ_C09_005_01	SYN_C09_005	MTCYB	AB			C09	mtDNA	600	mt	mt	False	True	True	False			True	0.998333333333333	1.0	600	False	False	False	False	True	0.924623115577889	0.995	597
+AB	READ_C09_005_02	SYN_C09_005	MTCYB	AB			C09	mtDNA	150	mt	mt	False	True	True	False			True	1.0	1.0	150	False	False	False	False	True	0.913333333333333	1.0	150
+AB	READ_C09_006_01	SYN_C09_006	MTCYB	AB			C09	mtDNA	600	mt	mt	False	True	True	False			True	0.998333333333333	1.0	600	False	False	False	False	True	0.924623115577889	0.995	597
+AB	READ_C09_006_02	SYN_C09_006	MTCYB	AB			C09	mtDNA	150	mt	mt	False	True	True	False			True	1.0	1.0	150	False	False	False	False	True	0.913333333333333	1.0	150
+AB	READ_C09_007_01	SYN_C09_007	MTCYB	AB			C09	mtDNA	600	mt	mt	False	True	True	False			True	0.998333333333333	1.0	600	False	False	False	False	True	0.924623115577889	0.995	597
+AB	READ_C09_007_02	SYN_C09_007	MTCYB	AB			C09	mtDNA	150	mt	mt	False	True	True	False			True	1.0	1.0	150	False	False	False	False	True	0.913333333333333	1.0	150
+AB	READ_C09_008_01	SYN_C09_008	MTCYB	AB			C09	mtDNA	600	mt	mt	False	True	True	False			True	0.998333333333333	1.0	600	False	False	False	False	True	0.924623115577889	0.995	597
+AB	READ_C09_008_02	SYN_C09_008	MTCYB	AB			C09	mtDNA	150	mt	mt	False	True	True	False			True	1.0	1.0	150	False	False	False	False	True	0.913333333333333	1.0	150
+AB	READ_C09_009_01	SYN_C09_009	MTCYB	AB			C09	mtDNA	600	mt	mt	False	True	True	False			True	0.998333333333333	1.0	600	False	False	False	False	True	0.924623115577889	0.995	597
+AB	READ_C09_009_02	SYN_C09_009	MTCYB	AB			C09	mtDNA	150	mt	mt	False	True	True	False			True	1.0	1.0	150	False	False	False	False	True	0.913333333333333	1.0	150
+AB	READ_C09_010_01	SYN_C09_010	MTCYB	AB			C09	mtDNA	600	mt	mt	False	True	True	False			True	0.998333333333333	1.0	600	False	False	False	False	True	0.924623115577889	0.995	597
+AB	READ_C09_010_02	SYN_C09_010	MTCYB	AB			C09	mtDNA	150	mt	mt	False	True	True	False			True	1.0	1.0	150	False	False	False	False	True	0.913333333333333	1.0	150
+AB	READ_C09_011_01	SYN_C09_011	MTCYB	AB			C09	mtDNA	600	mt	mt	False	True	True	False			True	0.998333333333333	1.0	600	False	False	False	False	True	0.924623115577889	0.995	597
+AB	READ_C09_011_02	SYN_C09_011	MTCYB	AB			C09	mtDNA	150	mt	mt	False	True	True	False			True	1.0	1.0	150	False	False	False	False	True	0.913333333333333	1.0	150
+AB	READ_C09_012_01	SYN_C09_012	MTCYB	AB			C09	mtDNA	600	mt	mt	False	True	True	False			True	0.998333333333333	1.0	600	False	False	False	False	True	0.924623115577889	0.995	597
+AB	READ_C09_012_02	SYN_C09_012	MTCYB	AB			C09	mtDNA	150	mt	mt	False	True	True	False			True	1.0	1.0	150	False	False	False	False	True	0.913333333333333	1.0	150
+AB	READ_C09_013_01	SYN_C09_013	MTCYB	AB			C09	mtDNA	600	mt	mt	False	True	True	False			True	0.998333333333333	1.0	600	False	False	False	False	True	0.924623115577889	0.995	597
+AB	READ_C09_013_02	SYN_C09_013	MTCYB	AB			C09	mtDNA	150	mt	mt	False	True	True	False			True	1.0	1.0	150	False	False	False	False	True	0.913333333333333	1.0	150
+AB	READ_C09_014_01	SYN_C09_014	MTCYB	AB			C09	mtDNA	600	mt	mt	False	True	True	False			True	0.998333333333333	1.0	600	False	False	False	False	True	0.924623115577889	0.995	597
+AB	READ_C09_014_02	SYN_C09_014	MTCYB	AB			C09	mtDNA	150	mt	mt	False	True	True	False			True	1.0	1.0	150	False	False	False	False	True	0.913333333333333	1.0	150
+AB	READ_C09_015_01	SYN_C09_015	MTCYB	AB			C09	mtDNA	600	mt	mt	False	True	True	False			True	0.998333333333333	1.0	600	False	False	False	False	True	0.924623115577889	0.995	597
+AB	READ_C09_015_02	SYN_C09_015	MTCYB	AB			C09	mtDNA	150	mt	mt	False	True	True	False			True	1.0	1.0	150	False	False	False	False	True	0.913333333333333	1.0	150
+AB	READ_C09_016_01	SYN_C09_016	MTCYB	AB			C09	mtDNA	600	mt	mt	False	True	True	False			True	0.998333333333333	1.0	600	False	False	False	False	True	0.924623115577889	0.995	597
+AB	READ_C09_016_02	SYN_C09_016	MTCYB	AB			C09	mtDNA	150	mt	mt	False	True	True	False			True	1.0	1.0	150	False	False	False	False	True	0.913333333333333	1.0	150
+AB	READ_C09_017_01	SYN_C09_017	MTCYB	AB			C09	mtDNA	600	mt	mt	False	True	True	False			True	0.998333333333333	1.0	600	False	False	False	False	True	0.924623115577889	0.995	597
+AB	READ_C09_017_02	SYN_C09_017	MTCYB	AB			C09	mtDNA	150	mt	mt	False	True	True	False			True	1.0	1.0	150	False	False	False	False	True	0.913333333333333	1.0	150
+AB	READ_C09_018_01	SYN_C09_018	MTCYB	AB			C09	mtDNA	600	mt	mt	False	True	True	False			True	0.998333333333333	1.0	600	False	False	False	False	True	0.924623115577889	0.995	597
+AB	READ_C09_018_02	SYN_C09_018	MTCYB	AB			C09	mtDNA	150	mt	mt	False	True	True	False			True	1.0	1.0	150	False	False	False	False	True	0.913333333333333	1.0	150
+AB	READ_C09_019_01	SYN_C09_019	MTCYB	AB			C09	mtDNA	600	mt	mt	False	True	True	False			True	0.998333333333333	1.0	600	False	False	False	False	True	0.924623115577889	0.995	597
+AB	READ_C09_019_02	SYN_C09_019	MTCYB	AB			C09	mtDNA	150	mt	mt	False	True	True	False			True	1.0	1.0	150	False	False	False	False	True	0.913333333333333	1.0	150
+AB	READ_C09_020_01	SYN_C09_020	MTCYB	AB			C09	mtDNA	600	mt	mt	False	True	True	False			True	0.998333333333333	1.0	600	False	False	False	False	True	0.924623115577889	0.995	597
+AB	READ_C09_020_02	SYN_C09_020	MTCYB	AB			C09	mtDNA	150	mt	mt	False	True	True	False			True	1.0	1.0	150	False	False	False	False	True	0.913333333333333	1.0	150
+AB	READ_C10_001_01	SYN_C10_001	MTCYB	AB			C10	mtDNA	4	uninformative	uninformative	False	False	False	False	sujet	sujet	False				False	False	False	False	False			
+AB	READ_C10_002_01	SYN_C10_002	MTCYB	AB			C10	mtDNA	3	uninformative	uninformative	False	False	False	False	sujet	sujet	False				False	False	False	False	False			
+AB	READ_C10_003_01	SYN_C10_003	MTCYB	AB			C10	mtDNA	5	uninformative	uninformative	False	False	False	False	sujet	sujet	False				False	False	False	False	False			
+AB	READ_C10_004_01	SYN_C10_004	MTCYB	AB			C10	mtDNA	2	uninformative	uninformative	False	False	False	False	sujet	sujet	False				False	False	False	False	False			
+AB	READ_C10_005_01	SYN_C10_005	MTCYB	AB			C10	mtDNA	4	uninformative	uninformative	False	False	False	False	sujet	sujet	False				False	False	False	False	False			
+AB	READ_C10_006_01	SYN_C10_006	MTCYB	AB			C10	mtDNA	3	uninformative	uninformative	False	False	False	False	sujet	sujet	False				False	False	False	False	False			
+AB	READ_C10_007_01	SYN_C10_007	MTCYB	AB			C10	mtDNA	3	uninformative	uninformative	False	False	False	False	sujet	sujet	False				False	False	False	False	False			
+AB	READ_C10_008_01	SYN_C10_008	MTCYB	AB			C10	mtDNA	2	uninformative	uninformative	False	False	False	False	sujet	sujet	False				False	False	False	False	False			
+AB	READ_C10_009_01	SYN_C10_009	MTCYB	AB			C10	mtDNA	4	uninformative	uninformative	False	False	False	False	sujet	sujet	False				False	False	False	False	False			
+AB	READ_C10_010_01	SYN_C10_010	MTCYB	AB			C10	mtDNA	2	uninformative	uninformative	False	False	False	False	sujet	sujet	False				False	False	False	False	False			
+AB	READ_C10_011_01	SYN_C10_011	MTCYB	AB			C10	mtDNA	1	uninformative	uninformative	False	False	False	False	sujet	sujet	False				False	False	False	False	False			
+AB	READ_C10_012_01	SYN_C10_012	MTCYB	AB			C10	mtDNA	1	uninformative	uninformative	False	False	False	False	sujet	sujet	False				False	False	False	False	False			
+AB	READ_C10_013_01	SYN_C10_013	MTCYB	AB			C10	mtDNA	3	uninformative	uninformative	False	False	False	False	sujet	sujet	False				False	False	False	False	False			
+AB	READ_C10_014_01	SYN_C10_014	MTCYB	AB			C10	mtDNA	3	uninformative	uninformative	False	False	False	False	sujet	sujet	False				False	False	False	False	False			
+AB	READ_C10_015_01	SYN_C10_015	MTCYB	AB			C10	mtDNA	3	uninformative	uninformative	False	False	False	False	sujet	sujet	False				False	False	False	False	False			
+AB	READ_C10_016_01	SYN_C10_016	MTCYB	AB			C10	mtDNA	3	uninformative	uninformative	False	False	False	False	sujet	sujet	False				False	False	False	False	False			
+AB	READ_C10_017_01	SYN_C10_017	MTCYB	AB			C10	mtDNA	3	uninformative	uninformative	False	False	False	False	sujet	sujet	False				False	False	False	False	False			
+AB	READ_C10_018_01	SYN_C10_018	MTCYB	AB			C10	mtDNA	1	uninformative	uninformative	False	False	False	False	sujet	sujet	False				False	False	False	False	False			
+AB	READ_C10_019_01	SYN_C10_019	MTCYB	AB			C10	mtDNA	2	uninformative	uninformative	False	False	False	False	sujet	sujet	False				False	False	False	False	False			
+AB	READ_C10_020_01	SYN_C10_020	MTCYB	AB			C10	mtDNA	3	uninformative	uninformative	False	False	False	False	sujet	sujet	False				False	False	False	False	False			
+AB	READ_C11_001_01	SYN_C11_001	MTCYB	AB			C11	mtDNA	600	mt	mt	False	True	True	False			True	1.0	1.0	600	False	False	False	False	True	0.926174496644295	0.995	597
+AB	READ_C11_002_01	SYN_C11_002	MTCYB	AB			C11	mtDNA	600	mt	mt	False	True	True	False			True	1.0	1.0	600	False	False	False	False	True	0.926174496644295	0.995	597
+AB	READ_C11_003_01	SYN_C11_003	MTCYB	AB			C11	mtDNA	600	mt	mt	False	True	True	False			True	1.0	1.0	600	False	False	False	False	True	0.926174496644295	0.995	597
+AB	READ_C11_004_01	SYN_C11_004	MTCYB	AB			C11	mtDNA	600	mt	mt	False	True	True	False			True	1.0	1.0	600	False	False	False	False	True	0.926174496644295	0.995	597
+AB	READ_C11_005_01	SYN_C11_005	MTCYB	AB			C11	mtDNA	600	mt	mt	False	True	True	False			True	1.0	1.0	600	False	False	False	False	True	0.926174496644295	0.995	597
+AB	READ_C11_006_01	SYN_C11_006	MTCYB	AB			C11	mtDNA	600	mt	mt	False	True	True	False			True	1.0	1.0	600	False	False	False	False	True	0.926174496644295	0.995	597
+AB	READ_C11_007_01	SYN_C11_007	MTCYB	AB			C11	mtDNA	600	mt	mt	False	True	True	False			True	1.0	1.0	600	False	False	False	False	True	0.926174496644295	0.995	597
+AB	READ_C11_008_01	SYN_C11_008	MTCYB	AB			C11	mtDNA	600	mt	mt	False	True	True	False			True	1.0	1.0	600	False	False	False	False	True	0.926174496644295	0.995	597
+AB	READ_C11_009_01	SYN_C11_009	MTCYB	AB			C11	mtDNA	600	mt	mt	False	True	True	False			True	1.0	1.0	600	False	False	False	False	True	0.926174496644295	0.995	597
+AB	READ_C11_010_01	SYN_C11_010	MTCYB	AB			C11	mtDNA	600	mt	mt	False	True	True	False			True	1.0	1.0	600	False	False	False	False	True	0.926174496644295	0.995	597
+AB	READ_C11_011_01	SYN_C11_011	MTCYB	AB			C11	mtDNA	600	mt	mt	False	True	True	False			True	1.0	1.0	600	False	False	False	False	True	0.926174496644295	0.995	597
+AB	READ_C11_012_01	SYN_C11_012	MTCYB	AB			C11	mtDNA	600	mt	mt	False	True	True	False			True	1.0	1.0	600	False	False	False	False	True	0.926174496644295	0.995	597
+AB	READ_C11_013_01	SYN_C11_013	MTCYB	AB			C11	mtDNA	600	mt	mt	False	True	True	False			True	1.0	1.0	600	False	False	False	False	True	0.926174496644295	0.995	597
+AB	READ_C11_014_01	SYN_C11_014	MTCYB	AB			C11	mtDNA	600	mt	mt	False	True	True	False			True	1.0	1.0	600	False	False	False	False	True	0.926174496644295	0.995	597
+AB	READ_C11_015_01	SYN_C11_015	MTCYB	AB			C11	mtDNA	600	mt	mt	False	True	True	False			True	1.0	1.0	600	False	False	False	False	True	0.926174496644295	0.995	597
+AB	READ_C11_016_01	SYN_C11_016	MTCYB	AB			C11	mtDNA	600	mt	mt	False	True	True	False			True	1.0	1.0	600	False	False	False	False	True	0.926174496644295	0.995	597
+AB	READ_C11_017_01	SYN_C11_017	MTCYB	AB			C11	mtDNA	600	mt	mt	False	True	True	False			True	1.0	1.0	600	False	False	False	False	True	0.926174496644295	0.995	597
+AB	READ_C11_018_01	SYN_C11_018	MTCYB	AB			C11	mtDNA	600	mt	mt	False	True	True	False			True	1.0	1.0	600	False	False	False	False	True	0.926174496644295	0.995	597
+AB	READ_C11_019_01	SYN_C11_019	MTCYB	AB			C11	mtDNA	600	mt	mt	False	True	True	False			True	1.0	1.0	600	False	False	False	False	True	0.926174496644295	0.995	597
+AB	READ_C11_020_01	SYN_C11_020	MTCYB	AB			C11	mtDNA	600	mt	mt	False	True	True	False			True	1.0	1.0	600	False	False	False	False	True	0.926174496644295	0.995	597
+AB	READ_C12_001_01	SYN_C12_001	MTCYB	AB			C12	mtDNA	600	mt	mt	False	True	True	False			True	1.0	1.0	600	False	False	False	False	True	0.926298157453936	0.995	597
+AB	READ_C12_001_02	SYN_C12_001	MTCYB	AB			C12	mtDNA	600	mt	mt	False	True	True	False			True	1.0	1.0	600	False	False	False	False	True	0.926298157453936	0.995	597
+AB	READ_C12_002_01	SYN_C12_002	MTCYB	AB			C12	mtDNA	600	mt	mt	False	True	True	False			True	1.0	1.0	600	False	False	False	False	True	0.926298157453936	0.995	597
+AB	READ_C12_002_02	SYN_C12_002	MTCYB	AB			C12	mtDNA	600	mt	mt	False	True	True	False			True	1.0	1.0	600	False	False	False	False	True	0.926298157453936	0.995	597
+AB	READ_C12_003_01	SYN_C12_003	MTCYB	AB			C12	mtDNA	600	mt	mt	False	True	True	False			True	1.0	1.0	600	False	False	False	False	True	0.926298157453936	0.995	597
+AB	READ_C12_003_02	SYN_C12_003	MTCYB	AB			C12	mtDNA	600	mt	mt	False	True	True	False			True	1.0	1.0	600	False	False	False	False	True	0.926298157453936	0.995	597
+AB	READ_C12_004_01	SYN_C12_004	MTCYB	AB			C12	mtDNA	600	mt	mt	False	True	True	False			True	1.0	1.0	600	False	False	False	False	True	0.926298157453936	0.995	597
+AB	READ_C12_004_02	SYN_C12_004	MTCYB	AB			C12	mtDNA	600	mt	mt	False	True	True	False			True	1.0	1.0	600	False	False	False	False	True	0.926298157453936	0.995	597
+AB	READ_C12_005_01	SYN_C12_005	MTCYB	AB			C12	mtDNA	600	mt	mt	False	True	True	False			True	1.0	1.0	600	False	False	False	False	True	0.926298157453936	0.995	597
+AB	READ_C12_005_02	SYN_C12_005	MTCYB	AB			C12	mtDNA	600	mt	mt	False	True	True	False			True	1.0	1.0	600	False	False	False	False	True	0.926298157453936	0.995	597
+AB	READ_C12_006_01	SYN_C12_006	MTCYB	AB			C12	mtDNA	600	mt	mt	False	True	True	False			True	1.0	1.0	600	False	False	False	False	True	0.926298157453936	0.995	597
+AB	READ_C12_006_02	SYN_C12_006	MTCYB	AB			C12	mtDNA	600	mt	mt	False	True	True	False			True	1.0	1.0	600	False	False	False	False	True	0.926298157453936	0.995	597
+AB	READ_C12_007_01	SYN_C12_007	MTCYB	AB			C12	mtDNA	600	mt	mt	False	True	True	False			True	1.0	1.0	600	False	False	False	False	True	0.926298157453936	0.995	597
+AB	READ_C12_007_02	SYN_C12_007	MTCYB	AB			C12	mtDNA	600	mt	mt	False	True	True	False			True	1.0	1.0	600	False	False	False	False	True	0.926298157453936	0.995	597
+AB	READ_C12_008_01	SYN_C12_008	MTCYB	AB			C12	mtDNA	600	mt	mt	False	True	True	False			True	1.0	1.0	600	False	False	False	False	True	0.926298157453936	0.995	597
+AB	READ_C12_008_02	SYN_C12_008	MTCYB	AB			C12	mtDNA	600	mt	mt	False	True	True	False			True	1.0	1.0	600	False	False	False	False	True	0.926298157453936	0.995	597
+AB	READ_C12_009_01	SYN_C12_009	MTCYB	AB			C12	mtDNA	600	mt	mt	False	True	True	False			True	1.0	1.0	600	False	False	False	False	True	0.926298157453936	0.995	597
+AB	READ_C12_009_02	SYN_C12_009	MTCYB	AB			C12	mtDNA	600	mt	mt	False	True	True	False			True	1.0	1.0	600	False	False	False	False	True	0.926298157453936	0.995	597
+AB	READ_C12_010_01	SYN_C12_010	MTCYB	AB			C12	mtDNA	600	mt	mt	False	True	True	False			True	1.0	1.0	600	False	False	False	False	True	0.926298157453936	0.995	597
+AB	READ_C12_010_02	SYN_C12_010	MTCYB	AB			C12	mtDNA	600	mt	mt	False	True	True	False			True	1.0	1.0	600	False	False	False	False	True	0.926298157453936	0.995	597
+AB	READ_C12_011_01	SYN_C12_011	MTCYB	AB			C12	mtDNA	600	mt	mt	False	True	True	False			True	1.0	1.0	600	False	False	False	False	True	0.926298157453936	0.995	597
+AB	READ_C12_011_02	SYN_C12_011	MTCYB	AB			C12	mtDNA	600	mt	mt	False	True	True	False			True	1.0	1.0	600	False	False	False	False	True	0.926298157453936	0.995	597
+AB	READ_C12_012_01	SYN_C12_012	MTCYB	AB			C12	mtDNA	600	mt	mt	False	True	True	False			True	1.0	1.0	600	False	False	False	False	True	0.926298157453936	0.995	597
+AB	READ_C12_012_02	SYN_C12_012	MTCYB	AB			C12	mtDNA	600	mt	mt	False	True	True	False			True	1.0	1.0	600	False	False	False	False	True	0.926298157453936	0.995	597
+AB	READ_C12_013_01	SYN_C12_013	MTCYB	AB			C12	mtDNA	600	mt	mt	False	True	True	False			True	1.0	1.0	600	False	False	False	False	True	0.926298157453936	0.995	597
+AB	READ_C12_013_02	SYN_C12_013	MTCYB	AB			C12	mtDNA	600	mt	mt	False	True	True	False			True	1.0	1.0	600	False	False	False	False	True	0.926298157453936	0.995	597
+AB	READ_C12_014_01	SYN_C12_014	MTCYB	AB			C12	mtDNA	600	mt	mt	False	True	True	False			True	1.0	1.0	600	False	False	False	False	True	0.926298157453936	0.995	597
+AB	READ_C12_014_02	SYN_C12_014	MTCYB	AB			C12	mtDNA	600	mt	mt	False	True	True	False			True	1.0	1.0	600	False	False	False	False	True	0.926298157453936	0.995	597
+AB	READ_C12_015_01	SYN_C12_015	MTCYB	AB			C12	mtDNA	600	mt	mt	False	True	True	False			True	1.0	1.0	600	False	False	False	False	True	0.926298157453936	0.995	597
+AB	READ_C12_015_02	SYN_C12_015	MTCYB	AB			C12	mtDNA	600	mt	mt	False	True	True	False			True	1.0	1.0	600	False	False	False	False	True	0.926298157453936	0.995	597
+AB	READ_C12_016_01	SYN_C12_016	MTCYB	AB			C12	mtDNA	600	mt	mt	False	True	True	False			True	1.0	1.0	600	False	False	False	False	True	0.926298157453936	0.995	597
+AB	READ_C12_016_02	SYN_C12_016	MTCYB	AB			C12	mtDNA	600	mt	mt	False	True	True	False			True	1.0	1.0	600	False	False	False	False	True	0.926298157453936	0.995	597
+AB	READ_C12_017_01	SYN_C12_017	MTCYB	AB			C12	mtDNA	600	mt	mt	False	True	True	False			True	1.0	1.0	600	False	False	False	False	True	0.926298157453936	0.995	597
+AB	READ_C12_017_02	SYN_C12_017	MTCYB	AB			C12	mtDNA	600	mt	mt	False	True	True	False			True	1.0	1.0	600	False	False	False	False	True	0.926298157453936	0.995	597
+AB	READ_C12_018_01	SYN_C12_018	MTCYB	AB			C12	mtDNA	600	mt	mt	False	True	True	False			True	1.0	1.0	600	False	False	False	False	True	0.926298157453936	0.995	597
+AB	READ_C12_018_02	SYN_C12_018	MTCYB	AB			C12	mtDNA	600	mt	mt	False	True	True	False			True	1.0	1.0	600	False	False	False	False	True	0.926298157453936	0.995	597
+AB	READ_C12_019_01	SYN_C12_019	MTCYB	AB			C12	mtDNA	600	mt	mt	False	True	True	False			True	1.0	1.0	600	False	False	False	False	True	0.926298157453936	0.995	597
+AB	READ_C12_019_02	SYN_C12_019	MTCYB	AB			C12	mtDNA	600	mt	mt	False	True	True	False			True	1.0	1.0	600	False	False	False	False	True	0.926298157453936	0.995	597
+AB	READ_C12_020_01	SYN_C12_020	MTCYB	AB			C12	mtDNA	600	mt	mt	False	True	True	False			True	1.0	1.0	600	False	False	False	False	True	0.926298157453936	0.995	597
+AB	READ_C12_020_02	SYN_C12_020	MTCYB	AB			C12	mtDNA	600	mt	mt	False	True	True	False			True	1.0	1.0	600	False	False	False	False	True	0.926298157453936	0.995	597
+AB	READ_C13_001_01	SYN_C13_001	MTCYB	AB			C13	mtDNA	2	uninformative	uninformative	False	False	False	False	sujet	sujet	False				False	False	False	False	False			
+AB	READ_C13_001_02	SYN_C13_001	MTCYB	AB			C13	mtDNA	0	uninformative	uninformative	False	False	False	False	sujet	sujet	False				False	False	False	False	False			
+AB	READ_C13_002_01	SYN_C13_002	MTCYB	AB			C13	mtDNA	1	uninformative	uninformative	False	False	False	False	sujet	sujet	False				False	False	False	False	False			
+AB	READ_C13_002_02	SYN_C13_002	MTCYB	AB			C13	mtDNA	0	uninformative	uninformative	False	False	False	False	sujet	sujet	False				False	False	False	False	False			
+AB	READ_C13_003_01	SYN_C13_003	MTCYB	AB			C13	mtDNA	4	uninformative	uninformative	False	False	False	False	sujet	sujet	False				False	False	False	False	False			
+AB	READ_C13_003_02	SYN_C13_003	MTCYB	AB			C13	mtDNA	0	uninformative	uninformative	False	False	False	False	sujet	sujet	False				False	False	False	False	False			
+AB	READ_C13_004_01	SYN_C13_004	MTCYB	AB			C13	mtDNA	3	uninformative	uninformative	False	False	False	False	sujet	sujet	False				False	False	False	False	False			
+AB	READ_C13_004_02	SYN_C13_004	MTCYB	AB			C13	mtDNA	0	uninformative	uninformative	False	False	False	False	sujet	sujet	False				False	False	False	False	False			
+AB	READ_C13_005_01	SYN_C13_005	MTCYB	AB			C13	mtDNA	3	uninformative	uninformative	False	False	False	False	sujet	sujet	False				False	False	False	False	False			
+AB	READ_C13_005_02	SYN_C13_005	MTCYB	AB			C13	mtDNA	0	uninformative	uninformative	False	False	False	False	sujet	sujet	False				False	False	False	False	False			
+AB	READ_C13_006_01	SYN_C13_006	MTCYB	AB			C13	mtDNA	1	uninformative	uninformative	False	False	False	False	sujet	sujet	False				False	False	False	False	False			
+AB	READ_C13_006_02	SYN_C13_006	MTCYB	AB			C13	mtDNA	0	uninformative	uninformative	False	False	False	False	sujet	sujet	False				False	False	False	False	False			
+AB	READ_C13_007_01	SYN_C13_007	MTCYB	AB			C13	mtDNA	4	uninformative	uninformative	False	False	False	False	sujet	sujet	False				False	False	False	False	False			
+AB	READ_C13_007_02	SYN_C13_007	MTCYB	AB			C13	mtDNA	0	uninformative	uninformative	False	False	False	False	sujet	sujet	False				False	False	False	False	False			
+AB	READ_C13_008_01	SYN_C13_008	MTCYB	AB			C13	mtDNA	2	uninformative	uninformative	False	False	False	False	sujet	sujet	False				False	False	False	False	False			
+AB	READ_C13_008_02	SYN_C13_008	MTCYB	AB			C13	mtDNA	0	uninformative	uninformative	False	False	False	False	sujet	sujet	False				False	False	False	False	False			
+AB	READ_C13_009_01	SYN_C13_009	MTCYB	AB			C13	mtDNA	3	uninformative	uninformative	False	False	False	False	sujet	sujet	False				False	False	False	False	False			
+AB	READ_C13_009_02	SYN_C13_009	MTCYB	AB			C13	mtDNA	0	uninformative	uninformative	False	False	False	False	sujet	sujet	False				False	False	False	False	False			
+AB	READ_C13_010_01	SYN_C13_010	MTCYB	AB			C13	mtDNA	2	uninformative	uninformative	False	False	False	False	sujet	sujet	False				False	False	False	False	False			
+AB	READ_C13_010_02	SYN_C13_010	MTCYB	AB			C13	mtDNA	0	uninformative	uninformative	False	False	False	False	sujet	sujet	False				False	False	False	False	False			
+AB	READ_C13_011_01	SYN_C13_011	MTCYB	AB			C13	mtDNA	4	uninformative	uninformative	False	False	False	False	sujet	sujet	False				False	False	False	False	False			
+AB	READ_C13_011_02	SYN_C13_011	MTCYB	AB			C13	mtDNA	0	uninformative	uninformative	False	False	False	False	sujet	sujet	False				False	False	False	False	False			
+AB	READ_C13_012_01	SYN_C13_012	MTCYB	AB			C13	mtDNA	4	uninformative	uninformative	False	False	False	False	sujet	sujet	False				False	False	False	False	False			
+AB	READ_C13_012_02	SYN_C13_012	MTCYB	AB			C13	mtDNA	0	uninformative	uninformative	False	False	False	False	sujet	sujet	False				False	False	False	False	False			
+AB	READ_C13_013_01	SYN_C13_013	MTCYB	AB			C13	mtDNA	1	uninformative	uninformative	False	False	False	False	sujet	sujet	False				False	False	False	False	False			
+AB	READ_C13_013_02	SYN_C13_013	MTCYB	AB			C13	mtDNA	0	uninformative	uninformative	False	False	False	False	sujet	sujet	False				False	False	False	False	False			
+AB	READ_C13_014_01	SYN_C13_014	MTCYB	AB			C13	mtDNA	2	uninformative	uninformative	False	False	False	False	sujet	sujet	False				False	False	False	False	False			
+AB	READ_C13_014_02	SYN_C13_014	MTCYB	AB			C13	mtDNA	0	uninformative	uninformative	False	False	False	False	sujet	sujet	False				False	False	False	False	False			
+AB	READ_C13_015_01	SYN_C13_015	MTCYB	AB			C13	mtDNA	2	uninformative	uninformative	False	False	False	False	sujet	sujet	False				False	False	False	False	False			
+AB	READ_C13_015_02	SYN_C13_015	MTCYB	AB			C13	mtDNA	0	uninformative	uninformative	False	False	False	False	sujet	sujet	False				False	False	False	False	False			
+AB	READ_C13_016_01	SYN_C13_016	MTCYB	AB			C13	mtDNA	2	uninformative	uninformative	False	False	False	False	sujet	sujet	False				False	False	False	False	False			
+AB	READ_C13_016_02	SYN_C13_016	MTCYB	AB			C13	mtDNA	0	uninformative	uninformative	False	False	False	False	sujet	sujet	False				False	False	False	False	False			
+AB	READ_C13_017_01	SYN_C13_017	MTCYB	AB			C13	mtDNA	6	uninformative	uninformative	False	False	False	False	sujet	sujet	False				False	False	False	False	False			
+AB	READ_C13_017_02	SYN_C13_017	MTCYB	AB			C13	mtDNA	0	uninformative	uninformative	False	False	False	False	sujet	sujet	False				False	False	False	False	False			
+AB	READ_C13_018_01	SYN_C13_018	MTCYB	AB			C13	mtDNA	2	uninformative	uninformative	False	False	False	False	sujet	sujet	False				False	False	False	False	False			
+AB	READ_C13_018_02	SYN_C13_018	MTCYB	AB			C13	mtDNA	0	uninformative	uninformative	False	False	False	False	sujet	sujet	False				False	False	False	False	False			
+AB	READ_C13_019_01	SYN_C13_019	MTCYB	AB			C13	mtDNA	3	uninformative	uninformative	False	False	False	False	sujet	sujet	False				False	False	False	False	False			
+AB	READ_C13_019_02	SYN_C13_019	MTCYB	AB			C13	mtDNA	0	uninformative	uninformative	False	False	False	False	sujet	sujet	False				False	False	False	False	False			
+AB	READ_C13_020_01	SYN_C13_020	MTCYB	AB			C13	mtDNA	4	uninformative	uninformative	False	False	False	False	sujet	sujet	False				False	False	False	False	False			
+AB	READ_C13_020_02	SYN_C13_020	MTCYB	AB			C13	mtDNA	0	uninformative	uninformative	False	False	False	False	sujet	sujet	False				False	False	False	False	False			
+AB	READ_C14_001_01	SYN_C14_001	MTCYB	AB			C14	mtDNA	600	mt	mt	False	True	True	False			True	1.0	1.0	600	False	False	False	False	True	0.926298157453936	0.995	597
+AB	READ_C14_001_02	SYN_C14_001	MTCYB	AB			C14	mtDNA	600	mt	mt	False	True	True	False			True	0.998333333333333	1.0	600	False	False	False	False	True	0.924623115577889	0.995	597
+AB	READ_C14_002_01	SYN_C14_002	MTCYB	AB			C14	mtDNA	600	mt	mt	False	True	True	False			True	1.0	1.0	600	False	False	False	False	True	0.926298157453936	0.995	597
+AB	READ_C14_002_02	SYN_C14_002	MTCYB	AB			C14	mtDNA	600	mt	mt	False	True	True	False			True	0.998333333333333	1.0	600	False	False	False	False	True	0.924623115577889	0.995	597
+AB	READ_C14_003_01	SYN_C14_003	MTCYB	AB			C14	mtDNA	600	mt	mt	False	True	True	False			True	1.0	1.0	600	False	False	False	False	True	0.926298157453936	0.995	597
+AB	READ_C14_003_02	SYN_C14_003	MTCYB	AB			C14	mtDNA	600	mt	mt	False	True	True	False			True	0.998333333333333	1.0	600	False	False	False	False	True	0.924623115577889	0.995	597
+AB	READ_C14_004_01	SYN_C14_004	MTCYB	AB			C14	mtDNA	600	mt	mt	False	True	True	False			True	1.0	1.0	600	False	False	False	False	True	0.926298157453936	0.995	597
+AB	READ_C14_004_02	SYN_C14_004	MTCYB	AB			C14	mtDNA	600	mt	mt	False	True	True	False			True	0.998333333333333	1.0	600	False	False	False	False	True	0.924623115577889	0.995	597
+AB	READ_C14_005_01	SYN_C14_005	MTCYB	AB			C14	mtDNA	600	mt	mt	False	True	True	False			True	1.0	1.0	600	False	False	False	False	True	0.926298157453936	0.995	597
+AB	READ_C14_005_02	SYN_C14_005	MTCYB	AB			C14	mtDNA	600	mt	mt	False	True	True	False			True	0.998333333333333	1.0	600	False	False	False	False	True	0.924623115577889	0.995	597
+AB	READ_C14_006_01	SYN_C14_006	MTCYB	AB			C14	mtDNA	600	mt	mt	False	True	True	False			True	1.0	1.0	600	False	False	False	False	True	0.926298157453936	0.995	597
+AB	READ_C14_006_02	SYN_C14_006	MTCYB	AB			C14	mtDNA	600	mt	mt	False	True	True	False			True	0.998333333333333	1.0	600	False	False	False	False	True	0.924623115577889	0.995	597
+AB	READ_C14_007_01	SYN_C14_007	MTCYB	AB			C14	mtDNA	600	mt	mt	False	True	True	False			True	1.0	1.0	600	False	False	False	False	True	0.926298157453936	0.995	597
+AB	READ_C14_007_02	SYN_C14_007	MTCYB	AB			C14	mtDNA	600	mt	mt	False	True	True	False			True	0.998333333333333	1.0	600	False	False	False	False	True	0.924623115577889	0.995	597
+AB	READ_C14_008_01	SYN_C14_008	MTCYB	AB			C14	mtDNA	600	mt	mt	False	True	True	False			True	1.0	1.0	600	False	False	False	False	True	0.926298157453936	0.995	597
+AB	READ_C14_008_02	SYN_C14_008	MTCYB	AB			C14	mtDNA	600	mt	mt	False	True	True	False			True	0.998333333333333	1.0	600	False	False	False	False	True	0.924623115577889	0.995	597
+AB	READ_C14_009_01	SYN_C14_009	MTCYB	AB			C14	mtDNA	600	mt	mt	False	True	True	False			True	1.0	1.0	600	False	False	False	False	True	0.926298157453936	0.995	597
+AB	READ_C14_009_02	SYN_C14_009	MTCYB	AB			C14	mtDNA	600	mt	mt	False	True	True	False			True	0.998333333333333	1.0	600	False	False	False	False	True	0.924623115577889	0.995	597
+AB	READ_C14_010_01	SYN_C14_010	MTCYB	AB			C14	mtDNA	600	mt	mt	False	True	True	False			True	1.0	1.0	600	False	False	False	False	True	0.926298157453936	0.995	597
+AB	READ_C14_010_02	SYN_C14_010	MTCYB	AB			C14	mtDNA	600	mt	mt	False	True	True	False			True	0.998333333333333	1.0	600	False	False	False	False	True	0.924623115577889	0.995	597
+AB	READ_C14_011_01	SYN_C14_011	MTCYB	AB			C14	mtDNA	600	mt	mt	False	True	True	False			True	1.0	1.0	600	False	False	False	False	True	0.926298157453936	0.995	597
+AB	READ_C14_011_02	SYN_C14_011	MTCYB	AB			C14	mtDNA	600	mt	mt	False	True	True	False			True	0.998333333333333	1.0	600	False	False	False	False	True	0.924623115577889	0.995	597
+AB	READ_C14_012_01	SYN_C14_012	MTCYB	AB			C14	mtDNA	600	mt	mt	False	True	True	False			True	1.0	1.0	600	False	False	False	False	True	0.926298157453936	0.995	597
+AB	READ_C14_012_02	SYN_C14_012	MTCYB	AB			C14	mtDNA	600	mt	mt	False	True	True	False			True	0.998333333333333	1.0	600	False	False	False	False	True	0.924623115577889	0.995	597
+AB	READ_C14_013_01	SYN_C14_013	MTCYB	AB			C14	mtDNA	600	mt	mt	False	True	True	False			True	1.0	1.0	600	False	False	False	False	True	0.926298157453936	0.995	597
+AB	READ_C14_013_02	SYN_C14_013	MTCYB	AB			C14	mtDNA	600	mt	mt	False	True	True	False			True	0.998333333333333	1.0	600	False	False	False	False	True	0.924623115577889	0.995	597
+AB	READ_C14_014_01	SYN_C14_014	MTCYB	AB			C14	mtDNA	600	mt	mt	False	True	True	False			True	1.0	1.0	600	False	False	False	False	True	0.926298157453936	0.995	597
+AB	READ_C14_014_02	SYN_C14_014	MTCYB	AB			C14	mtDNA	600	mt	mt	False	True	True	False			True	0.998333333333333	1.0	600	False	False	False	False	True	0.924623115577889	0.995	597
+AB	READ_C14_015_01	SYN_C14_015	MTCYB	AB			C14	mtDNA	600	mt	mt	False	True	True	False			True	1.0	1.0	600	False	False	False	False	True	0.926298157453936	0.995	597
+AB	READ_C14_015_02	SYN_C14_015	MTCYB	AB			C14	mtDNA	600	mt	mt	False	True	True	False			True	0.998333333333333	1.0	600	False	False	False	False	True	0.924623115577889	0.995	597
+AB	READ_C14_016_01	SYN_C14_016	MTCYB	AB			C14	mtDNA	600	mt	mt	False	True	True	False			True	1.0	1.0	600	False	False	False	False	True	0.926298157453936	0.995	597
+AB	READ_C14_016_02	SYN_C14_016	MTCYB	AB			C14	mtDNA	600	mt	mt	False	True	True	False			True	0.998333333333333	1.0	600	False	False	False	False	True	0.924623115577889	0.995	597
+AB	READ_C14_017_01	SYN_C14_017	MTCYB	AB			C14	mtDNA	600	mt	mt	False	True	True	False			True	1.0	1.0	600	False	False	False	False	True	0.926298157453936	0.995	597
+AB	READ_C14_017_02	SYN_C14_017	MTCYB	AB			C14	mtDNA	600	mt	mt	False	True	True	False			True	0.998333333333333	1.0	600	False	False	False	False	True	0.924623115577889	0.995	597
+AB	READ_C14_018_01	SYN_C14_018	MTCYB	AB			C14	mtDNA	600	mt	mt	False	True	True	False			True	1.0	1.0	600	False	False	False	False	True	0.926298157453936	0.995	597
+AB	READ_C14_018_02	SYN_C14_018	MTCYB	AB			C14	mtDNA	600	mt	mt	False	True	True	False			True	0.998333333333333	1.0	600	False	False	False	False	True	0.924623115577889	0.995	597
+AB	READ_C14_019_01	SYN_C14_019	MTCYB	AB			C14	mtDNA	600	mt	mt	False	True	True	False			True	1.0	1.0	600	False	False	False	False	True	0.926298157453936	0.995	597
+AB	READ_C14_019_02	SYN_C14_019	MTCYB	AB			C14	mtDNA	600	mt	mt	False	True	True	False			True	0.998333333333333	1.0	600	False	False	False	False	True	0.924623115577889	0.995	597
+AB	READ_C14_020_01	SYN_C14_020	MTCYB	AB			C14	mtDNA	600	mt	mt	False	True	True	False			True	1.0	1.0	600	False	False	False	False	True	0.926298157453936	0.995	597
+AB	READ_C14_020_02	SYN_C14_020	MTCYB	AB			C14	mtDNA	600	mt	mt	False	True	True	False			True	0.998333333333333	1.0	600	False	False	False	False	True	0.924623115577889	0.995	597
+C	BASE:MAF_1060_MTCYB_1	BASE:MAF_1060_MTCYB_1	MTCYB	COEUR	DEV	BN:MAF_1060_MTCYB_1	N1	nuclear_origin	665	unmapped	nuclear	True	False	False	False	sujet	sujet	False				False	False	False	False	True	1.0	1.0	665
+C	BASE:MAF_1272_Dloop_1	BASE:MAF_1272_Dloop_1	DLOOP	COEUR	TEST	BN:MAF_1200_Dloop_1	N1	nuclear_origin	191	unmapped	nuclear	True	False	False	False	sujet	sujet	False				False	False	False	False	True	1.0	1.0	191
+C	BASE:MAF_1324_MTCYB_1	BASE:MAF_1324_MTCYB_1	MTCYB	COEUR	TEST	BN:MAF_1324_MTCYB_1	N1	nuclear_origin	580	unmapped	nuclear	True	False	False	False	sujet	sujet	False				False	False	False	False	True	1.0	1.0	580
+C	BASE:MAF_1524_Dloop_1	BASE:MAF_1524_Dloop_1	DLOOP	COEUR	DEV	BN:MAF_1524_Dloop_1	N1	nuclear_origin	236	unmapped	nuclear	True	False	False	False	sujet	sujet	False				False	False	False	False	True	1.0	1.0	236
+C	BASE:MAF_1900_MTCYB_1	BASE:MAF_1900_MTCYB_1	MTCYB	COEUR	TEST	BN:MAF_1900_MTCYB_1	N1	nuclear_origin	898	unmapped	nuclear	True	False	False	False	sujet	sujet	False				False	False	False	False	True	1.0	1.0	898
+C	BASE:MAF_2000_Dloop_1	BASE:MAF_2000_Dloop_1	DLOOP	COEUR	TEST	BN:MAF_2000_Dloop_1	N1	nuclear_origin	266	unmapped	nuclear	True	False	False	False	sujet	sujet	False				False	False	False	False	True	1.0	1.0	266
+C	BASE:MAF_2068_Dloop_1	BASE:MAF_2068_Dloop_1	DLOOP	COEUR	DEV	BN:MAF_2068_Dloop_1	N1	nuclear_origin	207	unmapped	nuclear	True	False	False	False	sujet	sujet	False				False	False	False	False	True	1.0	1.0	207
+C	BASE:MAF_2232_Dloop_1	BASE:MAF_2232_Dloop_1	DLOOP	COEUR	TEST	BN:MAF_2232_Dloop_1	N1	nuclear_origin	465	unmapped	nuclear	True	False	False	False	sujet	sujet	False				False	False	False	False	True	1.0	1.0	465
+C	BASE:MAF_2896_Dloop_1	BASE:MAF_2896_Dloop_1	DLOOP	COEUR	TEST	BN:MAF_2896_Dloop_1	N1	nuclear_origin	239	unmapped	nuclear	True	False	False	False	sujet	sujet	False				False	False	False	False	True	1.0	1.0	239
+C	BASE:MAF_2928_MTCYB_1	BASE:MAF_2928_MTCYB_1	MTCYB	COEUR	TEST	BN:MAF_2928_MTCYB_1	N1	nuclear_origin	388	unmapped	nuclear	True	False	False	False	sujet	sujet	False				False	False	False	False	True	1.0	1.0	388
+C	BASE:MAF_3344_MTCYB_1	BASE:MAF_3344_MTCYB_1	MTCYB	COEUR	DEV	BN:MAF_3344_MTCYB_1	N1	nuclear_origin	262	unmapped	nuclear	True	False	False	False	sujet	sujet	False				False	False	False	False	True	1.0	1.0	262
+C	BASE:MAF_4160_MTCYB_1	BASE:MAF_4160_MTCYB_1	MTCYB	COEUR	TEST	BN:MAF_4160_MTCYB_1	N1	nuclear_origin	100	unmapped	nuclear	True	False	False	False	sujet	sujet	False				False	False	False	False	True	1.0	1.0	100
+C	BASE:MAF_4172_Dloop_1	BASE:MAF_4172_Dloop_1	DLOOP	COEUR	TEST	BN:MAF_4172_Dloop_1	N1	nuclear_origin	359	unmapped	nuclear	True	False	False	False	sujet	sujet	False				False	False	False	False	True	1.0	1.0	359
+C	BASE:MAF_648_MTCYB_1	BASE:MAF_648_MTCYB_1	MTCYB	COEUR	TEST	BN:MAF_648_MTCYB_1	N1	nuclear_origin	117	unmapped	nuclear	True	False	False	False	sujet	sujet	False				False	False	False	False	True	1.0	1.0	117
+C	BASE:MAF_812_Dloop_1	BASE:MAF_812_Dloop_1	DLOOP	COEUR	TEST	BN:MAF_2712_Dloop_1	N1	nuclear_origin	233	uncertain	nuclear	True	False	False	False	sujet	sujet	True	0.876595744680851	0.978540772532189	228	False	False	False	False	True	1.0	1.0	233
+C	BASE:MAF_820_MTCYB_1	BASE:MAF_820_MTCYB_1	MTCYB	COEUR	TEST	BN:MAF_820_MTCYB_1	N1	nuclear_origin	1139	unmapped	nuclear	True	False	False	False	sujet	sujet	False				False	False	False	False	True	1.0	1.0	1139
+C	FLANC:MAF_1060_MTCYB_1	FLANC:MAF_1060_MTCYB_1	MTCYB	COEUR	DEV	BN:MAF_1060_MTCYB_1	N2	nuclear_origin	725	unmapped	nuclear	True	False	False	False	sujet	sujet	False				False	False	False	False	True	1.0	1.0	725
+C	FLANC:MAF_1272_Dloop_1	FLANC:MAF_1272_Dloop_1	DLOOP	COEUR	TEST	BN:MAF_1200_Dloop_1	N2	nuclear_origin	251	unmapped	nuclear	True	False	False	False	sujet	sujet	False				False	False	False	False	True	1.0	1.0	251
+C	FLANC:MAF_1324_MTCYB_1	FLANC:MAF_1324_MTCYB_1	MTCYB	COEUR	TEST	BN:MAF_1324_MTCYB_1	N2	nuclear_origin	640	unmapped	nuclear	True	False	False	False	sujet	sujet	False				False	False	False	False	True	1.0	1.0	640
+C	FLANC:MAF_2068_Dloop_1	FLANC:MAF_2068_Dloop_1	DLOOP	COEUR	DEV	BN:MAF_2068_Dloop_1	N2	nuclear_origin	267	unmapped	nuclear	True	False	False	False	sujet	sujet	False				False	False	False	False	True	1.0	1.0	267
+C	FLANC:MAF_4160_MTCYB_1	FLANC:MAF_4160_MTCYB_1	MTCYB	COEUR	TEST	BN:MAF_4160_MTCYB_1	N2	nuclear_origin	160	unmapped	nuclear	True	False	False	False	sujet	sujet	False				False	False	False	False	True	1.0	1.0	160
+C	FLANC:MAF_812_Dloop_1	FLANC:MAF_812_Dloop_1	DLOOP	COEUR	TEST	BN:MAF_2712_Dloop_1	N2	nuclear_origin	293	uncertain	nuclear	True	False	False	False	sujet	sujet	True	0.876595744680851	0.778156996587031	228	False	False	False	False	True	1.0	1.0	293
+C	SNV:MAF_1900_MTCYB_1	SNV:MAF_1900_MTCYB_1	MTCYB	COEUR	TEST	BN:MAF_1900_MTCYB_1	N3	nuclear_origin	898	unmapped	nuclear	True	False	False	False	sujet	sujet	False				False	False	False	False	True	0.998886414253898	1.0	898
+C	SNV:MAF_2896_Dloop_1	SNV:MAF_2896_Dloop_1	DLOOP	COEUR	TEST	BN:MAF_2896_Dloop_1	N3	nuclear_origin	239	unmapped	nuclear	True	False	False	False	sujet	sujet	False				False	False	False	False	True	0.99581589958159	1.0	239
+C	INS:MAF_2928_MTCYB_1	INS:MAF_2928_MTCYB_1	MTCYB	COEUR	TEST	BN:MAF_2928_MTCYB_1	N3	nuclear_origin	389	unmapped	nuclear	True	False	False	False	sujet	sujet	False				False	False	False	False	True	0.997429305912596	1.0	389
+C	DEL:MAF_2232_Dloop_1	DEL:MAF_2232_Dloop_1	DLOOP	COEUR	TEST	BN:MAF_2232_Dloop_1	N3	nuclear_origin	464	unmapped	nuclear	True	False	False	False	sujet	sujet	False				False	False	False	False	True	0.997849462365591	1.0	464
+C	MT:MT_14746_15046	MT:MT_14746_15046	MTCYB	CONTROLE_MT	FIXE	MT_FIXE:MT-CYB	M1	mitochondrial_origin	300	mt	mt	False	True	True	False			True	1.0	1.0	300	False	False	False	False	True	0.943333333333333	1.0	300
+C	MT:MT_16449_16699	MT:MT_16449_16699	DLOOP	CONTROLE_MT	FIXE	MT_FIXE:D-loop	M1	mitochondrial_origin	250	mt	mt	False	True	True	False			True	1.0	1.0	250	False	False	False	False	True	0.920245398773006	0.652	163
+C	MT:LINEAIRE250	MT:LINEAIRE250	DLOOP	CONTROLE_MT	FIXE	MT_FIXE:D-loop	M1	mitochondrial_origin	250	mt	mt	False	True	True	False			True	1.0	1.0	250	False	False	False	False	False			
+C	D:L99	D:L99	MTCYB	DEFI	TEST_CONTEXTE	BN:MAF_4160_MTCYB_1	D1	nuclear_origin	99	uninformative	uninformative	False	False	False	False	sujet	sujet	False				False	False	False	False	True	1.0	1.0	99
+C	D:L101	D:L101	MTCYB	DEFI	TEST_CONTEXTE	BN:MAF_4160_MTCYB_1	D1	nuclear_origin	101	unmapped	nuclear	True	False	False	False	sujet	sujet	False				False	False	False	False	True	1.0	1.0	101
+C	D:N1	D:N1	MTCYB	DEFI	TEST_CONTEXTE	BN:MAF_4160_MTCYB_1	D1	nuclear_origin	100	unmapped	nuclear	True	False	False	False	sujet	sujet	False				False	False	False	False	True	1.0	1.0	100
+C	D:Q_BORDS	D:Q_BORDS	MTCYB	DEFI	TEST_CONTEXTE	BN:MAF_4160_MTCYB_1	D2	nuclear_origin	88	uninformative	uninformative	False	False	False	False	sujet	sujet	False				False	False	False	False	True	1.0	1.0	88
+C	D:Q_FLANC	D:Q_FLANC	DLOOP	DEFI	TEST_CONTEXTE	BN:MAF_2712_Dloop_1	D2	nuclear_origin	233	uncertain	nuclear	True	False	False	False	sujet	sujet	True	0.876595744680851	0.978540772532189	228	False	False	False	False	True	1.0	1.0	233
+C	D:Q_GLOBAL	D:Q_GLOBAL	MTCYB	DEFI	FIXE	MT_FIXE:MT-CYB	D2	mitochondrial_origin	0	uninformative	uninformative	False	False	False	False	sujet	sujet	False				False	False	False	False	False			
+C	D:COMP	D:COMP	DLOOP	DEFI	DEV_CONTEXTE	BN:MAF_2068_Dloop_1	D3	nuclear_origin	207	uncertain	nuclear	True	False	False	False	sujet	sujet	True	0.933014354066986	1.0	207	False	False	False	False	True	0.963541666666667	0.927536231884058	192
+C	D:CHIMERE	D:CHIMERE	MTCYB	DEFI	DEV_CONTEXTE	BN:MAF_1524_Dloop_1 + MT_FIXE:MT-CYB	D4	chimeric_origin	240	mt	uncertain	True	True	False	True		preuve_read	True	1.0	0.5	120	False	False	False	False	True	1.0	0.5	120
+C	D:RC_CERCLE	D:RC_CERCLE	DLOOP	DEFI	FIXE	MT_FIXE:D-loop	D5	mitochondrial_origin	250	mt	mt	False	True	True	False			True	1.0	1.0	250	False	False	False	False	True	0.920245398773006	0.652	163
+C	M2:CYB100	M2:CYB100	MTCYB	CONTROLE_MT	FIXE	MT_FIXE:MT-CYB	M2	mitochondrial_origin	100	mt	mt	False	True	True	False			True	1.0	1.0	100	False	False	False	False	False			
+C	M2:POLYC	M2:POLYC	DLOOP	CONTROLE_MT	FIXE	MT_FIXE:D-loop	M2	mitochondrial_origin	200	mt	mt	False	True	True	False			True	1.0	1.0	200	False	False	False	False	False			
+C	M2:INS_CERCLE	M2:INS_CERCLE	DLOOP	CONTROLE_MT	FIXE	MT_FIXE:D-loop	M2	mitochondrial_origin	252	mt	mt	False	True	True	False			True	0.992063492063492	1.0	252	False	False	False	False	True	0.909090909090909	0.654761904761905	165
+C	D:COMP_GAP	D:COMP_GAP	DLOOP	DEFI	TEST_CONTEXTE	BN:MAF_2712_Dloop_1	D3_TEST	nuclear_origin	233	uncertain	uncertain	False	False	False	False	sujet	sujet	True	0.948275862068966	0.978540772532189	228	False	False	False	False	True	0.935622317596567	1.0	233
+C	D:COMP_FLANC	D:COMP_FLANC	DLOOP	DEFI	TEST_CONTEXTE	BN:MAF_2712_Dloop_1	D3_TEST	nuclear_origin	293	uncertain	uncertain	False	False	False	False	sujet	sujet	True	0.948275862068966	0.778156996587031	228	False	False	False	False	True	0.948805460750853	1.0	293
+C	D:CHIM_NUC_MT	D:CHIM_NUC_MT	DLOOP	DEFI	TEST_CONTEXTE	BN:MAF_1324_MTCYB_1 + MT_FIXE:D-loop	D4_TEST	chimeric_origin	240	mt	uncertain	True	True	False	True		preuve_read	True	1.0	0.5	120	False	False	False	False	True	1.0	0.5	120
+C	D:CHIM_CERCLE_RC	D:CHIM_CERCLE_RC	DLOOP	DEFI	TEST_CONTEXTE	BN:MAF_2896_Dloop_1 + MT_FIXE:D-loop	D4_TEST	chimeric_origin	220	uncertain	complex	True	False	False	False	sujet	sujet	True	1.0	0.322727272727273	71	False	True	False	True	True	1.0	0.681818181818182	150
+C	D:CHIM_MT40	D:CHIM_MT40	MTCYB	DEFI	TEST_CONTEXTE	BN:MAF_4160_MTCYB_1 + MT_FIXE:MT-CYB	D4_TEST	chimeric_origin	200	unmapped	nuclear	True	False	False	False	sujet	sujet	False				False	False	False	False	True	1.0	0.805	161
+C	D:Q_JONCTION	D:Q_JONCTION	DLOOP	DEFI	TEST_CONTEXTE	BN:MAF_1324_MTCYB_1 + MT_FIXE:D-loop	D2_ENRICHI	chimeric_origin	110	unmapped	nuclear	True	False	False	False	sujet	sujet	False				False	False	False	False	True	1.0	1.0	110
+C	D:Q_ANCRAGE	D:Q_ANCRAGE	DLOOP	DEFI	TEST_CONTEXTE	BN:MAF_2896_Dloop_1 + MT_FIXE:D-loop	D2_ENRICHI	chimeric_origin	195	uncertain	complex	True	False	False	False	sujet	sujet	True	1.0	0.235897435897436	46	False	True	False	True	True	1.0	0.769230769230769	150
+C	D:Q_INTERNE	D:Q_INTERNE	MTCYB	DEFI	FIXE	MT_FIXE:MT-CYB	D2_ENRICHI	mitochondrial_origin	100	mt	mt	False	True	True	False			True	1.0	1.0	100	False	False	False	False	False			
+C	D:DEL3_FRONTIERE	D:DEL3_FRONTIERE	MTCYB	DEFI	TEST_CONTEXTE	BN:MAF_4160_MTCYB_1	D6_INDEL	nuclear_origin	98	uninformative	uninformative	False	False	False	False	sujet	sujet	False				False	False	False	False	True	0.97029702970297	1.0	98
+C	D:INS2_FRONTIERE	D:INS2_FRONTIERE	MTCYB	DEFI	TEST_CONTEXTE	BN:MAF_4160_MTCYB_1	D6_INDEL	nuclear_origin	102	unmapped	nuclear	True	False	False	False	sujet	sujet	False				False	False	False	False	True	0.980392156862745	1.0	102

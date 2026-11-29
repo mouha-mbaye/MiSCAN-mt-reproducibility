@@ -1,0 +1,8 @@
+cohort	arm	guard	eligible	orphan	contributors	traitement_site	echecs_execution	issue	unites_orphelines	resultat_indisponible	base
+AB	off	pass	540	0	600	calculé	0				
+AB	on	pass	540	0	600	calculé	0				
+C	off	pass	10	0	10	hors_perimetre_C	0				
+C	on	eligible_without_mt_contributor	10	2	8	hors_perimetre_C	0				
+C	on							garde_native	"[""D:CHIM_NUC_MT"",""D:CHIMERE""]"	Appels et proportions après garde	Deux unités restent éligibles avec preuve read uncertain
+C	off/on							scope_F02	[]	Vérité et performance SNV	Référence Identity et décisionnelle uniquement
+C	off/on							indetermination_reference	[]	5 statuts détaillés et 2 appartenances uniques	Classes admissibles et ensembles de décisions F01 conservés

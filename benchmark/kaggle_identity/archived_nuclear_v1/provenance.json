@@ -1,0 +1,17 @@
+{
+  "archive_sha256": "996a360a83fa1cffaef2fa39751be387b1f90bfef6a9dc17632f97cec94813b1",
+  "nuclear_member_sha256": "1d0f488ff082d26cb42ef08812d0bc7404377d8ffbac8e83d117620bd2708e5a",
+  "matching_members": {
+    "native/metrics.tsv": "5ac0c04dda22667aabcd323a4ae7364247ebd5dc21425b029353e54092494690",
+    "native/trimmed.tsv": "2f7db801b214fdcdc034a8b946e215b9ba90c60d2268b880944cf1cfb00c3394",
+    "native/trimmed.fasta": "ed2c205e01a6019ba5fa4966ffeaba28cefe53d0a04d08dd2b54601d2e22beb1",
+    "native/mt.paf": "f1aa25c701e475a10a6dcd1dd2641328dcbcf9868b58d04d46022dd109f57e54",
+    "native/alignment.tsv": "e69f6a3a245b922e8d03b827010cd5974f7efdc8b249514810937c7684597e5b"
+  },
+  "queries": 780,
+  "target_sequences": 190,
+  "target_length": 3099441038,
+  "minimap2": "2.31-r1302",
+  "wall_seconds": "43.95",
+  "max_rss_kb": "11167596"
+}

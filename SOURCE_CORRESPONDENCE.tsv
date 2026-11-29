@@ -1,0 +1,35 @@
+analysis	historical_file	verified_historical_sha256	rc_path	relationship	basis
+A/B	R/trimming.R	b0b0bb4035c3160ae662cd3094148bb2546909e39926d5d98477cc8312808906	R/trimming.R	Byte-identical selected file	Protected checksum where available; RC comparison is a file comparison
+A/B	R/alignment.R	No execution hash for this file	R/alignment.R	Byte-identical selected file	Protected checksum where available; RC comparison is a file comparison
+A/B	R/numt_screen.R	57ddac3c9e80b648700027e9f911a5130f9c494c55bbb7f6d4f68da51bf016ed	R/numt_screen.R	Byte-identical selected file	Protected checksum where available; RC comparison is a file comparison
+A/B	R/variant_calling.R	d4fe86550a68b5eabd2806511a44fa4a85b080126862ca246740d5f9031b044c	R/variant_calling.R	Byte-identical selected file	Protected checksum where available; RC comparison is a file comparison
+A/B	config/variant_calling.yml	a9d9cd7d9bfd7b83de10d239e3dcddd6fe06a6ab4d639581a0c98aa2885ea06e	config/variant_calling.yml	Byte-identical selected file	Protected checksum where available; RC comparison is a file comparison
+Kaggle v2	environments/kaggle-v2/runtime/benchmark/kaggle_identity/payload/R/trimming.R	b0b0bb4035c3160ae662cd3094148bb2546909e39926d5d98477cc8312808906	R/trimming.R	Byte-identical selected file	Extracted from verified original v2 package
+Kaggle v2	environments/kaggle-v2/runtime/benchmark/kaggle_identity/payload/R/numt_screen.R	57ddac3c9e80b648700027e9f911a5130f9c494c55bbb7f6d4f68da51bf016ed	R/numt_screen.R	Byte-identical selected file	Extracted from verified original v2 package
+Kaggle v2	environments/kaggle-v2/runtime/benchmark/kaggle_identity/payload/R/alignment.R	dc030b264844d0dd1d34a63cb2e7f513aa9997464b811a6a3986cf1d794a6a10	R/alignment.R	Byte-identical selected file	Extracted from verified original v2 package
+Kaggle v2	environments/kaggle-v2/runtime/benchmark/kaggle_identity/payload/bin/align_circular_mtdna.py	38fd138271a0df19f10f9fcfdf46959a41540bf9183738f879bd72c1a9025b5b	bin/align_circular_mtdna.py	Byte-identical selected file	Extracted from verified original v2 package
+Kaggle v2	environments/kaggle-v2/runtime/benchmark/kaggle_identity/payload/bin/run_alignment.sh	5a6944906bfd1fcd4acb61114f47f03c5d53bacabbbbf5858859591a0d7925e6	bin/run_alignment.sh	Byte-identical selected file	Extracted from verified original v2 package
+Kaggle v2	environments/kaggle-v2/runtime/benchmark/kaggle_identity/payload/bin/run_numt_alignment.sh	9deaf0369cbdb3f2fbe8afcf5f50be954429edb7e48fa91b81bd5e7a02038ec2	bin/run_numt_alignment.sh	Byte-identical selected file	Extracted from verified original v2 package
+Kaggle v2	environments/kaggle-v2/runtime/benchmark/kaggle_identity/payload/config/variant_calling.yml	a9d9cd7d9bfd7b83de10d239e3dcddd6fe06a6ab4d639581a0c98aa2885ea06e	config/variant_calling.yml	Byte-identical selected file	Extracted from verified original v2 package
+Decision impact	R/analytical_eligibility.R	ef4d7d6319562607ec28cbb3b9b5b67d30f97880052c0deb6581d9c96c0d794b	R/analytical_eligibility.R	Byte-identical selected file	Original workbook trace
+Decision impact	config/analytical_eligibility.yml	0db0ee93a5999ac3e119463759b4f179c5fe2042a6ac948ace75f7f627aa5f09	config/analytical_eligibility.yml	Byte-identical selected file	Original workbook trace
+Decision impact	R/alignment.R	dc030b264844d0dd1d34a63cb2e7f513aa9997464b811a6a3986cf1d794a6a10	R/alignment.R	Byte-identical selected file	Original workbook trace
+Decision impact	R/numt_screen.R	57ddac3c9e80b648700027e9f911a5130f9c494c55bbb7f6d4f68da51bf016ed	R/numt_screen.R	Byte-identical selected file	Original workbook trace
+Decision impact	bin/summarize_alignment.R	88630e5d80aaaf68817d0d918650c6d6b99579a76af45842cc714de11d95fe3f	bin/summarize_alignment.R	Historical assignments retained; RC metadata/step facade adapted	Original workbook trace
+Decision impact	bin/post_alignment_qc.R	4134df9a6265f29b3509152408bef681a7802eb5e40b8b461cedc120c709b1a7	bin/post_alignment_qc.R	Original orchestration only; not bundled	Original workbook trace
+Decision impact	bin/define_analytical_set.R	52b58d8050f4ee5d1939a221f85b7b2d6f96209533176b78648021b62eedbda8	bin/define_analytical_set.R	Historical assignments retained; RC metadata/step facade adapted	Original workbook trace
+Decision impact	bin/call_variants.R	93fb94ae846ab1cf76fc0c378c4f9089c61ee64686c909b89f5f96db322fc1f1	bin/call_variants.R	Byte-identical selected file	Original workbook trace
+Decision impact	config/variant_calling.yml	a9d9cd7d9bfd7b83de10d239e3dcddd6fe06a6ab4d639581a0c98aa2885ea06e	config/variant_calling.yml	Byte-identical selected file	Original workbook trace
+Ablation	R/alignment.R	dc030b264844d0dd1d34a63cb2e7f513aa9997464b811a6a3986cf1d794a6a10	R/alignment.R	Byte-identical selected file	Original workbook trace
+Ablation	R/analytical_eligibility.R	ef4d7d6319562607ec28cbb3b9b5b67d30f97880052c0deb6581d9c96c0d794b	R/analytical_eligibility.R	Byte-identical selected file	Original workbook trace
+Ablation	R/variant_calling.R	d4fe86550a68b5eabd2806511a44fa4a85b080126862ca246740d5f9031b044c	R/variant_calling.R	Byte-identical selected file	Original workbook trace
+Ablation	bin/define_analytical_set.R	52b58d8050f4ee5d1939a221f85b7b2d6f96209533176b78648021b62eedbda8	bin/define_analytical_set.R	Historical assignments retained; RC metadata/step facade adapted	Original workbook trace
+Ablation	bin/call_variants.R	93fb94ae846ab1cf76fc0c378c4f9089c61ee64686c909b89f5f96db322fc1f1	bin/call_variants.R	Byte-identical selected file	Original workbook trace
+Ablation	config/analytical_eligibility.yml	0db0ee93a5999ac3e119463759b4f179c5fe2042a6ac948ace75f7f627aa5f09	config/analytical_eligibility.yml	Byte-identical selected file	Original workbook trace
+Ablation	config/variant_calling.yml	a9d9cd7d9bfd7b83de10d239e3dcddd6fe06a6ab4d639581a0c98aa2885ea06e	config/variant_calling.yml	Byte-identical selected file	Original workbook trace
+Castillo	R/castillo_frozen_v3_execution.R	01bba4b327e9932901c761721c14cd8aa9190c434ebd4c3c2a266c32748ca1d2	Outside RC	Different or outside RC interface	Corrected execution manifest
+Castillo	R/frozen_v3_portable_detection.R	ffb1d75db0fb397b764a13340b6b741950ccd11e304940e3993a9c58fca47d7d	R/frozen_v3_portable_detection.R	Byte-identical selected file	Corrected execution manifest
+Castillo	benchmark/scripts/run_castillo_frozen_v3.R	6f29fc805c58127c761ebda4754d983d70746aa40ece5b15478927f6925741cf	Outside RC	Different or outside RC interface	Corrected execution manifest
+Castillo	R/heteroplasmy_screen.R	56cd401616cad98e7a16cc2b4107d9aa608c0ef3ed357d30872ebc60014fef51	Outside RC	Different or outside RC interface	Corrected execution manifest
+Castillo	R/phfinder_calibration_v2.R	860d120626255e3aa29447472cb297908e482df901c431d0216a65833c55c39c	Outside RC	Different or outside RC interface	Corrected execution manifest
+Frozen v3	benchmark/config/heteroplasmy_screen_frozen_v3.yml	84050f7d8e1405d4043986b95ee0abc0ee5f2bf1469140c1e896b6c8603efee5	config/heteroplasmy_screen_frozen_v3.yml	Byte-identical selected file	Published screening uses the same locked tier settings

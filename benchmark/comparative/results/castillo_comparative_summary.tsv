@@ -1,0 +1,10 @@
+tool	observable	stratum	attempted_traces	analysed_traces	target_region_evaluable_traces	attempted_conditions	evaluable_conditions	recovered_conditions	recovery_fraction	native_evaluable_positions	additional_signals	additional_per_1000_native_evaluable
+heteroplasmy screening module	module_candidate	treated	96	96	93	32	29	29	1.0	30272	2	0.0660676532769556
+heteroplasmy screening module	module_candidate	UC	3	3	3	1	1	0	0.0	1118	0	0.0
+heteroplasmy screening module	module_candidate	SC	3	3	3	1	1	0	0.0	1137	0	0.0
+heteroplasmy screening module	module_high_confidence	treated	96	96	93	32	29	29	1.0	30272	0	0.0
+heteroplasmy screening module	module_high_confidence	UC	3	3	3	1	1	0	0.0	1118	0	0.0
+heteroplasmy screening module	module_high_confidence	SC	3	3	3	1	1	0	0.0	1137	0	0.0
+Tracy	Tracy_BCF_PASS_SNV	treated	96	96	96	32	32	26	0.8125	18794	1	0.05320847078854954
+Tracy	Tracy_BCF_PASS_SNV	UC	3	3	3	1	1	0	0.0	766	0	0.0
+Tracy	Tracy_BCF_PASS_SNV	SC	3	3	3	1	1	0	0.0	772	0	0.0

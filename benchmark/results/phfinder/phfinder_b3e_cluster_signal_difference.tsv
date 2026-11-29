@@ -1,0 +1,3 @@
+comparison	metric	estimate_median_difference	CI_low	CI_high	cluster_level	n_clusters	n_bootstrap	seed
+UNMATCHED_CLEAR_MINUS_OTHER	main_ratio	-0.0395813687778495	-0.119562191952108	0.0572026104772278	biological_sample	19	5000	20260831
+UNMATCHED_CLEAR_MINUS_OTHER	minor_peak_fraction	-0.022078538546088	-0.0645956740640693	0.0335229980889473	biological_sample	19	5000	20260831

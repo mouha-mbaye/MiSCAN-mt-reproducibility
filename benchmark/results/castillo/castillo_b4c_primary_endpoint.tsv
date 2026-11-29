@@ -1,0 +1,3 @@
+analysis	n_editor_conditions	denominator	n_recovered	n_not_recovered	fraction	Wilson_CI_low	Wilson_CI_high	interpretation
+PRIMARY_COMPLETE_EVALUABLE	32	29	29	0	1	0.883030201500259	1	condition-level target-region recovery fraction
+LOWER_BOUND_ROBUSTNESS	32	32	29	3	0.90625	0.757818452716121	0.967598448701634	technical non-evaluability treated as absence of recovery in a labeled lower bound

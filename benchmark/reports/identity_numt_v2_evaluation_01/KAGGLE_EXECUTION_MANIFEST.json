@@ -1,0 +1,9 @@
+{
+  "status": "KAGGLE_EXECUTION_COMPLETE",
+  "kernel": "Kaggle CPU Identity/NUMT evaluation",
+  "kernel_version": 2,
+  "native_archive_sha256": "1926104cc0e6a8a426ba4bc0954801c25533c00a28dd0b60735694fedee3a3be",
+  "freeze_sha256": "3c862987a794f5752fe475395da7b2b5735f03ad2902f6d8ed7cc604dc489e73",
+  "analysis_plan_sha256": "e939aee5d18ea46a73fafde26b4106cbc714deb411efbeb182dd8715e17377e0",
+  "original_receipt_sha256": "00a4869b1f541971e0ea02bc0bedb3c10f923a254fc6a6b8034dcec74172599c"
+}

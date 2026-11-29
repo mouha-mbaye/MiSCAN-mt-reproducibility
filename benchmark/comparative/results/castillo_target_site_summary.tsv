@@ -1,0 +1,28 @@
+tool	observable	stratum	position	ref	alt	attempted_trace_sites	evaluable_trace_sites	positional_recovered	allele_compatible_recovered	complete_evaluable_conditions	condition_position_recovered	condition_allele_recovered
+heteroplasmy screening module	module_candidate	treated	8592	G	A	96	93	87	87	29	29	29
+heteroplasmy screening module	module_candidate	treated	8595	C	T	96	93	67	67	29	20	20
+heteroplasmy screening module	module_candidate	treated	8599	C	T	96	96	5	5	29	2	2
+heteroplasmy screening module	module_candidate	UC	8592	G	A	3	3	0	0	1	0	0
+heteroplasmy screening module	module_candidate	UC	8595	C	T	3	3	0	0	1	0	0
+heteroplasmy screening module	module_candidate	UC	8599	C	T	3	3	0	0	1	0	0
+heteroplasmy screening module	module_candidate	SC	8592	G	A	3	3	0	0	1	0	0
+heteroplasmy screening module	module_candidate	SC	8595	C	T	3	3	0	0	1	0	0
+heteroplasmy screening module	module_candidate	SC	8599	C	T	3	3	0	0	1	0	0
+heteroplasmy screening module	module_high_confidence	treated	8592	G	A	96	93	82	82	29	29	29
+heteroplasmy screening module	module_high_confidence	treated	8595	C	T	96	93	0	0	29	0	0
+heteroplasmy screening module	module_high_confidence	treated	8599	C	T	96	96	0	0	29	0	0
+heteroplasmy screening module	module_high_confidence	UC	8592	G	A	3	3	0	0	1	0	0
+heteroplasmy screening module	module_high_confidence	UC	8595	C	T	3	3	0	0	1	0	0
+heteroplasmy screening module	module_high_confidence	UC	8599	C	T	3	3	0	0	1	0	0
+heteroplasmy screening module	module_high_confidence	SC	8592	G	A	3	3	0	0	1	0	0
+heteroplasmy screening module	module_high_confidence	SC	8595	C	T	3	3	0	0	1	0	0
+heteroplasmy screening module	module_high_confidence	SC	8599	C	T	3	3	0	0	1	0	0
+Tracy	Tracy_BCF_PASS_SNV	treated	8592	G	A	96	96	63	63	32	21	21
+Tracy	Tracy_BCF_PASS_SNV	treated	8595	C	T	96	96	68	68	32	23	23
+Tracy	Tracy_BCF_PASS_SNV	treated	8599	C	T	96	96	3	3	32	1	1
+Tracy	Tracy_BCF_PASS_SNV	UC	8592	G	A	3	3	0	0	1	0	0
+Tracy	Tracy_BCF_PASS_SNV	UC	8595	C	T	3	3	0	0	1	0	0
+Tracy	Tracy_BCF_PASS_SNV	UC	8599	C	T	3	3	0	0	1	0	0
+Tracy	Tracy_BCF_PASS_SNV	SC	8592	G	A	3	3	0	0	1	0	0
+Tracy	Tracy_BCF_PASS_SNV	SC	8595	C	T	3	3	0	0	1	0	0
+Tracy	Tracy_BCF_PASS_SNV	SC	8599	C	T	3	3	0	0	1	0	0

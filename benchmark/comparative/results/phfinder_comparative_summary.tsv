@@ -1,0 +1,4 @@
+tool	observable	stratum	attempted_traces	analysed_traces	listed_trace_events	evaluable_trace_events	evaluable_published_traces	recovered_trace_events	recovery_fraction	native_evaluable_positions	additional_signals	additional_per_1000_native_evaluable	sample_position_listed	sample_position_evaluable	sample_position_recovered	sample_any_event_listed	sample_any_event_evaluable	sample_any_event_recovered
+heteroplasmy screening module	module_candidate	all_data	189	164	43	43	43	37	0.8604651162790697	34152	285	8.345045678144764	30	30	26	30	30	26
+heteroplasmy screening module	module_high_confidence	all_data	189	164	43	43	43	13	0.3023255813953488	34152	84	2.459592410400562	30	30	11	30	30	11
+Tracy	Tracy_BCF_PASS_SNV	all_data	189	169	43	43	43	38	0.8837209302325582	43738	2268	51.85422287255933	30	30	27	30	30	27

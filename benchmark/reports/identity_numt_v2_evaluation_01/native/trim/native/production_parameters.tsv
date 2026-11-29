@@ -1,0 +1,2 @@
+minimum_informative_length	close_identity_margin	close_query_coverage_margin	close_aligned_bases_margin	close_alignment_score_margin	preferred_identity_margin	preferred_query_coverage_margin	preferred_aligned_bases_margin	preferred_alignment_score_margin
+100	0.01	0.1	50	50	0.02	0.2	100	100

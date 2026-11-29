@@ -1,0 +1,59 @@
+version: 3
+status: "final_frozen_before_locked_test"
+intended_use: "candidate_heteroplasmy_screening"
+selection_basis: "existing_calibration_v2_pareto_front"
+selected_source_config_id: "V2_154"
+new_parameter_search_performed: false
+locked_test_used_for_selection: false
+patient_data_used_for_selection: false
+posthoc_locked_test_tuning: false
+primary_signal: "exact_PLOC"
+candidate:
+  exact_PLOC_minor_fraction_threshold: 0.2
+  maximum_exact_PLOC_minor_fraction: 0.5
+  maximum_background_to_exact_minor_ratio: 0.2
+  minimum_distance_from_analysis_edge: 30
+  quality_model: "QMODEL_A"
+  minimum_local_median_quality: 15
+  minimum_read_analysis_region_mean_quality: 20
+  candidate_minimum_base_quality: "none"
+high_confidence:
+  minimum_exact_PLOC_minor_fraction: 0.2
+  minimum_local_median_quality: 25
+  minimum_read_analysis_region_mean_quality: 30
+  high_confidence_minimum_base_quality: "none"
+  repeats_allowed: false
+neighborhood_QC:
+  window_points: 5
+  defines_primary_minor_signal: false
+background_QC:
+  window_points: 20
+  exclusion_points: 3
+nuclear_fixtures:
+  DLOOP:
+    assembly: "GRCh38.p14"
+    accession: "NC_000017.11"
+    coordinates: "22521000-22522200"
+    fixture: "benchmark/synthetic/sources/GRCh38_NC_000017.11_22521000_22522200.fasta"
+  MTCYB_primary:
+    assembly: "GRCh38.p14"
+    accession: "NC_000008.11"
+    coordinates: "36277757-36278613"
+    fixture: "benchmark/synthetic/sources/GRCh38_NC_000008.11_36277757_36278613.fasta"
+  MTCYB_secondary:
+    assembly: "GRCh38.p14"
+    accession: "NC_000008.11"
+    coordinates: "33256142-33256315"
+    fixture: "benchmark/synthetic/sources/GRCh38_NC_000008.11_33256142_33256315.fasta"
+freeze:
+  selection_date: "2026-08-10"
+  selected_config_id: "V2_154"
+  operating_policy: "benchmark/config/heteroplasmy_screening_operating_policy.yml"
+  pareto_front: "benchmark/reports/v2_pareto_front.tsv"
+  calibration_split_sha256: "eb81b5c67ff803f2b73b63866fa20ccf8e961780536d89f898740586bd644027"
+  calibration_truth_sha256: "24654fa329fd6ef7e0a9a6689d539e727fb375b77fb6b216a0333563af87d9f3"
+  locked_split_sha256: "55849f613c98a99ccfb8193f00cd2171d6472706b6e0209506789ddc176fb21b"
+  new_parameter_search_performed: false
+  locked_test_used_for_selection: false
+  patient_data_used_for_selection: false
+  posthoc_locked_test_tuning: false

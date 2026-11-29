@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: Please cite this scientific reproducibility companion and the corresponding
+  MiSCAN-mt software.
+title: MiSCAN-mt scientific reproducibility companion
+type: dataset
+authors:
+- family-names: Mbaye
+  given-names: Mouhamed
+- family-names: Mbaye
+  given-names: Fatimata
+version: 1.0.0
+repository-code: https://github.com/mouha-mbaye/MiSCAN-mt-reproducibility
+license:
+- MIT
+- CC-BY-4.0
+doi: "10.5281/zenodo.24658596"
+date-released: "2026-11-29"

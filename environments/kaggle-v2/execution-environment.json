@@ -1,0 +1,46 @@
+{
+  "versions": {
+    "minimap2_version": "2.31-r1302",
+    "minimap2_binary_sha256": "cb7e8f228d516fe4632a2250d09d1635ddd7aa95588c9fd5442d1dbe6e9a20a3",
+    "R_version": "4.5.1",
+    "dplyr_version": "1.1.4"
+  },
+  "resources": {
+    "available_ram": "31330360 kB",
+    "total_ram": "32869296 kB",
+    "effective_available_ram_bytes": 27906260992,
+    "cgroup_memory_limit_bytes": 32212254720,
+    "cgroup_memory_current_bytes": 4305993728,
+    "available_disk_bytes": 2695734444032,
+    "visible_cpu_count": 4,
+    "cpu_model": "Intel(R) Xeon(R) CPU @ 2.20GHz",
+    "gpu_used": false,
+    "platform": "Linux-6.18.55+-x86_64-with-glibc2.39",
+    "scientific_execution_network_used": false,
+    "minimap2_threads": "native default (3); no -t override",
+    "manual_preparation": "attach locked inputs, verified binary; prepare pinned R/dplyr environment"
+  },
+  "package_manifest_sha256": "31322c49d1c871d74d117fad78c2e8d2c524f507fad414c9c2ea85a4dbfb86ae",
+  "index_header": {
+    "w": 11,
+    "k": 21,
+    "buckets": 14,
+    "targets": 190,
+    "flags": 0
+  },
+  "alignment_options": [
+    "-x",
+    "sr",
+    "-c",
+    "--cs=short",
+    "--secondary=yes",
+    "-N",
+    "20"
+  ],
+  "minimum_ram_bytes": 12509360128,
+  "reference_sha256": {
+    "rCRS.fasta": "fc392cde8e63b4d2e3a870bb97cc0626dea33d46dfb8abdebffada040f42ec92",
+    "GRCh38.p14.primary_assembly.nuclear_only.fasta": "86d2b35043a66c33f9d02d13d19a322ceb9e7b759b006605fe3b71df7fb95f4d",
+    "GRCh38.p14.primary_assembly.nuclear_only.mmi": "e7c2f7148a949cd1ca053839dcd17aeecdcfe41d428fba0d146ef7712ec41419"
+  }
+}

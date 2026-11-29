@@ -1,0 +1,15 @@
+{
+  "available_ram": "31407536 kB",
+  "total_ram": "32869296 kB",
+  "effective_available_ram_bytes": 14652026880,
+  "cgroup_memory_limit_bytes": 32212254720,
+  "cgroup_memory_current_bytes": 17560227840,
+  "available_disk_bytes": 2695732862976,
+  "visible_cpu_count": 4,
+  "cpu_model": "Intel(R) Xeon(R) CPU @ 2.20GHz",
+  "gpu_used": false,
+  "platform": "Linux-6.18.55+-x86_64-with-glibc2.39",
+  "scientific_execution_network_used": false,
+  "minimap2_threads": "native default (3); no -t override",
+  "manual_preparation": "attach locked inputs, verified binary; prepare pinned R/dplyr environment"
+}

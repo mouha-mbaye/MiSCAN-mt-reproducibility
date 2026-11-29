@@ -1,0 +1,22 @@
+stage: "B4c.1"
+repair_type: "POST_EXECUTION_SOFTWARE_PORTABILITY_REPAIR"
+results_seen_before_repair: true
+invalid_attempt_commit: "9b6f35990e949389169e771e79a05bd5f88e7918"
+invalid_attempt_reason: "PHFINDER_SPECIFIC_COORDINATE_SCOPE_AND_TARGET_JOIN_DEFECT"
+thresholds_modified: false
+frozen_v3_config_modified: false
+endpoints_modified: false
+retuning_performed: false
+prespecified_castillo_sites:
+  - 8592
+  - 8595
+  - 8599
+portable_analysis_scope: "ALL_ONE_TO_ONE_PROJECTED_POSITIONS_WITHIN_EACH_AB1_ALIGNMENT"
+repair_justification:
+  - "B4B_PRESPECIFIED_CASTILLO_LOCUS"
+  - "HISTORICAL_PHFINDER_IMPLEMENTATION"
+  - "FROZEN_V3_CONFIGURATION"
+candidate_yield_used_for_repair_design: false
+historical_v2_detection_modified: false
+corrected_castillo_execution_performed: false
+frozen_v3_sha256: "84050f7d8e1405d4043986b95ee0abc0ee5f2bf1469140c1e896b6c8603efee5"

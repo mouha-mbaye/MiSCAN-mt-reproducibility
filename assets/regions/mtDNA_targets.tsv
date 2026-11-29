@@ -1,0 +1,3 @@
+locus	reference	start	end	coordinate_system	notes
+MTCYB	NC_012920.1	14747	15887	1-based inclusive	NCBI RefSeq MT-CYB gene feature
+DLOOP	NC_012920.1	16024	576	1-based inclusive; circular	NCBI RefSeq D-loop/control-region feature; biological reporting region crossing the origin, not an inferred Sanger amplicon boundary

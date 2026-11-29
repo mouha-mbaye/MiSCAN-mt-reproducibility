@@ -1,0 +1,5 @@
+dataset	tool	attempted	input_accepted	input_rejected	input_acceptance_unknown	analysed	execution_failed	nonanalysed	target_region_evaluable
+Castillo	heteroplasmy screening module	102	102	0	0	102	0	0	99
+Castillo	Tracy	102	102	0	0	102	0	0	102
+PHFinder	heteroplasmy screening module	189	188	1	0	164	0	25	NA
+PHFinder	Tracy	189	169	0	20	169	20	20	NA

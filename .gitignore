@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+*.ab1
+*.AB1
+*.sif
+*.mmi
+*.fna.gz
+benchmark/external/*/raw/
+benchmark/comparative/runtime/
+out/
+work/
+assets/reference/grch38/*.fasta

@@ -1,0 +1,2 @@
+accession	version	sequence_length	retrieval_date	sha256	source	reported_sequence_region	reported_analysis_region	local_reference_region
+NC_006927.1	1	16398	2026-08-09	f64d31fa5f6ef0cb7ec559e0dd54a21fff6ccd26a30d8ccd20502d371aeff88b	NCBI E-utilities nuccore efetch	15490-15970	15540-15815	15490-15989

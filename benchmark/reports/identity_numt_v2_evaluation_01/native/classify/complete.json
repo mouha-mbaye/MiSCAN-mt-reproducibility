@@ -1,0 +1,23 @@
+{
+  "stage": "classify",
+  "inputs": {
+    "trim": "97281e65f7a938af47c7fe827d64c468c4b32103851cb247cc38d2e94abb132c",
+    "mt": "1d6746113830f10eaeb6381fc12394a9fe465ca32789f7451735f60078c1bca9",
+    "nuclear": "4eb2b656c9906cd4f2f02de8469463125696d93c15259b621ad39e5f547a84e4"
+  },
+  "outputs": {
+    "identity_runtime_metrics.tsv": "d38ad427e772f986cd5aad6019e4d8ced33be49320cf2861ff12c500afc363e7",
+    "native/alignment.tsv": "1d3db03b457cce93282b95d17518bfa0b9dd40acf3142760a931db07558a1f11",
+    "native/classify.log": "61d48e90d83c8561a0b9f58b87c319cc956fd100e19f9a7671a6f1a818f43b1e",
+    "native/classify.time.txt": "0bc782b852a68c188d9e35748b18ccf862ba19133d85a4ae9bcefc07c1da71a2",
+    "native/identity.tsv": "6456ac8f661e575ed7f9b8f35fca3ffa5dd3c8e675d668722bdead4b1b79792f"
+  },
+  "command": [
+    "/tmp/identity-numt-v2-evaluation-01/r451/bin/Rscript",
+    "--vanilla",
+    "/tmp/identity-numt-v2-evaluation-01/package/classify_v2.R",
+    "/tmp/identity-numt-v2-evaluation-01/package/benchmark/kaggle_identity/payload",
+    "/tmp/identity-numt-v2-evaluation-01/prediction/.attempts/classify-xl5t8sv4/native"
+  ],
+  "finished_at_utc": "2026-11-27T18:18:25.451379+00:00"
+}

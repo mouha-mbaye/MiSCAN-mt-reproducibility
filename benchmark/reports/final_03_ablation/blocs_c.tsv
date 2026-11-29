@@ -1,0 +1,13 @@
+groupe	unites	reads	statuts_changes	motifs_changes	appartenance_changee	preuves_reads_changees	contribution_changee	eligibles_off	reads_d_unites_eligibles_off	contributeurs_off	orphelins_off	ref_statut_nunique	ref_statut_accords_off	ref_statut_accord_off	ref_binaire_nunique	ref_binaire_accords_off	ref_binaire_accord_off	ref_partiels	ref_partiels_compatibles_off	eligibles_on	reads_d_unites_eligibles_on	contributeurs_on	orphelins_on	ref_statut_accords_on	ref_statut_accord_on	ref_binaire_accords_on	ref_binaire_accord_on	ref_partiels_compatibles_on
+BN:MAF_1200_Dloop_1	2	2	2	2	0	2	0	0	0	0	0	2	0	0.0	2	2	1.0	0	0	0	0	0	0	2	1.0	2	1.0	0
+BN:MAF_1324_MTCYB_1	2	2	2	2	0	2	0	0	0	0	0	2	0	0.0	2	2	1.0	0	0	0	0	0	0	2	1.0	2	1.0	0
+BN:MAF_1900_MTCYB_1	2	2	2	2	0	2	0	0	0	0	0	2	0	0.0	2	2	1.0	0	0	0	0	0	0	2	1.0	2	1.0	0
+BN:MAF_2000_Dloop_1	1	1	1	1	0	1	0	0	0	0	0	1	0	0.0	1	1	1.0	0	0	0	0	0	0	1	1.0	1	1.0	0
+BN:MAF_2232_Dloop_1	2	2	2	2	0	2	0	0	0	0	0	2	0	0.0	2	2	1.0	0	0	0	0	0	0	2	1.0	2	1.0	0
+BN:MAF_2712_Dloop_1	2	2	2	2	0	2	0	0	0	0	0	2	0	0.0	2	2	1.0	0	0	0	0	0	0	2	1.0	2	1.0	0
+BN:MAF_2896_Dloop_1	2	2	2	2	0	2	0	0	0	0	0	2	0	0.0	2	2	1.0	0	0	0	0	0	0	2	1.0	2	1.0	0
+BN:MAF_2928_MTCYB_1	2	2	2	2	0	2	0	0	0	0	0	2	0	0.0	2	2	1.0	0	0	0	0	0	0	2	1.0	2	1.0	0
+BN:MAF_4160_MTCYB_1	2	2	2	2	0	2	0	0	0	0	0	2	0	0.0	2	2	1.0	0	0	0	0	0	0	2	1.0	2	1.0	0
+BN:MAF_4172_Dloop_1	1	1	1	1	0	1	0	0	0	0	0	1	0	0.0	1	1	1.0	0	0	0	0	0	0	1	1.0	1	1.0	0
+BN:MAF_648_MTCYB_1	1	1	1	1	0	1	0	0	0	0	0	1	0	0.0	1	1	1.0	0	0	0	0	0	0	1	1.0	1	1.0	0
+BN:MAF_820_MTCYB_1	1	1	1	1	0	1	0	0	0	0	0	1	0	0.0	1	1	1.0	0	0	0	0	0	0	1	1.0	1	1.0	0

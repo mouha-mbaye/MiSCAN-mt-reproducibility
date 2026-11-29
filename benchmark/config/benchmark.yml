@@ -1,0 +1,49 @@
+random_seed: 20260809
+reference:
+  accession: NC_012920.1
+  fasta: assets/reference/NC_012920.1.fasta
+  genome_length: 16569
+nuclear_reference:
+  accession: NC_000017.11
+  source_coordinates: "22521000-22522200"
+  fixture: benchmark/synthetic/sources/GRCh38_NC_000017.11_22521000_22522200.fasta
+numt_fixtures:
+  MTCYB_primary:
+    accession: NC_000008.11
+    coordinates: "36277757-36278613"
+    fixture: benchmark/synthetic/sources/GRCh38_NC_000008.11_36277757_36278613.fasta
+  MTCYB_secondary:
+    accession: NC_000008.11
+    coordinates: "33256142-33256315"
+    fixture: benchmark/synthetic/sources/GRCh38_NC_000008.11_33256142_33256315.fasta
+synthetic_reads:
+  replicates_per_scenario: 20
+quality_profiles:
+  ideal:
+    mean_phred: 50
+  high:
+    mean_phred: 40
+  high_quality:
+    mean_phred: 40
+  moderate:
+    mean_phred: 30
+  moderate_quality:
+    mean_phred: 30
+  borderline:
+    mean_phred: 22
+  low:
+    mean_phred: 15
+  poor_ends:
+    mean_phred: 38
+  globally_low_quality:
+    mean_phred: 15
+variant_fractions:
+  snv: [0, 1, 3, 5]
+read_lengths:
+  DLOOP: [200, 400, 600]
+  MTCYB: [150, 300, 600, 1000]
+error_model:
+  minimum_phred: 2
+  maximum_phred: 50
+  end_decay_bases: 35
+  stochastic_substitution_errors: false

@@ -1,0 +1,13 @@
+dataset	tool	strand	attempts	analysed
+Castillo	heteroplasmy screening module	+	102	102
+Castillo	heteroplasmy screening module	-	0	0
+Castillo	heteroplasmy screening module	NA	0	0
+Castillo	Tracy	+	102	102
+Castillo	Tracy	-	0	0
+Castillo	Tracy	NA	0	0
+PHFinder	heteroplasmy screening module	+	150	150
+PHFinder	heteroplasmy screening module	-	14	14
+PHFinder	heteroplasmy screening module	NA	25	0
+PHFinder	Tracy	+	155	155
+PHFinder	Tracy	-	14	14
+PHFinder	Tracy	NA	20	0

@@ -1,0 +1,24 @@
+{
+  "stage": "trim",
+  "inputs": {
+    "preflight": "27fea896de5e510a99e2a6bba0816847f41c3c2298c0f311a0847061b00c9e18"
+  },
+  "outputs": {
+    "identity_runtime_metrics.tsv": "bdf9d214937d7d9dff611ec4515396664b5c21cc7cf5dd1260a7571aa8c530f5",
+    "native/metrics.tsv": "267f8650c442480138a596e48ce7c1999bd205a23b02ed99c6fd6831f3c5fc37",
+    "native/production_parameters.tsv": "b7620462705b1ce0df10227b41e5d72694b9c99fd551d5e5049f8f0a35a3afc1",
+    "native/trim.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "native/trim.time.txt": "3858a10cbc15ce6b307c048558c4e37d07d2b8a0614064e531bb728894f2fa0b",
+    "native/trimmed.fasta": "1e8a24ed0cd004b27e9fb200b2e73aaf7d53833ac6663fee7e2bca96e4e8e9c8",
+    "native/trimmed.tsv": "86d8f67f8e808051ab5b8eaf20c4da2b95f909c67659c2900fb599f534e14cd2"
+  },
+  "command": [
+    "/tmp/identity-numt-v2-evaluation-01/r451/bin/Rscript",
+    "--vanilla",
+    "/tmp/identity-numt-v2-evaluation-01/package/benchmark/scripts/identity_numt_v2_evaluation/native_trim.R",
+    "/tmp/identity-numt-v2-evaluation-01/package/benchmark/kaggle_identity/payload",
+    "/tmp/identity-numt-v2-evaluation-01/package/basecalled_input.tsv",
+    "/tmp/identity-numt-v2-evaluation-01/prediction/.attempts/trim-gh49_g02/native"
+  ],
+  "finished_at_utc": "2026-11-27T18:17:53.886952+00:00"
+}

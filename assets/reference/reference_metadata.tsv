@@ -1,0 +1,2 @@
+accession	length	source	retrieval_date	sha256
+NC_012920.1	16569	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_012920.1&rettype=fasta&retmode=text	2026-08-08	fc392cde8e63b4d2e3a870bb97cc0626dea33d46dfb8abdebffada040f42ec92

@@ -1,0 +1,96 @@
+groupe	niveau	masque	natif	n	denominateur
+A/B ensemble	Statut sujet-locus	eligible_mtDNA	eligible_mtDNA	540	580
+A/B ensemble	Statut sujet-locus	insufficient_information	insufficient_information	40	580
+A/B ensemble	Motif sujet-locus	at_least_one_robust_mt_no_incompatible_nuclear	at_least_one_robust_mt_no_incompatible_nuclear	60	580
+A/B ensemble	Motif sujet-locus	no_informative_read	no_informative_read	40	580
+A/B ensemble	Motif sujet-locus	robust_mt_support	robust_mt_support	480	580
+A/B ensemble	Appartenance	False	False	40	580
+A/B ensemble	Appartenance	True	True	540	580
+A/B ensemble	Preuve read	mt	mt	600	660
+A/B ensemble	Preuve read	uninformative	uninformative	60	660
+A/B ensemble	Contribution	False	False	60	660
+A/B ensemble	Contribution	True	True	600	660
+C ensemble descriptif	Statut sujet-locus	eligible_mtDNA	eligible_mtDNA	10	51
+C ensemble descriptif	Statut sujet-locus	excluded_low_mt_support	excluded_complex_alignment	2	51
+C ensemble descriptif	Statut sujet-locus	excluded_low_mt_support	excluded_low_mt_support	2	51
+C ensemble descriptif	Statut sujet-locus	excluded_low_mt_support	excluded_nuclear_signal	4	51
+C ensemble descriptif	Statut sujet-locus	insufficient_information	excluded_nuclear_signal	29	51
+C ensemble descriptif	Statut sujet-locus	insufficient_information	insufficient_information	4	51
+C ensemble descriptif	Motif sujet-locus	mt_alignment_below_scenario_threshold	complex_opposite_or_multiple_alignment	2	51
+C ensemble descriptif	Motif sujet-locus	mt_alignment_below_scenario_threshold	mt_alignment_below_scenario_threshold	2	51
+C ensemble descriptif	Motif sujet-locus	mt_alignment_below_scenario_threshold	nuclear_alignment_substantially_better	4	51
+C ensemble descriptif	Motif sujet-locus	no_informative_read	no_informative_read	4	51
+C ensemble descriptif	Motif sujet-locus	no_usable_mt_alignment	nuclear_only_high_confidence	29	51
+C ensemble descriptif	Motif sujet-locus	robust_mt_support	robust_mt_support	10	51
+C ensemble descriptif	Appartenance	False	False	41	51
+C ensemble descriptif	Appartenance	True	True	10	51
+C ensemble descriptif	Preuve read	mt	mt	8	51
+C ensemble descriptif	Preuve read	mt	uncertain	2	51
+C ensemble descriptif	Preuve read	uncertain	complex	2	51
+C ensemble descriptif	Preuve read	uncertain	nuclear	4	51
+C ensemble descriptif	Preuve read	uncertain	uncertain	2	51
+C ensemble descriptif	Preuve read	uninformative	uninformative	4	51
+C ensemble descriptif	Preuve read	unmapped	nuclear	29	51
+C ensemble descriptif	Contribution	False	False	41	51
+C ensemble descriptif	Contribution	True	False	2	51
+C ensemble descriptif	Contribution	True	True	8	51
+Cœur test	Statut sujet-locus	excluded_low_mt_support	excluded_nuclear_signal	2	20
+Cœur test	Statut sujet-locus	insufficient_information	excluded_nuclear_signal	18	20
+Cœur test	Motif sujet-locus	mt_alignment_below_scenario_threshold	nuclear_alignment_substantially_better	2	20
+Cœur test	Motif sujet-locus	no_usable_mt_alignment	nuclear_only_high_confidence	18	20
+Cœur test	Appartenance	False	False	20	20
+Cœur test	Preuve read	uncertain	nuclear	2	20
+Cœur test	Preuve read	unmapped	nuclear	18	20
+Cœur test	Contribution	False	False	20	20
+Cœur développement	Statut sujet-locus	insufficient_information	excluded_nuclear_signal	6	6
+Cœur développement	Motif sujet-locus	no_usable_mt_alignment	nuclear_only_high_confidence	6	6
+Cœur développement	Appartenance	False	False	6	6
+Cœur développement	Preuve read	unmapped	nuclear	6	6
+Cœur développement	Contribution	False	False	6	6
+Contrôles mitochondriaux fixes	Statut sujet-locus	eligible_mtDNA	eligible_mtDNA	6	6
+Contrôles mitochondriaux fixes	Motif sujet-locus	robust_mt_support	robust_mt_support	6	6
+Contrôles mitochondriaux fixes	Appartenance	True	True	6	6
+Contrôles mitochondriaux fixes	Preuve read	mt	mt	6	6
+Contrôles mitochondriaux fixes	Contribution	True	True	6	6
+Défis de contexte développement	Statut sujet-locus	eligible_mtDNA	eligible_mtDNA	1	2
+Défis de contexte développement	Statut sujet-locus	excluded_low_mt_support	excluded_nuclear_signal	1	2
+Défis de contexte développement	Motif sujet-locus	mt_alignment_below_scenario_threshold	nuclear_alignment_substantially_better	1	2
+Défis de contexte développement	Motif sujet-locus	robust_mt_support	robust_mt_support	1	2
+Défis de contexte développement	Appartenance	False	False	1	2
+Défis de contexte développement	Appartenance	True	True	1	2
+Défis de contexte développement	Preuve read	mt	uncertain	1	2
+Défis de contexte développement	Preuve read	uncertain	nuclear	1	2
+Défis de contexte développement	Contribution	False	False	1	2
+Défis de contexte développement	Contribution	True	False	1	2
+Défis de contexte test	Statut sujet-locus	eligible_mtDNA	eligible_mtDNA	1	14
+Défis de contexte test	Statut sujet-locus	excluded_low_mt_support	excluded_complex_alignment	2	14
+Défis de contexte test	Statut sujet-locus	excluded_low_mt_support	excluded_low_mt_support	2	14
+Défis de contexte test	Statut sujet-locus	excluded_low_mt_support	excluded_nuclear_signal	1	14
+Défis de contexte test	Statut sujet-locus	insufficient_information	excluded_nuclear_signal	5	14
+Défis de contexte test	Statut sujet-locus	insufficient_information	insufficient_information	3	14
+Défis de contexte test	Motif sujet-locus	mt_alignment_below_scenario_threshold	complex_opposite_or_multiple_alignment	2	14
+Défis de contexte test	Motif sujet-locus	mt_alignment_below_scenario_threshold	mt_alignment_below_scenario_threshold	2	14
+Défis de contexte test	Motif sujet-locus	mt_alignment_below_scenario_threshold	nuclear_alignment_substantially_better	1	14
+Défis de contexte test	Motif sujet-locus	no_informative_read	no_informative_read	3	14
+Défis de contexte test	Motif sujet-locus	no_usable_mt_alignment	nuclear_only_high_confidence	5	14
+Défis de contexte test	Motif sujet-locus	robust_mt_support	robust_mt_support	1	14
+Défis de contexte test	Appartenance	False	False	13	14
+Défis de contexte test	Appartenance	True	True	1	14
+Défis de contexte test	Preuve read	mt	uncertain	1	14
+Défis de contexte test	Preuve read	uncertain	complex	2	14
+Défis de contexte test	Preuve read	uncertain	nuclear	1	14
+Défis de contexte test	Preuve read	uncertain	uncertain	2	14
+Défis de contexte test	Preuve read	uninformative	uninformative	3	14
+Défis de contexte test	Preuve read	unmapped	nuclear	5	14
+Défis de contexte test	Contribution	False	False	13	14
+Défis de contexte test	Contribution	True	False	1	14
+Défis fixes	Statut sujet-locus	eligible_mtDNA	eligible_mtDNA	2	3
+Défis fixes	Statut sujet-locus	insufficient_information	insufficient_information	1	3
+Défis fixes	Motif sujet-locus	no_informative_read	no_informative_read	1	3
+Défis fixes	Motif sujet-locus	robust_mt_support	robust_mt_support	2	3
+Défis fixes	Appartenance	False	False	1	3
+Défis fixes	Appartenance	True	True	2	3
+Défis fixes	Preuve read	mt	mt	2	3
+Défis fixes	Preuve read	uninformative	uninformative	1	3
+Défis fixes	Contribution	False	False	1	3
+Défis fixes	Contribution	True	True	2	3

@@ -1,0 +1,2 @@
+assembly_accession	assembly_name	assembly_unit	source_url	retrieval_date	nuclear_filter	sequence_count	total_bases	archive_sha256	nuclear_only_sha256
+GCF_000001405.40	GRCh38.p14	Primary Assembly	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/001/405/GCF_000001405.40_GRCh38.p14	2026-08-09	Assembly-Unit=Primary Assembly; exclude RefSeq NC_012920.1 and Mitochondrion	190	3099441038	11912a45a545bf01a10b2a7f10eb7a42924436b4d19b476b1899834fb7ba74a3	86d2b35043a66c33f9d02d13d19a322ceb9e7b759b006605fe3b71df7fb95f4d

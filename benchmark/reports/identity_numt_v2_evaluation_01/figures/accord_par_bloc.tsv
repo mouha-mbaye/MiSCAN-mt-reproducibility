@@ -1,0 +1,13 @@
+bloc	inscrits	ponctuels	accords	discordances	echecs_ponctuels	compatibles	incompatibles	partiels	echecs_partiels	accord_conditionnel	couverture
+BN:MAF_1200_Dloop_1	2	2	2	0	0	0	0	0	0	1.0	1.0
+BN:MAF_1324_MTCYB_1	2	2	2	0	0	0	0	0	0	1.0	1.0
+BN:MAF_1900_MTCYB_1	2	2	0	2	0	0	0	0	0	0.0	1.0
+BN:MAF_2000_Dloop_1	1	1	1	0	0	0	0	0	0	1.0	1.0
+BN:MAF_2232_Dloop_1	2	2	2	0	0	0	0	0	0	1.0	1.0
+BN:MAF_2712_Dloop_1	2	2	2	0	0	0	0	0	0	1.0	1.0
+BN:MAF_2896_Dloop_1	2	2	0	2	0	0	0	0	0	0.0	1.0
+BN:MAF_2928_MTCYB_1	2	2	2	0	0	0	0	0	0	1.0	1.0
+BN:MAF_4160_MTCYB_1	2	2	0	2	0	0	0	0	0	0.0	1.0
+BN:MAF_4172_Dloop_1	1	1	1	0	0	0	0	0	0	1.0	1.0
+BN:MAF_648_MTCYB_1	1	1	1	0	0	0	0	0	0	1.0	1.0
+BN:MAF_820_MTCYB_1	1	1	0	1	0	0	0	0	0	0.0	1.0

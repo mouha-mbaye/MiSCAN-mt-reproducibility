@@ -1,0 +1,13 @@
+protocol_version: "1.0.1"
+protocol_sha256: "891374a9208261c7a12d142de3887d9e08456a53cc8b5b8b7a4ab76c01876b3a"
+
+methodological_commit: "0ebd5dbb632398188a6f17bccd83e1ed29632f3b"
+
+benchmark_verdict: "FULL_COMPARATIVE_BENCHMARK_VALID_WITH_LIMITATIONS"
+
+effective_attempts: 582
+
+result_inventory_sha256: "12f25d0cdb254b4454768809ad5f88ab27fb3f46da20629b5a9a5e750a7df633"
+
+infrastructure_recovery: true
+scientific_protocol_modified: false

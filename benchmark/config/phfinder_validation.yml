@@ -1,0 +1,25 @@
+dataset:
+  name: PHFinder
+  species: Megaptera novaeangliae
+  patient_data: false
+  publication_doi: 10.7717/peerj.16028
+  software_version: v1.0.0
+  zenodo_doi: 10.5281/zenodo.8159009
+reference:
+  accession: NC_006927.1
+  reported_sequence_region: "15490-15970"
+  reported_analysis_region: "15540-15815"
+  local_reference_region: "15490-15989"
+split:
+  unit: biological_sample
+  calibration_fraction: 0.40
+  seed: 20260809
+  principal_strategy: sample-held-out
+  site_held_out_strategy: documented_not_executed
+  created_at: "2026-08-09"
+truth:
+  derive_from_pipeline_predictions: false
+  negative_truth_requires_explicit_support: true
+locked_test:
+  accessible_during_threshold_calibration: false
+  locked: true

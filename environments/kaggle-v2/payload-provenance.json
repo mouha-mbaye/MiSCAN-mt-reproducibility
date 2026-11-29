@@ -1,0 +1,27 @@
+{
+  "package_archive_sha256": "29c41d24c626d89a91310cfa871657a20f8a7b79e535087c3d3fad6f5322d9ed",
+  "package_manifest_sha256": "31322c49d1c871d74d117fad78c2e8d2c524f507fad414c9c2ea85a4dbfb86ae",
+  "original_members": {
+    "basecalled_input.tsv": "961924b152d93536044c1486657831520b55163dc542be47178e5b19e385999a",
+    "benchmark/kaggle_identity/execution.py": "3e8b08e474eb947b70222ec556baca396231b41c0e9f811d39d786af36007602",
+    "benchmark/kaggle_identity/payload/R/alignment.R": "dc030b264844d0dd1d34a63cb2e7f513aa9997464b811a6a3986cf1d794a6a10",
+    "benchmark/kaggle_identity/payload/R/numt_screen.R": "57ddac3c9e80b648700027e9f911a5130f9c494c55bbb7f6d4f68da51bf016ed",
+    "benchmark/kaggle_identity/payload/R/trimming.R": "b0b0bb4035c3160ae662cd3094148bb2546909e39926d5d98477cc8312808906",
+    "benchmark/kaggle_identity/payload/assets/regions/mtDNA_targets.tsv": "a1a36c0c48308102552ac85eaee3f0c8ff19c93ed786867ca9473d4b3128d6cf",
+    "benchmark/kaggle_identity/payload/bin/align_circular_mtdna.py": "38fd138271a0df19f10f9fcfdf46959a41540bf9183738f879bd72c1a9025b5b",
+    "benchmark/kaggle_identity/payload/bin/run_alignment.sh": "5a6944906bfd1fcd4acb61114f47f03c5d53bacabbbbf5858859591a0d7925e6",
+    "benchmark/kaggle_identity/payload/bin/run_numt_alignment.sh": "9deaf0369cbdb3f2fbe8afcf5f50be954429edb7e48fa91b81bd5e7a02038ec2",
+    "benchmark/kaggle_identity/payload/config/variant_calling.yml": "a9d9cd7d9bfd7b83de10d239e3dcddd6fe06a6ab4d639581a0c98aa2885ea06e",
+    "benchmark/kaggle_identity/payload/production_expressions.R": "f4c7a693429fa7158aa58c10be0762c6444c68a2cdbbc097baa93832776b421a",
+    "benchmark/kaggle_identity/scientific_contract.json": "1e7157e86aa78912913547327e0b77bc4f3b674b1e816b68d506fa8500c7a1f2",
+    "benchmark/kaggle_identity/verify_inputs.py": "b07706ba8e6b35bc71de6ade27cd15def809264e62ffa15efb8653e6576c502b",
+    "benchmark/scripts/identity_numt_v2_evaluation/artifacts.py": "12fc361487babdd026c833bc5b014c412ff4301d9b5fb7794ccc46e9e3cc12af",
+    "benchmark/scripts/identity_numt_v2_evaluation/native_trim.R": "2863ae5773cbd61d384aa69536a16ed8fb6ebf10658fb1810b71f89dc3218e32",
+    "benchmark/scripts/identity_numt_v2_evaluation/run.py": "3ce700a53d4f5d96a4251b7d8986a40551d77bf0609ba6d9b502013dc4d8e169",
+    "classify_v2.R": "1cae7894fd78e33c3d3ad59197ad5175360cd13f5fafdc1528f557cbb0a817c6",
+    "gnu-time-linux-64.explicit.txt": "5452907924e96ec68f7a3f28ca111b7c75c250c90327a7fd7ffa16afa2dea3f7",
+    "package_manifest.json": "31322c49d1c871d74d117fad78c2e8d2c524f507fad414c9c2ea85a4dbfb86ae",
+    "r451-linux-64.explicit.txt": "7e026c36eb14c477be9ba1cfd943339c65b45ecc34db5e164ca741e10a51991f",
+    "rCRS.fasta": "fc392cde8e63b4d2e3a870bb97cc0626dea33d46dfb8abdebffada040f42ec92"
+  }
+}

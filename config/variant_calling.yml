@@ -1,0 +1,13 @@
+reference:
+  accession: NC_012920.1
+  genome_length: 16569
+  sha256: fc392cde8e63b4d2e3a870bb97cc0626dea33d46dfb8abdebffada040f42ec92
+analysis:
+  analytical_scenario: primary
+  mott_cutoff: 0.02
+base_calling:
+  minimum_phred: 20
+  unambiguous_bases: ACGT
+indels:
+  left_normalize: false
+  representation: alignment_anchored

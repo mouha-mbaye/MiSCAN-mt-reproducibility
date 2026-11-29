@@ -1,0 +1,21 @@
+{
+  "input_sha256": {
+    "metadata": "267f8650c442480138a596e48ce7c1999bd205a23b02ed99c6fd6831f3c5fc37",
+    "query": "1e8a24ed0cd004b27e9fb200b2e73aaf7d53833ac6663fee7e2bca96e4e8e9c8",
+    "reference": "fc392cde8e63b4d2e3a870bb97cc0626dea33d46dfb8abdebffada040f42ec92",
+    "targets": "a1a36c0c48308102552ac85eaee3f0c8ff19c93ed786867ca9473d4b3128d6cf"
+  },
+  "length": 16569,
+  "offset": 8300,
+  "options": [
+    "-x",
+    "sr",
+    "-c",
+    "--cs=short",
+    "--secondary=yes",
+    "-N",
+    "20"
+  ],
+  "output_sha256": "4bfd74568fd16cb26f1ba2b11a677d193038533cb0333700f04ca96f3ea5c892",
+  "strategy": "single_copy_target_rotation"
+}

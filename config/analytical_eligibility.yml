@@ -1,0 +1,57 @@
+trimming:
+  primary_cutoff: 0.05
+
+nuclear_competition:
+  minimum_nuclear_identity: 0.95
+  minimum_nuclear_aligned_bases: 100
+  nuclear_minus_mt_identity_margin: 0.02
+  nuclear_minus_mt_coverage_margin: 0.15
+  nuclear_minus_mt_aligned_bases_margin: 100
+  mt_minus_nuclear_identity_margin: 0.01
+  mt_minus_nuclear_coverage_margin: 0.10
+  mt_minus_nuclear_aligned_bases_margin: 50
+
+multiple_reads:
+  exclude_conflicting_mt_and_nuclear: true
+  allow_one_robust_mt_with_other_unmapped_or_uncertain: true
+
+scenarios:
+  strict:
+    exclude_complex_alignment: true
+    loci:
+      DLOOP:
+        informative_trimmed_length: 150
+        mtdna_aligned_bases: 200
+        mtdna_identity: 0.97
+        mtdna_query_coverage: 0.75
+      MTCYB:
+        informative_trimmed_length: 150
+        mtdna_aligned_bases: 200
+        mtdna_identity: 0.98
+        mtdna_query_coverage: 0.70
+  primary:
+    exclude_complex_alignment: true
+    loci:
+      DLOOP:
+        informative_trimmed_length: 100
+        mtdna_aligned_bases: 100
+        mtdna_identity: 0.95
+        mtdna_query_coverage: 0.50
+      MTCYB:
+        informative_trimmed_length: 100
+        mtdna_aligned_bases: 100
+        mtdna_identity: 0.97
+        mtdna_query_coverage: 0.40
+  permissive:
+    exclude_complex_alignment: false
+    loci:
+      DLOOP:
+        informative_trimmed_length: 80
+        mtdna_aligned_bases: 80
+        mtdna_identity: 0.90
+        mtdna_query_coverage: 0.30
+      MTCYB:
+        informative_trimmed_length: 80
+        mtdna_aligned_bases: 80
+        mtdna_identity: 0.95
+        mtdna_query_coverage: 0.25

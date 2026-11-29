@@ -1,0 +1,179 @@
+contract: F02_NUMT_CALLABILITY_01
+status: ABLATION_DESIGN_READY_WITH_SCOPE_LIMITATIONS
+execution: F03_only
+parameters:
+  scenario: primary
+  mott_cutoff: 0.02
+  minimum_base_phred: 20
+  variant_scope: SNV
+  rscript: Rscript
+  mt_reference: assets/reference/NC_012920.1.fasta
+  target_intervals: assets/regions/mtDNA_targets.tsv
+  eligibility: config/analytical_eligibility.yml
+  caller: config/variant_calling.yml
+  mt_loci: [DLOOP, MTCYB]
+  callable_statuses: [reference, variant, deletion]
+  separately_count_zero_and_na: true
+factors:
+  nuclear:
+    'off': No explicit nuclear competition in either subject-locus eligibility or read evidence. Mask only nuclear flags, metrics and deltas in the input adapter and preserve mitochondrial complexity.
+    'on': Unchanged native eligibility and read-evidence functions with sealed mt and nuclear PAFs.
+  denominator:
+    nominal: Eligible subject-locus units in the same nuclear arm at every position of the fixed locus domain. Missing ALT contributes zero to the numerator and retains its original call status.
+    callable: Same arm, only subject-position statuses reference, variant or deletion in the denominator. Keep ALT numerators unchanged from nominal.
+configurations:
+  M0: {nuclear: 'off', denominator: nominal, role: Comparateur conventionnel contrôlé}
+  M1: {nuclear: 'on', denominator: nominal, role: Contrôle nucléaire natif seul}
+  M2: {nuclear: 'off', denominator: callable, role: Dénominateur callabilité seul}
+  M3: {nuclear: 'on', denominator: callable, role: Pipeline complet projeté}
+contrasts:
+  nuclear: [M1-M0, M3-M2]
+  denominator: [M2-M0, M3-M1]
+  gate_only: [M1-M0]
+  gate_equivalence: [M0=M2, M1=M3]
+  formal_interaction: false
+  site_difference_in_differences: false
+sources:
+  AB_common:
+    unit: read et unité sujet-locus synthétique existante
+    circular_directory: benchmark/results/synthetic_performance_circular
+    data: [native/metrics.tsv, native/trimmed.tsv, native/trimmed.fasta, native/mt.paf, native/alignment.tsv, native/positions.tsv]
+    lock: result_manifest.tsv
+    complete_nuclear_archive: benchmark/kaggle_identity/results/identity_benchmark_results.zip
+    complete_nuclear_archive_sha256: 996a360a83fa1cffaef2fa39751be387b1f90bfef6a9dc17632f97cec94813b1
+    nuclear_member: native/nuclear.paf
+    nuclear_member_sha256: 1d0f488ff082d26cb42ef08812d0bc7404377d8ffbac8e83d117620bd2708e5a
+    matching_members: [native/metrics.tsv, native/trimmed.tsv, native/trimmed.fasta, native/mt.paf, native/alignment.tsv]
+    input_reads: 800
+    input_subject_locus_units: 700
+    eligibility_reads: 660
+    eligibility_subject_locus_units: 580
+    unconfigured_locus: {label: NUMT, reads: 140, subject_locus_units: 120}
+    read_truth: benchmark/truth/read_truth.tsv
+  A:
+    truth: benchmark/truth/synthetic_truth.tsv
+    truth_membership: positive events from audit function in benchmark/scripts/evaluate_synthetic_level_a.py
+    archived_summary: benchmark/results/synthetic_performance_circular/synthetic_snv_performance.tsv
+    positive_events: {total: 260, DLOOP: 140, MTCYB: 120}
+    site_keys: distinct locus-position-REF-ALT keys in the 260 frozen positives
+    site_key_count: 10
+    qualified_keys:
+      - [DLOOP, 1, G, T, 20]
+      - [DLOOP, 16123, T, A, 20]
+      - [DLOOP, 16223, C, G, 60]
+      - [DLOOP, 16323, T, A, 20]
+      - [DLOOP, 16569, G, T, 20]
+      - [MTCYB, 14896, C, G, 20]
+      - [MTCYB, 15046, A, C, 40]
+      - [MTCYB, 15196, A, C, 20]
+      - [MTCYB, 15664, C, T, 20]
+      - [MTCYB, 15734, G, A, 20]
+  B:
+    membership: benchmark/results/synthetic_performance_circular/native/primary_membership.tsv
+    unit: read-position
+    primary_observations: {total: 701, expected_callable: 640, expected_non_callable: 61}
+    configured_locus_observations: {total: 641, expected_callable: 580, expected_non_callable: 61}
+    unconfigured_locus_observations: 60
+    historical_observations: 820
+    archived_primary_summary: benchmark/results/synthetic_performance_circular/synthetic_primary_callability_performance.tsv
+    archived_historical_summary: benchmark/results/synthetic_performance_circular/synthetic_callability_performance.tsv
+  C:
+    native_directory: benchmark/reports/identity_numt_v2_evaluation_01/native
+    native_seal: benchmark/reports/identity_numt_v2_evaluation_01/native/execution_manifest.json
+    reference: benchmark/reports/identity_numt_v2_reference_01/reference.jsonl
+    reference_freeze: benchmark/reports/identity_numt_v2_reference_01/freeze_manifest.json
+    decision_reference: benchmark/reports/final_01_decision_impact/decision_impact.tsv
+    unit: sujet-locus à un read
+    reads: 51
+    point_classes: 46
+    partial_classes: 5
+    heart: {reads: 20, nuclear_blocks: 12}
+    use: eligibility and actual read gate only
+    variant_truth: unavailable
+pipeline_nodes:
+  cutoff_subject_input: bin/define_analytical_set.R:48
+  eligibility: R/analytical_eligibility.R:63
+  call_variants_read_input: bin/call_variants.R:31
+  read_evidence: R/analytical_eligibility.R:37
+  read_gate: bin/call_variants.R:73
+  projection: R/variant_calling.R:59
+  reconciliation: R/variant_calling.R:130
+  position_domain: bin/call_variants.R:112
+  callability_and_frequencies: bin/call_variants.R:154
+intervention:
+  preserve: [metadata, trimmed_reads, Q20, rCRS, mt_PAF, circularity, mt_support_thresholds, mt_complexity, reconciliation, SNV_filter_rules]
+  'on': Evaluate eligibility with the native cutoff input reconstruction and read evidence with the exact bin/call_variants.R reconstruction before the read gate.
+  'off': At both native branches set nuclear_mapped FALSE and clear nuclear metrics and deltas. Supply complex_alignment rebuilt from the unchanged mt-only clause for that branch. Do not change classes or flags in sealed tables.
+  read_gate: Eligible subject-locus AND native read_evidence equal to mt in both nuclear arms.
+  orphan_eligible: Record eligible subject-locus without any read passing the mt gate. Keep native guard. Suppress stop-sensitive subject-level site endpoint in that arm and all involving contrasts rather than changing its population.
+  empty_eligible_arm: Record completed empty selection. Native caller stops and site proportions are NA.
+endpoints:
+  - id: GATE
+    title: Appartenance et motifs sujet-locus
+    unit: sujet-locus
+    formula: eligible_count / registered_configured_units and paired eligibility/status/reason transition counts
+    numerator: Units with eligible_mtDNA, and paired transition counts
+    denominator: 580 in A/B, 51 in C; 20 reads and 12 blocks for heart
+    reference: F01 sets for C only, A/B cohort has no decision truth
+    source: AB_common + C + two isolated policy inputs
+    comparison: M1-M0 only; equivalent before denomination in the other arms
+    missing: Keep non-calculable separate and all registered units; no substitution by exclusion.
+    limitation: C heart gives equal block mean, panels separately, nonrandom blocks, take binary only if unanimous within allowed set.
+  - id: CONTRIB
+    title: Passage effectif de la porte read mt
+    unit: read and subject-locus counts without mt contributor
+    formula: contributing_reads / registered_configured_reads, and count eligible subject-locus with zero contributing reads
+    numerator: Reads with eligible subject-locus and read_evidence mt under caller's exact reconstruction
+    denominator: 660 registered reads in A/B and 51 in C, record also eligible-subject reads
+    reference: Operational gate only; F01 is subject-level evidence
+    source: AB_common + C frozen PAFs, isolated caller read-evidence expression
+    comparison: M1-M0 only
+    missing: Mark failure separately; not a non-contributor; native orphan guard applies to site outputs.
+    limitation: A contributor is a selected read; it does not imply a callable position or a final variant.
+  - id: A260
+    title: Substitutions attendues conservées chez les reads contribuant
+    unit: read-position-REF-ALT
+    formula: exact observed substitution among contributing reads / 260
+    numerator: Qualified expected event recovered exactly in read observations after the two gates
+    denominator: 260 fixed, report 140 DLOOP and 120 MTCYB, retain excluded reads
+    reference: Frozen membership from existing A audit
+    source: A + AB_common positions + CONTRIB
+    comparison: M1-M0; metric invariant to denominator at fixed nuclear arm
+    missing: Successful observed absence or gate exclusion is non-recovered; separate by reason. Technical failure is an error; do not drop its key.
+    limitation: Read-level recovery, before subject reconciliation; conditional on the fixed synthetic positives.
+  - id: B701
+    title: Callabilité qualifiée et état sans SNV
+    unit: read-position
+    formula: Tabulate expected callability by observed callability and report call-state counts across the fixed 701
+    numerator: Expected callable with callable state (and separate cells for other statuses and absent observations)
+    denominator: Fixed 701 for counts; 640 expected callable and 61 expected non-callable for optional class-conditional fractions
+    reference: Frozen B membership (640/61), including 60 rows at unconfigured NUMT locus
+    source: B membership and AB_common positions
+    comparison: Shared projection check before both gates; analytical access supplementary counts on the 641 configured rows only
+    missing: Absent observation from successful projection means not_callable; execution failures separate; gate exclusions not relabelled low-quality.
+    limitation: Sparse truth sites and sentinels, not a complete site-frequency denominator. The 820-row table stays historical.
+  - id: SITE
+    title: Effet du dénominateur au niveau sujet-locus-position
+    unit: subject-locus-site for states; locus-position-REF-ALT for proportions
+    formula: K/D_nom vs K/D_call per fixed key. Report D_nom minus D_call, and denominator contrast on matched keys.
+    numerator: K subjects with reconciled reference-matching same ALT SNV in the arm
+    denominator: D_nom all eligible subjects at the fixed locus position; D_call eligible subjects with reconciled reference, variant or deletion
+    reference: Fixed site keys from A, not a truth of subject genotypes or biological frequencies
+    source: AB_common positions after CONTRIB and native reconciliation, A site keys
+    comparison: M2-M0 and M3-M1 for denominator; M1-M0 and M3-M2 for nuclear effect; keep denominators and counts
+    missing: K=0 valid only for a completed reconciliation. D=0 yields NA. Suppress contrasts involving an arm stopped by the native guard.
+    limitation: Descriptive synthetic proportions. Report explicit REF, other ALT and uncallable states separately; zero ALT does not prove reference.
+execution_plan:
+  - Verify A/B and C seals and equality of A/B archive members. Freeze A positive keys using original truth-only audit and B from 701 locked rows. Keep metrics IDs and configured loci as archived.
+  - Build mt+nuclear and mt-only inputs to both native helpers in the separate F03 harness. Protect native PAF parsers, mt complexity and quality. Verify C native subject status/reason against F01. Compare read gates and record native stop checks.
+  - Reuse A/B archived read-position calls and verify equivalence to native projection using PAF types, coordinates and a small deterministic replay if needed. Assert 260 recoveries and B701 coverage before gates. No read remapping.
+  - Apply the two read selections and reconcile subject positions with the native helper only where the guard passes. Tabulate the two denominator views on the same call states and numerators. Record all failures and indeterminate decisions.
+  - Report panels, C heart blocks, and per-arm/delta counts separately. Check paired contrasts and effective denominators; no pooled A/B/C score or inferential tests.
+scope_limits:
+  new_alignment: false
+  new_kaggle: false
+  reassign_NUMT_locus: false
+  C_variant_performance: false
+  automatic_NUMT_reference_difference_as_FP: false
+  clinical_or_patient_reanalysis: false
+  external_F04: not_needed
