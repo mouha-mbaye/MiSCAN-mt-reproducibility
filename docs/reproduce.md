@@ -175,7 +175,7 @@ The second contains results calculated using the qualified membership associated
 
 Consult the corresponding Benchmark A and B sections of the [scientific evaluation protocols](protocols.md) when interpreting these outputs.
 
-### 4.3. Benchmark C v2
+### 4.3. Sequence-support benchmark
 
 Run:
 
@@ -192,7 +192,7 @@ The original fixture outcomes and resource measurements are retained as archived
 
 The primary archived evaluation is available in:
 
-[IDENTITY_NUMT_V2_EVALUATION_RESULTS.xlsx](../benchmark/reports/identity_numt_v2_evaluation_01/IDENTITY_NUMT_V2_EVALUATION_RESULTS.xlsx).
+[IDENTITY_NUMT_V2_EVALUATION_RESULTS.xlsx](../benchmark/reports/identity-numt-v2/evaluation/evaluation_results.xlsx).
 
 ### 4.4. Decision impact assessment
 
@@ -203,7 +203,7 @@ python3 -B scripts/recalculate.py decision-impact \
   --output "$scratch/decision"
 ```
 
-This interface recalculates the subject–locus decision assessment (F01) using the archived Benchmark C v2 evidence and the corresponding analytical policy.
+This interface recalculates the downstream eligibility assessment using the archived sequence-support evidence and the corresponding analytical policy.
 
 The comparison preserves detailed eligibility statuses, binary analytical membership and unresolved reference assignments.
 
@@ -211,7 +211,7 @@ It does not generate new alignments.
 
 The primary archived results are available in:
 
-[DECISION_IMPACT_RESULTS.xlsx](../benchmark/reports/final_01_decision_impact/DECISION_IMPACT_RESULTS.xlsx).
+[DECISION_IMPACT_RESULTS.xlsx](../benchmark/reports/analytical-eligibility/analytical_eligibility_results.xlsx).
 
 ### 4.5. NUMT–callability ablation
 
@@ -222,7 +222,7 @@ python3 -B scripts/recalculate.py ablation \
   --output "$scratch/ablation"
 ```
 
-This interface recalculates the NUMT–callability ablation (F03) using the established evaluation design, archived alignment records and projected sequence observations.
+This interface recalculates the nuclear-evidence and denominator ablation using the established evaluation design, archived alignment records and projected sequence observations.
 
 It reuses the original analytical R expressions and includes the documented limited CIGAR projection check.
 
@@ -238,7 +238,7 @@ The native caller guard is also evaluated. Its resulting unavailable endpoints r
 
 The primary archived results are available in:
 
-[ABLATION_FINAL_RESULTS.xlsx](../benchmark/reports/final_03_ablation/ABLATION_FINAL_RESULTS.xlsx).
+[ABLATION_FINAL_RESULTS.xlsx](../benchmark/reports/ablation-study/results/ablation_results.xlsx).
 
 ### 4.6. Run all supported recalculations
 
@@ -275,9 +275,9 @@ Use the [analysis index](../ANALYSES.tsv) to identify the canonical archived res
 | Recalculation | Principal archived results |
 |---|---|
 | `ab` | [Circular synthetic performance results](../benchmark/results/synthetic_performance_circular/) |
-| `c` | [Identity/NUMT evaluation results](../benchmark/reports/identity_numt_v2_evaluation_01/) |
-| `decision-impact` | [Decision impact assessment results](../benchmark/reports/final_01_decision_impact/) |
-| `ablation` | [NUMT–callability ablation results](../benchmark/reports/final_03_ablation/) |
+| `c` | [Identity/NUMT evaluation results](../benchmark/reports/identity-numt-v2/evaluation/) |
+| `decision-impact` | [Decision impact assessment results](../benchmark/reports/analytical-eligibility/) |
+| `ablation` | [NUMT–callability ablation results](../benchmark/reports/ablation-study/results/) |
 
 The archived results remain in their original package locations.
 
@@ -333,7 +333,7 @@ Graphical appearance alone is not sufficient to establish scientific agreement.
 
 Some evaluation endpoints are intentionally unavailable because the corresponding analytical conditions are not satisfied.
 
-In particular, the native C arm of the ablation reproduces the `eligible_without_mt_contributor` guard.
+In particular, the native-evidence arm of the sequence-support benchmark of the ablation reproduces the `eligible_without_mt_contributor` guard.
 
 This guard identifies eligible subject–locus units that lack qualifying contributing reads and prevents variant calling for the affected batch.
 
@@ -351,7 +351,7 @@ All four distributed recalculation interfaces were executed to verify five metho
 |---|---|---|
 | `ab` | Benchmark A | `VERIFIED_EXACT` |
 | `ab` | Benchmark B | `VERIFIED_EXACT` |
-| `c` | Benchmark C v2 | `VERIFIED_EXACT` |
+| `c` | Sequence-support benchmark | `VERIFIED_EXACT` |
 | `decision-impact` | Decision impact assessment | `VERIFIED_EXACT` |
 | `ablation` | NUMT–callability ablation | `VERIFIED_EXACT` |
 
@@ -404,9 +404,9 @@ The recorded verification covers the following analytical components.
 |---|---|
 | Benchmark A | Scientific summaries derived from archived projections, including the configured loci and synthetic scenarios. Complementary unit-level checks are included in the ablation. |
 | Benchmark B | Qualified callability membership and associated summaries, with the historical evaluation retained separately. Complementary unit-level checks are included in the ablation. |
-| Benchmark C v2 | Evaluation of 51 reads, including the recorded 12-block test-core summaries. Fixture outcomes and resource measurements remain archived. |
+| Sequence-support benchmark | Evaluation of 51 reads, including the recorded 12-block test-core summaries. Fixture outcomes and resource measurements remain archived. |
 | Decision impact assessment | Detailed and binary analytical decisions within the corresponding operational reference framework. |
-| NUMT–callability ablation | The five planned analytical endpoints, associated configuration contrasts, figure source data and native C caller guard. |
+| NUMT–callability ablation | The five planned analytical endpoints, associated configuration contrasts, figure source data and caller guard in the native-evidence arm. |
 
 Historical alignments were not regenerated.
 
@@ -575,7 +575,7 @@ Historical executors should be used only in isolated working copies with appropr
 | The launcher rejects the output directory | Choose a new destination outside the companion package. Ensure that its parent exists and that the destination is not a symbolic link. |
 | A recalculated result differs from the archived file | Compare the relevant scientific content and identify whether the difference is analytical or representational. |
 | Graphical outputs differ in appearance | Compare the underlying numerical data and figure source tables before interpreting the difference. |
-| The native C ablation reports the expected contributor guard | Inspect the associated eligibility and read contribution evidence. Preserve unavailable endpoints. |
+| The native-evidence ablation arm for the sequence-support benchmark reports the expected contributor guard | Inspect the associated eligibility and read contribution evidence. Preserve unavailable endpoints. |
 | A historical execution resource is unavailable | Consult the data availability document and the recorded provenance before attempting acquisition. |
 | An external evaluation cannot be recalculated from the distributed tables | Use the aggregate inspection pathway. Complete historical execution requires the additional resources identified for that evaluation. |
 

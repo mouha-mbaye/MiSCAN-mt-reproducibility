@@ -16,7 +16,8 @@ from openpyxl import load_workbook
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE.parents[1] / 'scripts/identity_numt_v2_evaluation'))
 from analyze import (CLASSES, CONS, EVAL, PANELS, R, REF, digest, integrity, jsonl,
-                     percent, tsv, unique, workbook, write_tsv)
+                     percent, resource_path, tsv, unique, workbook, write_tsv)
+from resource_paths import resource_directory
 
 STATUSES = ('eligible_mtDNA','excluded_nuclear_signal','excluded_complex_alignment',
             'excluded_low_mt_support','excluded_conflicting_reads','insufficient_information')
@@ -39,8 +40,8 @@ def prediction_inputs():
     refs = unique(jsonl(REF/'reference.jsonl'),'id')
     manifests = unique(jsonl(CONS/'manifest.jsonl'),'id')
     recipes = unique(jsonl(CONS/'recipes.jsonl'),'id')
-    classified = unique(tsv(EVAL/'identity_numt_v2_evaluation.tsv'),'id')
-    ids = unique(tsv(NATIVE/'classify/native/identity.tsv'),'candidate_subject_id')
+    classified = unique(tsv(resource_path(EVAL/'identity_numt_v2_evaluation.tsv')),'id')
+    ids = unique(tsv(resource_path(NATIVE/'classify/native/identity.tsv')),'candidate_subject_id')
     assert len(refs)==51 and all(d.keys()==refs.keys() for d in (manifests,recipes,classified,ids))
     assert Counter(r['status'] for r in refs.values()) == {POINT:46,'PARTIALLY_ADJUDICABLE':5}
     for id,r in refs.items():
@@ -58,7 +59,7 @@ def reference_candidates(refs, classified):
     wanted={p for row in refs.values() for field in ('mt_best','nuc_best') for p in row[field]}
     paths={}
     archived_nuc=defaultdict(list)
-    with gzip.open(REF/'verified_paths.jsonl.gz','rt') as stream:
+    with gzip.open(resource_path(REF/'verified_paths.jsonl.gz'),'rt') as stream:
         for line in stream:
             p=json.loads(line)
             if p['id'] in wanted:
@@ -106,7 +107,7 @@ def r_decisions(candidates, rscript, work):
     # R's logical parser expects upper-case textual TRUE/FALSE.
     rows=[{k:str(v).upper() if isinstance(v,bool) else v for k,v in row.items()} for row in candidates]
     write_tsv(path,rows)
-    subprocess.run([str(rscript),'--vanilla',str(HERE/'reproduce_policy.R'),str(NATIVE),str(path),str(work)],check=True)
+    subprocess.run([str(rscript),'--vanilla',str(HERE/'reproduce_policy.R'),str(resource_directory(NATIVE, 'trim/native/metrics.tsv')),str(path),str(work)],check=True)
     results=[tsv(work/name) for name in ('native_cutoff.tsv','native_summary.tsv','reference.tsv','parameters.tsv')]
     assert len(results[2])==len(candidates) and len({r['candidate'] for r in results[2]})==len(candidates)
     assert all(r['analytical_status'] in STATUSES for collection in results[:3] for r in collection)
@@ -348,7 +349,7 @@ python -B \\
 
 
 def discrepancy_mechanisms(cases):
-    book=load_workbook(EVAL/'IDENTITY_NUMT_V2_DISCREPANCIES.xlsx',read_only=True,data_only=True)
+    book=load_workbook(resource_path(EVAL/'IDENTITY_NUMT_V2_DISCREPANCIES.xlsx'),read_only=True,data_only=True)
     sheet=list(book['Dossiers'].values)
     book.close()
     indexed=unique([dict(zip(sheet[0],row)) for row in sheet[1:]],'id')

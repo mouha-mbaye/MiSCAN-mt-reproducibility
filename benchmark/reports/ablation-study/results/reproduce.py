@@ -17,11 +17,12 @@ import zipfile
 from openpyxl import load_workbook
 
 HERE = Path(__file__).resolve().parent
-BENCH = HERE.parents[1]
+BENCH = HERE.parents[2]
 sys.path.insert(0,str(BENCH/'scripts/identity_numt_v2_evaluation'))
-from analyze import digest, integrity, jsonl, unique, tsv, workbook, write_tsv, PANELS, REF
+from analyze import digest, integrity, jsonl, resource_path, unique, tsv, workbook, write_tsv, PANELS, REF
 
-DESIGN = HERE.parent/'final_02_ablation_design'
+DESIGN = Path('benchmark/reports/final_02_ablation_design')
+DESIGN_INPUTS = ('ABLATION_DESIGN.xlsx', 'ABLATION_DESIGN_REPORT.md', 'ABLATION_PLAN.yml')
 ELIGIBLE='eligible_mtDNA'
 ARMS=('off','on')
 CONTRASTS=(('M1','M0'),('M3','M2'),('M2','M0'),('M3','M1'),('M3','M0'))
@@ -34,7 +35,7 @@ def records(path):
 
 
 def contract():
-    yaml=DESIGN/'ABLATION_PLAN.yml'
+    yaml=resource_path(DESIGN/'ABLATION_PLAN.yml')
     parser=sys.executable
     p=json.loads(subprocess.check_output([parser,'-B','-c',
         'import json,sys,yaml; print(json.dumps(yaml.safe_load(open(sys.argv[1]))))',str(yaml)],text=True))
@@ -43,9 +44,9 @@ def contract():
     assert [(r['nuclear'],r['denominator']) for r in p['configurations'].values()]==[
         ('off','nominal'),('on','nominal'),('off','callable'),('on','callable')]
     assert [r['id'] for r in p['endpoints']]==['GATE','CONTRIB','A260','B701','SITE']
-    d=(DESIGN/'ABLATION_DESIGN_REPORT.md').read_text()
+    d=resource_path(DESIGN/'ABLATION_DESIGN_REPORT.md').read_text()
     assert all(x in d for x in ('M0–M3','260','701','641','dix clés','F04 non nécessaire','read_evidence == "mt"',p['status']))
-    w=load_workbook(DESIGN/'ABLATION_DESIGN.xlsx',read_only=True,data_only=True)
+    w=load_workbook(resource_path(DESIGN/'ABLATION_DESIGN.xlsx'),read_only=True,data_only=True)
     assert [list(r) for r in list(w['Sites A prédéfinis'].values)[1:]]==p['sources']['A']['qualified_keys']
     assert [r[0] for r in list(w['Configurations'].values)[1:]]==list(p['configurations'])
     w.close()
@@ -66,39 +67,39 @@ def truthkey(row):
 
 
 def lock_evidence(path,lock):
-    item=lock[str(path)]
-    assert path.stat().st_size==int(item['size_bytes']) and digest(path)==item['sha256'], path
+    item=lock[path.as_posix()]
+    assert resource_path(path).stat().st_size==int(item['size_bytes']) and digest(path)==item['sha256'], path
 
 
 def prepare(plan,work):
     s=plan['sources']; a=s['AB_common']; base=Path(a['circular_directory']); inc=work/'input'; inc.mkdir()
     ab=inc/'AB'; ab.mkdir(); c=inc/'C'; c.mkdir()
-    lock=unique(tsv(base/a['lock']),'path')
+    lock=unique(tsv(resource_path(base/a['lock'])),'path')
     for rel in (*a['data'],'native/primary_membership.tsv','synthetic_snv_performance.tsv','synthetic_primary_callability_performance.tsv'):
         lock_evidence(base/rel,lock)
     archived = Path('benchmark/kaggle_identity/archived_nuclear_v1')
-    proof = json.loads((archived/'provenance.json').read_text())
+    proof = json.loads(resource_path(archived/'provenance.json').read_text())
     assert proof['archive_sha256']==a['complete_nuclear_archive_sha256']
     assert set(proof['matching_members'])==set(a['matching_members'])
     for member,sha in proof['matching_members'].items():
-        assert sha==lock[str(base/member)]['sha256']
-    payload = (archived/'nuclear.paf').read_bytes()
+        assert sha==lock[(base/member).as_posix()]['sha256']
+    payload = resource_path(archived/'nuclear.paf').read_bytes()
     assert sha256(payload).hexdigest()==proof['nuclear_member_sha256']==a['nuclear_member_sha256']
     assert (proof['queries'],proof['target_sequences'],proof['target_length'])==(780,190,3099441038)
     receipt,seal=integrity()
     assert receipt['kernel_version']==2 and seal['input_ids']==51
     csrc=Path(s['C']['native_directory'])
     for f,rel in [('metrics.tsv','trim/native/metrics.tsv'),('mt.paf','mt/native/mt.paf'),('nuclear.paf','nuclear/native/nuclear.paf')]:
-        shutil.copyfile(csrc/rel,c/f)
-    f01=unique(tsv(Path(s['C']['decision_reference'])),'id'); ref=unique(jsonl(Path(s['C']['reference'])),'id')
+        shutil.copyfile(resource_path(csrc/rel),c/f)
+    f01=unique(tsv(resource_path(Path(s['C']['decision_reference']))),'id'); ref=unique(jsonl(Path(s['C']['reference'])),'id')
     assert f01.keys()==ref.keys() and len(f01)==51
     for id,r in ref.items():
         f=f01[id]
         assert (f['panneau'],f['lot'],f['bloc'],f['reference_class_status'])==(r['panel'],r['lot'],r['block'],r['status'])
         assert json.loads(f['reference_classes_admissibles'])==r['admissible']
     assert sum(r['status']=='PARTIALLY_ADJUDICABLE' for r in ref.values())==5
-    truth=unique(tsv(Path(a['read_truth'])),'synthetic_read_id')
-    metrics=unique([{**r,'read_id':r['filename'].removesuffix('.ab1')} for r in tsv(base/'native/metrics.tsv')],'read_id')
+    truth=unique(tsv(resource_path(Path(a['read_truth']))),'synthetic_read_id')
+    metrics=unique([{**r,'read_id':r['filename'].removesuffix('.ab1')} for r in tsv(resource_path(base/'native/metrics.tsv'))],'read_id')
     assert len(metrics)==a['input_reads'] and len({key(r) for r in metrics.values()})==a['input_subject_locus_units']
     assert metrics.keys()==truth.keys()
     for id,r in metrics.items():
@@ -109,13 +110,13 @@ def prepare(plan,work):
     assert {r['locus'] for r in other}=={a['unconfigured_locus']['label']}
     assert len(other)==a['unconfigured_locus']['reads'] and len({key(r) for r in other})==a['unconfigured_locus']['subject_locus_units']
     write_tsv(ab/'metrics.tsv',list(members.values()))
-    shutil.copyfile(base/'native/trimmed.tsv',ab/'trimmed.tsv')
+    shutil.copyfile(resource_path(base/'native/trimmed.tsv'),ab/'trimmed.tsv')
     with (ab/'nuclear.paf').open('wb') as h:
         for line in payload.splitlines(keepends=True):
             if line.split(b'\t',1)[0].decode() in members: h.write(line)
     types=Counter(); alignment_members=set(); spans=defaultdict(list)
     with (ab/'mt.paf').open('w') as h:
-        for line in (base/'native/mt.paf').read_text().splitlines():
+        for line in resource_path(base/'native/mt.paf').read_text().splitlines():
             f=line.split('\t'); id=f[0]
             assert id in metrics and int(f[1])==int(metrics[id]['trimmed_length'])
             typ,=[t for t in f[12:] if t.startswith('tp:A:')]; types[typ]+=1
@@ -132,7 +133,7 @@ def prepare(plan,work):
     spec=importlib.util.spec_from_file_location('synthetic_membership',BENCH/'scripts/evaluate_synthetic_level_a.py')
     mod=importlib.util.module_from_spec(spec); spec.loader.exec_module(mod)
     audit=mod.audit(); A=audit['positives']; del audit
-    B=tsv(Path(s['B']['membership']))
+    B=tsv(resource_path(Path(s['B']['membership'])))
     assert len(A)==len(set(map(truthkey,A)))==260 and len(B)==len(set(map(truthkey,B)))==701
     assert Counter(r['expected_callable'] for r in B)=={'TRUE':640,'FALSE':61}
     assert sum(r['locus'] in plan['parameters']['mt_loci'] for r in B)==641
@@ -560,7 +561,7 @@ def configure_views(plan,sites):
 
 def trace(plan,replay):
     s=plan['sources']; base=Path(s['AB_common']['circular_directory'])
-    sources=[*sorted(DESIGN.iterdir()),HERE/'reproduce.py',HERE/'ablate_policy.R',base/s['AB_common']['lock'],
+    sources=[*(DESIGN/name for name in DESIGN_INPUTS),HERE/'reproduce.py',HERE/'ablate_policy.R',base/s['AB_common']['lock'],
              Path('benchmark/kaggle_identity/archived_nuclear_v1/provenance.json'),Path(s['A']['truth']),Path(s['B']['membership']),
              Path(s['C']['native_seal']),Path(s['C']['reference_freeze']),Path(s['C']['decision_reference']),
              BENCH/'scripts/evaluate_synthetic_level_a.py',BENCH/'scripts/identity_numt_v2_evaluation/analyze.py',

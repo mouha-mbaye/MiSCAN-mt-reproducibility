@@ -2,7 +2,7 @@
 
 Scientific evaluation resources for **MiSCAN-mt — Mitochondrial Sanger Callability Analysis and NUMT screening**.
 
-[MiSCAN-mt software](https://github.com/mouha-mbaye/MiSCAN-mt) · [Analysis index](ANALYSES.tsv) · [Reproduction guide](docs/reproduce.md) · [Data availability](DATA_AVAILABILITY.md)
+[MiSCAN-mt software](https://github.com/mouha-mbaye/MiSCAN-mt) · [Analysis index](ANALYSES.tsv) · [Reproduction guide](docs/reproduce.md) · [Data availability](DATA_AVAILABILITY.md) · [Resource path migration](MIGRATION.md)
 
 ## 1. Overview
 
@@ -32,11 +32,11 @@ Three complementary synthetic benchmarks examine distinct components of the anal
 |---|---|
 | **A — SNV recovery** | Assess the recovery of qualified synthetic nucleotide substitutions, including scenarios involving circular mitochondrial alignment. |
 | **B — Callability** | Assess the agreement between reported position-level callability states and predefined synthetic reference labels. |
-| **C v2 — Identity/NUMT** | Evaluate read-level mitochondrial and nuclear alignment classifications against independently constructed operational references. |
+| **Sequence-support benchmark** | Evaluate read-level mitochondrial and nuclear alignment classifications against independently constructed operational references. |
 
 Benchmarks A and B use predefined synthetic sequence observations and analytical membership criteria.
 
-Benchmark C v2 uses synthetic reads, point-class references and partial references represented by admissible class sets. Its evaluation accounts for dependencies among reads originating from the same nuclear source block.
+The sequence-support benchmark uses synthetic reads, point-class references and partial references represented by admissible class sets. Its evaluation accounts for dependencies among reads originating from the same nuclear source block.
 
 ### 2.2. Analytical decision assessment
 
@@ -44,8 +44,8 @@ Two additional evaluations examine how read-level evidence is translated into do
 
 | Evaluation | Objective |
 |---|---|
-| **Decision impact assessment (F01)** | Examine subject–locus eligibility decisions against operational references derived from independently established evidence and the corresponding decision policy. |
-| **NUMT–callability ablation (F03)** | Examine the effects of nuclear evidence and denominator definition on analytical eligibility, individual read contribution, variant recovery and reported variant proportions. |
+| **Downstream eligibility assessment** | Examine subject–locus eligibility decisions against operational references derived from independently established evidence and the corresponding decision policy. |
+| **Nuclear-evidence and denominator ablation** | Examine the effects of nuclear evidence and denominator definition on analytical eligibility, individual read contribution, variant recovery and reported variant proportions. |
 
 These evaluations distinguish read classification from subject–locus eligibility and individual read contribution.
 
@@ -53,7 +53,7 @@ The ablation also separates the effect of analytical selection from the effect o
 
 ### 2.3. External chromatographic screening evaluations
 
-External sequencing resources and a comparator tool provide complementary assessments of the Frozen v3 chromatographic screening methodology.
+External sequencing resources and a comparator tool provide complementary assessments of the quality-aware chromatographic screening module.
 
 | Evaluation | Objective |
 |---|---|
@@ -74,14 +74,14 @@ The companion distinguishes three levels of access to the scientific evidence.
 | Level | Description | Available scope |
 |---|---|---|
 | **1. Inspection** | Examine archived results, evaluation criteria, analytical denominators and supporting evidence. | All evaluations, with aggregate inspection for the external screening evaluations and comparisons. |
-| **2. Recalculation** | Recompute selected analytical results using distributed inputs and existing scoring implementations. | Benchmarks A, B and C v2, decision impact assessment and NUMT–callability ablation. |
+| **2. Recalculation** | Recompute selected analytical results using distributed inputs and existing scoring implementations. | Benchmarks A and B, the sequence-support benchmark, downstream eligibility assessment and nuclear-evidence and denominator ablation. |
 | **3. Historical execution** | Examine the original analytical procedures, recorded commands, versioned sources and execution provenance. | Historical execution material is supplied to the extent documented for each evaluation. Full re-execution requires additional resources and environments. |
 
 These levels distinguish the availability of scientific evidence from the ability to reproduce every stage of its original generation.
 
 The distributed recalculation interfaces begin from archived analytical inputs. They do not regenerate historical alignments or independently reconstruct every evaluation reference.
 
-In particular, the ten fixture outcomes and resource measurements associated with Benchmark C v2 are retained as archived evidence.
+In particular, the ten fixture outcomes and resource measurements associated with the sequence-support benchmark are retained as archived evidence.
 
 The PHFinder, Castillo and Tracy evaluations are available for aggregate inspection. Their complete historical reproduction requires additional trace-level resources, evaluation locks and execution artifacts.
 
@@ -157,7 +157,7 @@ All four distributed recalculation interfaces were successfully executed, reprod
 |---|---|---|
 | `ab` | Benchmark A — SNV recovery | Exact analytical agreement |
 | `ab` | Benchmark B — Callability | Exact analytical agreement |
-| `c` | Benchmark C v2 — Identity/NUMT | Exact analytical agreement |
+| `c` | Sequence-support benchmark | Exact analytical agreement |
 | `decision-impact` | Decision impact assessment | Exact analytical agreement |
 | `ablation` | NUMT–callability ablation | Exact analytical agreement |
 
@@ -236,7 +236,7 @@ The citation metadata for this companion are provided in [CITATION.cff](CITATION
 
 Software citation information is available in the [MiSCAN-mt repository](https://github.com/mouha-mbaye/MiSCAN-mt).
 
-Version-specific archival identifiers are available for the [MiSCAN-mt scientific reproducibility companion v1.0.1](https://doi.org/10.5281/zenodo.24683979) and the [MiSCAN-mt software v1.0.1](https://doi.org/10.5281/zenodo.24683977).
+Use the version DOI for the [MiSCAN-mt scientific reproducibility companion v1.0.2](https://doi.org/10.5281/zenodo.24730364) and the [MiSCAN-mt software v1.0.1](https://doi.org/10.5281/zenodo.24683977). The [companion concept DOI](https://doi.org/10.5281/zenodo.24658595) identifies the version series. The [companion v1.0.1 archive](https://doi.org/10.5281/zenodo.24683979) remains available for historical citations. See the [migration guide](MIGRATION.md) for paths that changed in v1.0.2.
 
 ### Licensing
 

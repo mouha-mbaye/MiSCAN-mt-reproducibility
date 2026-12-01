@@ -10,7 +10,7 @@ The companion provides the following categories of scientific resources:
 
 | Resource | Distributed content |
 |---|---|
-| Synthetic benchmarks | Project-generated inputs, reference assignments and archived analytical observations supporting Benchmarks A, B and C v2. |
+| Synthetic benchmarks | Project-generated inputs, reference assignments and archived analytical observations supporting Benchmarks A and B and the sequence-support benchmark. |
 | Methodological evaluations | Archived results of the synthetic benchmarks, decision impact assessment and NUMT–callability ablation. |
 | External evaluations | Project-generated aggregate results from the PHFinder and Castillo evaluations and the comparison with Tracy. |
 | Analytical implementations | Selected historical sources and the interfaces supporting distributed recalculations. |
@@ -78,7 +78,7 @@ The distributed recalculation interfaces use archived alignment evidence and do 
 
 ## 3. Independent Identity/NUMT reference resources
 
-Benchmark C v2 uses independently constructed operational references derived from synthetic sequence provenance and mitochondrial and nuclear sequence-support evidence.
+The sequence-support benchmark uses independently constructed operational references derived from synthetic sequence provenance and mitochondrial and nuclear sequence-support evidence.
 
 The original reference construction incorporated:
 
@@ -91,7 +91,7 @@ The companion provides the synthetic reads, archived identified sequence-support
 
 The complete UCSC alignment extract and source-selection workbooks are not distributed. Their recorded digests preserve the identity of the resources used during reference construction.
 
-The [reference construction manifest](benchmark/reports/identity_numt_v2_reference_01/freeze_manifest.json) and the associated [analysis plan](benchmark/reports/identity_numt_v2_reference_01/ANALYSIS_PLAN.md) document the corresponding reference evidence and evaluation framework.
+The [reference construction manifest](benchmark/reports/identity-numt-v2/reference/freeze_manifest.json) and the associated [analysis plan](benchmark/reports/identity-numt-v2/reference/analysis-plan.md) document the corresponding reference evidence and evaluation framework.
 
 Independent regeneration of the operational reference would require the additional source-selection and sequence-search resources.
 

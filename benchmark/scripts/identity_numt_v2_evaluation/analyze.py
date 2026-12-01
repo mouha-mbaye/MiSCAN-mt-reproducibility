@@ -18,10 +18,14 @@ from openpyxl.utils import get_column_letter
 
 from hashlib import file_digest
 
+ROOT = Path(__file__).resolve().parents[3]
+sys.path.insert(0, str(ROOT / "scripts"))
+from resource_paths import resource_path
+
 FREEZE_SHA = "3c862987a794f5752fe475395da7b2b5735f03ad2902f6d8ed7cc604dc489e73"
 
 def digest(path):
-    with path.open("rb") as stream:
+    with resource_path(path).open("rb") as stream:
         return file_digest(stream, "sha256").hexdigest()
 
 HERE = Path(__file__).resolve().parent
@@ -44,11 +48,11 @@ PANELS = {('COEUR','TEST'):'Cœur test', ('COEUR','DEV'):'Cœur développement',
 
 
 def read_json(path):
-    return json.loads(path.read_text())
+    return json.loads(resource_path(path).read_text())
 
 
 def jsonl(path):
-    return [json.loads(line) for line in path.read_text().splitlines()]
+    return [json.loads(line) for line in resource_path(path).read_text().splitlines()]
 
 
 def tsv(path):
@@ -91,7 +95,7 @@ def integrity():
         assert digest(REF/name)==sha, name
     for p in (*[CONS/name for name in ('manifest.jsonl','recipes.jsonl','raw.fastq','retained_expected.fasta',
               'fixtures.jsonl','IDENTITY_NUMT_V2_CONSTRUCTION_QA.xlsx','IDENTITY_NUMT_V2_CONSTRUCTION_01_REPORT.md')], G1):
-        assert digest(p)==freeze['inputs'][str(p)], p
+        assert digest(p)==freeze['inputs'][p.as_posix()], p
     assert digest(REF/'ANALYSIS_PLAN.md')==receipt['analysis_plan_sha256']
     native = EVAL/'native'
     seal = read_json(native/'execution_manifest.json')
@@ -109,15 +113,15 @@ def input_tables():
     man = unique(jsonl(CONS/'manifest.jsonl'),'id')
     recipes = unique(jsonl(CONS/'recipes.jsonl'),'id')
     native = EVAL/'native'
-    trim = unique(tsv(native/'trim/native/trimmed.tsv'),'read_id')
-    identity = {k.removesuffix('.ab1'):v for k,v in unique(tsv(native/'classify/native/identity.tsv'),'filename').items()}
+    trim = unique(tsv(resource_path(native/'trim/native/trimmed.tsv')),'read_id')
+    identity = {k.removesuffix('.ab1'):v for k,v in unique(tsv(resource_path(native/'classify/native/identity.tsv')),'filename').items()}
     assert len(ref)==len(man)==len(recipes)==len(trim)==51 and ref.keys()==man.keys()==recipes.keys()==trim.keys()
     assert identity.keys() <= ref.keys()
-    qa = load_workbook(CONS/'IDENTITY_NUMT_V2_CONSTRUCTION_QA.xlsx', read_only=True, data_only=True)
+    qa = load_workbook(resource_path(CONS/'IDENTITY_NUMT_V2_CONSTRUCTION_QA.xlsx'), read_only=True, data_only=True)
     qadata = list(qa['Contrôles par read'].values)
     qa.close()
     independent = unique([dict(zip(qadata[0],x)) for x in qadata[1:]],'ID')
-    labels = load_workbook(REF/'IDENTITY_NUMT_V2_REFERENCE_LABELS.xlsx', read_only=True, data_only=True)
+    labels = load_workbook(resource_path(REF/'IDENTITY_NUMT_V2_REFERENCE_LABELS.xlsx'), read_only=True, data_only=True)
     sheet = list(labels['Référence'].values)
     labels.close()
     assert {r[0] for r in sheet[1:]}==ref.keys() and len(sheet)==52
@@ -126,15 +130,15 @@ def input_tables():
         r=ref[row['ID']]
         assert (row['Classe'],row['Adjudication'],(row['Classes_admissibles'] or '').split(', ') if row['Classes_admissibles'] else []) == (
             r['label'],r['status'],r['admissible'])
-    evidence = load_workbook(REF/'IDENTITY_NUMT_V2_REFERENCE_EVIDENCE.xlsx', read_only=True, data_only=True)
+    evidence = load_workbook(resource_path(REF/'IDENTITY_NUMT_V2_REFERENCE_EVIDENCE.xlsx'), read_only=True, data_only=True)
     paths_sheet = list(evidence['Chemins déterminants'].values)
     evidence.close()
     assert paths_sheet[0][0]=='id'
     paths = unique([dict(zip(paths_sheet[0],row)) for row in paths_sheet[1:]],'id')
-    raw_lines=(CONS/'raw.fastq').read_text().splitlines()
+    raw_lines=resource_path(CONS/'raw.fastq').read_text().splitlines()
     raw={h[1:]:(s,q) for h,s,_,q in zip(raw_lines[::4],raw_lines[1::4],raw_lines[2::4],raw_lines[3::4])}
     kept={}
-    for row in (CONS/'retained_expected.fasta').read_text().splitlines():
+    for row in resource_path(CONS/'retained_expected.fasta').read_text().splitlines():
         if row.startswith('>'):
             key=row[1:].split()[0]
             kept[key]=''
@@ -291,7 +295,7 @@ def evidence_rows(rows, paths):
     pafs={}
     for side in ('mt','nuclear'):
         by_id=defaultdict(list)
-        for i,line in enumerate((native/f'{side}/native/{side}.paf').read_text().splitlines(),1):
+        for i,line in enumerate(resource_path(native/f'{side}/native/{side}.paf').read_text().splitlines(),1):
             f=line.split('\t')
             tags={x[:2]:x[5:] for x in f[12:]}
             by_id[f[0]].append(dict(id=f[0],cote=side,ligne_PAF=i,contig=f[5],brin=f[4],q0=int(f[2]),q1=int(f[3]),
@@ -358,7 +362,7 @@ def evidence_rows(rows, paths):
 
 def fixture_results():
     path = EVAL/'IDENTITY_NUMT_V2_EVALUATION_RESULTS.xlsx'
-    workbook = load_workbook(path, read_only=True, data_only=True)
+    workbook = load_workbook(resource_path(path), read_only=True, data_only=True)
     with_fixture_rows = iter(workbook['Fixtures'].values)
     header = next(with_fixture_rows)
     rows = [dict(zip(header, row)) for row in with_fixture_rows]
@@ -370,8 +374,8 @@ def resources():
     rows=[]
     for stage in ('trim','mt','nuclear','classify'):
         folder=EVAL/'native'/stage
-        runtime,=tsv(folder/'identity_runtime_metrics.tsv')
-        metrics=dict(line.split('=',1) for line in (folder/'native'/f'{stage}.time.txt').read_text().splitlines())
+        runtime,=tsv(resource_path(folder/'identity_runtime_metrics.tsv'))
+        metrics=dict(line.split('=',1) for line in resource_path(folder/'native'/f'{stage}.time.txt').read_text().splitlines())
         assert runtime['exit_code']=='0' and int(runtime['max_rss_kb'])==int(metrics['max_rss_kb'])
         n=int(metrics['max_rss_kb'])
         rows.append(dict(etape=stage,temps_GNU_s=float(metrics['wall_seconds']),pic_RSS_kB_GNU=n,

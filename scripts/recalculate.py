@@ -12,8 +12,8 @@ REPORTS = ROOT / "benchmark" / "reports"
 CIRCULAR = ROOT / "benchmark" / "results" / "synthetic_performance_circular"
 REPLAY = {
     "c": ROOT / "benchmark/scripts/identity_numt_v2_evaluation/analyze.py",
-    "decision-impact": REPORTS / "final_01_decision_impact/reproduce.py",
-    "ablation": REPORTS / "final_03_ablation/reproduce.py",
+    "decision-impact": REPORTS / "analytical-eligibility/reproduce.py",
+    "ablation": REPORTS / "ablation-study/results/reproduce.py",
 }
 
 

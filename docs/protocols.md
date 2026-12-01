@@ -14,7 +14,7 @@ Each evaluation uses an analytical unit and reference criterion appropriate to i
 |---|---|---|
 | Benchmark A | Read–position–REF/ALT | Exact SNV recovery |
 | Benchmark B | Read–position | Callability agreement |
-| Benchmark C v2 | Read | Identity/NUMT classification |
+| Sequence-support benchmark | Read | Identity/NUMT classification |
 | Decision impact assessment | Subject–locus | Analytical eligibility |
 | NUMT–callability ablation | Read, subject–locus or subject–position | Effects of nuclear evidence and denominator definition |
 | PHFinder | Chromatographic trace event | Recovery of published events |
@@ -141,11 +141,11 @@ The synthetic benchmarks retain the relevant read sequences, quality values, tri
 
 The archived representations and projection tables should be consulted when examining origin-spanning scenarios or interpreting position-specific exclusions.
 
-## 5. Benchmark C v2 — Independent Identity/NUMT evaluation
+## 5. Sequence-support benchmark
 
 ### 5.1. Evaluation objective
 
-Benchmark C v2 evaluates read-level Identity/NUMT classifications against independently constructed operational reference assignments.
+The sequence-support benchmark evaluates read-level Identity/NUMT classifications against independently constructed operational reference assignments.
 
 The benchmark examines whether the mitochondrial and nuclear evidence reported by the native alignment and classification procedures supports the expected analytical classification of synthetic reads.
 
@@ -177,7 +177,7 @@ The minimum requirements for qualifying support are:
 | Paired alignment bases | 100 bases |
 | Sequence identity | 0.80 |
 
-These criteria define the independent operational reference used in Benchmark C v2. They are not the native MiSCAN-mt classification or eligibility thresholds.
+These criteria define the independent operational reference used in the sequence-support benchmark. They are not the native MiSCAN-mt classification or eligibility thresholds.
 
 Three sources of information must remain distinct:
 
@@ -189,7 +189,7 @@ Synthetic provenance describes the construction of a read. The operational refer
 
 The absence of a qualifying alignment in a particular PAF file is bounded by the detection properties of that execution. It does not establish the biological absence of homologous sequences.
 
-The reference construction procedure and its analytical scope are documented in the [C1-P protocol](../benchmark/reports/identity_numt_v2_g1_lean_final_01/IDENTITY_NUMT_V2_G1_LEAN_PROTOCOL.md).
+The reference construction procedure and its analytical scope are documented in the [C1-P protocol](../benchmark/reports/identity-numt-v2/protocol/evaluation-protocol.md).
 
 ### 5.4. Point-reference agreement
 
@@ -236,21 +236,21 @@ Partial-reference compatibility is reported separately from point-reference agre
 
 ### 5.7. Evaluation rules
 
-The [analysis plan](../benchmark/reports/identity_numt_v2_reference_01/ANALYSIS_PLAN.md) defines the reference assignments, block weighting, treatment of failures and conventions for undefined class-level metrics.
+The [analysis plan](../benchmark/reports/identity-numt-v2/reference/analysis-plan.md) defines the reference assignments, block weighting, treatment of failures and conventions for undefined class-level metrics.
 
 Archived fixture outcomes and resource measurements provide complementary technical evidence.
 
-**Primary results:** [IDENTITY_NUMT_V2_EVALUATION_RESULTS.xlsx](../benchmark/reports/identity_numt_v2_evaluation_01/IDENTITY_NUMT_V2_EVALUATION_RESULTS.xlsx)
+**Primary results:** [IDENTITY_NUMT_V2_EVALUATION_RESULTS.xlsx](../benchmark/reports/identity-numt-v2/evaluation/evaluation_results.xlsx)
 
-**Read-level evaluation:** [identity_numt_v2_evaluation.tsv](../benchmark/reports/identity_numt_v2_evaluation_01/identity_numt_v2_evaluation.tsv)
+**Read-level evaluation:** [identity_numt_v2_evaluation.tsv](../benchmark/reports/identity-numt-v2/evaluation/identity_numt_evaluation.tsv)
 
 ## 6. Decision impact assessment
 
 ### 6.1. Evaluation objective
 
-The decision impact assessment (F01) examines how read-level alignment evidence is translated into subject–locus analytical eligibility.
+The downstream eligibility assessment examines how read-level alignment evidence is translated into subject–locus analytical eligibility.
 
-This evaluation complements Benchmark C v2 by examining the downstream consequences of the classification evidence rather than the classification labels alone.
+This evaluation complements the sequence-support benchmark by examining the downstream consequences of the classification evidence rather than the classification labels alone.
 
 ### 6.2. Operational decision reference
 
@@ -283,15 +283,15 @@ Eligibility concerns the inclusion of a subject–locus unit in the analytical s
 
 Agreement at the subject–locus decision level does not establish that every read associated with an eligible unit can contribute to variant calling.
 
-**Primary results:** [DECISION_IMPACT_RESULTS.xlsx](../benchmark/reports/final_01_decision_impact/DECISION_IMPACT_RESULTS.xlsx)
+**Primary results:** [DECISION_IMPACT_RESULTS.xlsx](../benchmark/reports/analytical-eligibility/analytical_eligibility_results.xlsx)
 
-**Decision-level results:** [decision_impact.tsv](../benchmark/reports/final_01_decision_impact/decision_impact.tsv)
+**Decision-level results:** [decision_impact.tsv](../benchmark/reports/analytical-eligibility/analytical_eligibility.tsv)
 
 ## 7. NUMT–callability ablation
 
 ### 7.1. Evaluation objective
 
-The NUMT–callability ablation (F03) examines the respective effects of nuclear alignment evidence and denominator definition on downstream analytical results.
+The nuclear-evidence and denominator ablation examines the respective effects of nuclear alignment evidence and denominator definition on downstream analytical results.
 
 The design distinguishes two analytical factors:
 
@@ -390,17 +390,17 @@ The resulting unavailable subject-position endpoints are retained as unavailable
 
 Benchmark C does not provide a variant truth set. It therefore does not support variant recovery performance estimates analogous to Benchmark A.
 
-**Evaluation results:** [ABLATION_FINAL_RESULTS.xlsx](../benchmark/reports/final_03_ablation/ABLATION_FINAL_RESULTS.xlsx)
+**Evaluation results:** [ABLATION_FINAL_RESULTS.xlsx](../benchmark/reports/ablation-study/results/ablation_results.xlsx)
 
-**Site-specific denominators:** [denominateurs_sites.tsv](../benchmark/reports/final_03_ablation/denominateurs_sites.tsv)
+**Site-specific denominators:** [denominateurs_sites.tsv](../benchmark/reports/ablation-study/results/site_denominators.tsv)
 
-**Configuration contrasts:** [contrastes_sites.tsv](../benchmark/reports/final_03_ablation/contrastes_sites.tsv)
+**Configuration contrasts:** [contrastes_sites.tsv](../benchmark/reports/ablation-study/results/site_contrasts.tsv)
 
-**Analytical guard:** [gardes_et_na.tsv](../benchmark/reports/final_03_ablation/gardes_et_na.tsv)
+**Analytical guard:** [gardes_et_na.tsv](../benchmark/reports/ablation-study/results/execution_constraints.tsv)
 
 ## 8. External chromatographic screening evaluations
 
-The external evaluations examine the Frozen v3 chromatographic screening methodology using previously published sequencing resources.
+The external evaluations examine the quality-aware chromatographic screening module using previously published sequencing resources.
 
 The screening configuration distinguishes a candidate tier and a more restrictive high-confidence tier.
 
@@ -444,9 +444,9 @@ Condition-level recovery is distinct from the number of chromatographic candidat
 
 The published EditR information and recorded NGS metadata provide complementary experimental context. Their analytical scopes differ from the condition-level chromatographic recovery endpoint.
 
-**Primary results:** [castillo_b4c_primary_endpoint.tsv](../benchmark/results/castillo/castillo_b4c_primary_endpoint.tsv)
+**Primary results:** [castillo_b4c_primary_endpoint.tsv](../benchmark/results/castillo/primary_endpoint.tsv)
 
-**Screening tiers:** [castillo_b4c_high_confidence_summary.tsv](../benchmark/results/castillo/castillo_b4c_high_confidence_summary.tsv)
+**Screening tiers:** [castillo_b4c_high_confidence_summary.tsv](../benchmark/results/castillo/high_confidence_summary.tsv)
 
 ## 9. Chromatographic comparison with Tracy
 
